@@ -1,0 +1,14 @@
+{
+  "status": true,
+  "score": {
+    "public_a": 0.19444444444444445,
+    "public_detail": {
+      "MacroF1": 0.19444444444444445
+    },
+    "private_b": 0.21333333333333335,
+    "private_detail": {
+      "MacroF1": 0.21333333333333335
+    }
+  },
+  "msg": "Success! Independent A and B boards."
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "D:\\Python310\\python.exe",
+    "-m",
+    "nbconvert",
+    "--to",
+    "notebook",
+    "--execute",
+    "submission.ipynb",
+    "--ExecutePreprocessor.kernel_name=python3",
+    "--ExecutePreprocessor.timeout=180",
+    "--output",
+    "executed.ipynb"
+  ],
+  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\baseline\\local\\player",
+  "returncode": 0,
+  "wall_seconds": 22.72009319999779,
+  "sampled_peak_tree_rss_mib": 240.81640625,
+  "sampled_tree_cpu_seconds": 6.484375,
+  "sample_interval_seconds": 0.05
+}

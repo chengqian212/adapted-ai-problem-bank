@@ -1,0 +1,41 @@
+{
+  "seed": 20261214,
+  "source_rows": 344,
+  "complete_rows": 342,
+  "excluded_source_data_rows": [
+    4,
+    272
+  ],
+  "counts": {
+    "train": {
+      "Adelie": 136,
+      "Chinstrap": 61,
+      "Gentoo": 111
+    },
+    "val": {
+      "Adelie": 7,
+      "Gentoo": 6,
+      "Chinstrap": 4
+    },
+    "test": {
+      "Gentoo": 6,
+      "Adelie": 8,
+      "Chinstrap": 3
+    }
+  },
+  "requested_proportions": {
+    "train": 0.9,
+    "val": 0.05,
+    "test": 0.05
+  },
+  "actual_proportions": {
+    "train": 0.9005847953216374,
+    "val": 0.049707602339181284,
+    "test": 0.049707602339181284
+  },
+  "allocation": "largest remainder: 308 / 17 / 17",
+  "source_rows_disjoint": true,
+  "four_feature_keys_unique": true,
+  "holdout_is_public_historical_data": true,
+  "independent_b_set": true
+}

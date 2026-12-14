@@ -1,0 +1,14 @@
+{
+  "status": false,
+  "score": {
+    "public_a": 0.0,
+    "public_detail": {
+      "MacroF1": 0.0
+    },
+    "private_b": 0.0,
+    "private_detail": {
+      "MacroF1": 0.0
+    }
+  },
+  "msg": "Official scoring data is unavailable or invalid; contact organizer."
+}

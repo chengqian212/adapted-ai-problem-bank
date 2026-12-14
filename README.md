@@ -9,7 +9,7 @@
 
 | 编号 | 题目 | 定位 | 状态 |
 |---|---|---|---|
-| PENG20-01 | [Palmer Penguins企鹅体形分类](problems/PENG20-01-palmer-penguins/README.md) | 初中入门，商业课程兼历史练习 | 已完成本地题包与测试；平台及组织待确认 |
+| PENG20-01 | [Palmer Penguins企鹅体形分类](problems/PENG20-01-palmer-penguins/README.md) | 初中入门，商业课程兼历史练习 | v2：308训练／A17／B17独立双榜，已完成本地测试；平台及组织待确认 |
 
 ## 工作流程
 

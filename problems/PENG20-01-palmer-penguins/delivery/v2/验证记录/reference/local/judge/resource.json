@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\Python310\\python.exe",
+    "metrics.py"
+  ],
+  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\reference\\local\\judge",
+  "returncode": 0,
+  "wall_seconds": 0.1861953000043286,
+  "sampled_peak_tree_rss_mib": 15.6640625,
+  "sampled_tree_cpu_seconds": 0.0625,
+  "sample_interval_seconds": 0.05
+}

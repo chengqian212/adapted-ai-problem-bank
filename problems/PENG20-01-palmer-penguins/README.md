@@ -1,34 +1,42 @@
 # PENG20-01 · Palmer Penguins 教学基准改编
 
-用途：商业课程兼历史练习；初中入门。数据来自公开历史观测，无法作为秘密答案的新盲榜。
+用途：商业课程兼历史练习，面向初中入门；公开历史数据，不能作为秘密答案的新盲榜。
 
 - 任务：用喙长、喙深、鳍肢长和体重预测三种企鹅。
-- 数据：原始344条，去除四项测量全部缺失的2条；273条训练、69条单测试集。
-- 评价：三类宏平均F1；训练集内部5折分层交叉验证。
-- 本地成绩：多数类Baseline **0.2020202020**，逻辑回归参考解 **1.0000000000**。
-- 测试：两份Notebook × local／DATA_PATH挂载两种入口；30项评分测试通过。
-- 权利：上游数据包CC0，保留来源和原始观测项目引用；未用原插画；当前按用户要求公开托管，成品未指定开源许可。
+- **当前v2切分：训练308条、A榜17条、B榜17条，三者互不重叠。**
+- 比例：90%/5%/5%，342条按最大余数取整；实际90.0585%/4.9708%/4.9708%。
+- 指标：A/B各自三类宏平均F1；参数选择只用训练内部5折分层交叉验证。
+- Baseline A/B：**0.1944444444 / 0.2133333333**。
+- Ref A/B：**1.0000000000 / 1.0000000000**。
+- 验证：两份Notebook×local／DATA_PATH挂载四次完整执行；**39/39**评分案例通过，含A/B独立性测试。
+- 权利：上游数据包CC0，保留原始观测引用；未用原插画；按用户要求GitHub公有，成品未指定开源许可证。
 
-## 当前有效资料
+## 当前资料
 
-- [方案确认记录](delivery/v1/方案确认记录.md)：当前273／69方案的依据。
-- [落地报告](delivery/v1/落地报告_v1.md)：文件、方法、成绩、资源及测试结果。
-- [上线预填表](delivery/v1/上线预填表.md)：上传之前与东奕汐对齐；未确定字段标待确认。
-- [本地交接表预填稿](delivery/v1/题包交接表_本地预填.md)：尚非第3步最终交付或线上验收凭证。
-- [中文题面](delivery/v1/palmer_penguins_task/problem.md)／[英文题面](delivery/v1/palmer_penguins_task/problem_en.md)。
-- [选手包](delivery/v1/palmer_penguins_player_v1.zip)：不含答案和参考解。
-- [教师完整交付ZIP](delivery/v1/palmer_penguins_internal_v1.zip)：含答案、参考解和验证证据；按本次公开托管要求一并发布。
-- [原题诊断与历史方案](planning/)：v1—v4保留供追溯，其中240／51／51等旧建议未实施。
-- [来源与原始观测引用](delivery/v1/palmer_penguins_task/provenance/SOURCES.md)。
+- [方案确认记录](delivery/v2/方案确认记录.md)
+- [落地报告v2](delivery/v2/落地报告_v2.md)
+- [上线预填表](delivery/v2/上线预填表.md)：待确认项均加粗；上传平台之前与东奕汐对齐。
+- [本地交接表预填稿](delivery/v2/题包交接表_本地预填.md)
+- [中文题面](delivery/v2/palmer_penguins_task/problem.md)／[英文题面](delivery/v2/palmer_penguins_task/problem_en.md)
+- [选手包](delivery/v2/palmer_penguins_player_v2.zip)
+- [教师完整交付包](delivery/v2/palmer_penguins_internal_v2.zip)：含答案、Ref和测试证据，按用户要求公开。
+- [来源和原始观测项目引用](delivery/v2/palmer_penguins_task/provenance/SOURCES.md)
+- [原始诊断与历史方案](planning/)：供追溯，当前以v2确认记录为准。
 
-## 单榜与平台字段
+## A/B契约
 
-只有一个69条测试集，没有独立A/B数据。SOP兼容JSON的public_a与private_b返回同一测试集成绩，
-private_b仅为字段镜像；不表示两个独立榜。平台须核实单榜配置，当前未上线。
+A为`test/val.csv`，B为`test/test.csv`，各17条不同记录。`submission.zip`根目录包含
+`submission_val.csv`和`submission_test.csv`，每份各17行`sample_id,species`。
+评分字段`public_a`只算A，`private_b`只算B，**不再使用镜像分数**。
+两榜恰好同分也不表示样本相同，数据独立性由源行、ID和四测量组合无交集以及评分测试验证。
 
-## 复现
+每榜只有17条，小分差波动明显，仅用于教学练习。A/B标签仍可从公开源表恢复，不宣称互联网保密。
 
-依赖及命令见[教师README](delivery/v1/palmer_penguins_task/README_delivery.md)。
-在delivery/v1下，tools/verify.py支持--output-dir指定新的空结果目录，不覆盖既有验证证据。
-build.py优先使用随附teacher/source_snapshot，源数据与切分均可离线复现。
-验证记录保留原始Windows路径作为历史证据；代码依据自身路径定位题包，不依赖这些记录路径。
+## 复现与版本
+
+依赖和命令见[教师README](delivery/v2/palmer_penguins_task/README_delivery.md)。
+`tools/build.py`使用随附源快照固定种子重建；`tools/verify.py --output-dir 新空目录`复跑两份解及评分测试。
+`tools/finalize.py`依据本次实际结果更新文档、交付ZIP及哈希。
+
+本地只维护delivery/v2。旧273/69及镜像方案已撤销，旧题包由Git历史追溯，不额外复制归档。
+平台、组织、资源／扣费项目、镜像、真实挂载、权限、赛程与试交仍待确认，未进行比赛平台上线。

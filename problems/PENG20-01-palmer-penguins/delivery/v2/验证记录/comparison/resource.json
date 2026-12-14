@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\Python310\\python.exe",
+    "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\tools\\compare.py"
+  ],
+  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\comparison",
+  "returncode": 0,
+  "wall_seconds": 6.713079200002539,
+  "sampled_peak_tree_rss_mib": 140.140625,
+  "sampled_tree_cpu_seconds": 5.703125,
+  "sample_interval_seconds": 0.05
+}

@@ -8,11 +8,27 @@
       "slug": "palmer-penguins",
       "path": "problems/PENG20-01-palmer-penguins",
       "status": "local_tested_platform_pending",
-      "train_rows": 273,
-      "test_rows": 69,
+      "train_rows": 308,
+      "test_rows": 17,
       "primary_metric": "MacroF1",
-      "baseline": 0.20202020202020202,
-      "reference": 1.0
+      "baseline": {
+        "public_a": 0.19444444444444445,
+        "private_b": 0.21333333333333335
+      },
+      "reference": {
+        "public_a": 1.0,
+        "private_b": 1.0
+      },
+      "version": "v2",
+      "val_rows": 17,
+      "independent_boards": true,
+      "target_split_proportions": [
+        0.9,
+        0.05,
+        0.05
+      ],
+      "scorer_tests_passed": 39,
+      "delivery_path": "problems/PENG20-01-palmer-penguins/delivery/v2"
     }
   ],
   "publication_note": "User explicitly requested a public GitHub repository; historical internal-delivery reports preserved."

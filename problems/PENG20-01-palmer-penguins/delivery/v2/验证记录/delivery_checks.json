@@ -1,0 +1,12 @@
+{
+  "train_A_B_rows": [
+    308,
+    17,
+    17
+  ],
+  "IDs_and_measurement_keys_pairwise_disjoint": true,
+  "notebooks_valid_and_output_clean": true,
+  "notebooks_do_not_read_labels": true,
+  "notebook_predictions_match_comparison": true,
+  "independent_boards": true
+}

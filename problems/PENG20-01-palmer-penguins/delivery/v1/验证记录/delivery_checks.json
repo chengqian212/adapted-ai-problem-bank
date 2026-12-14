@@ -1,9 +1,0 @@
-{
-  "split_and_schema": true,
-  "feature_rows_disjoint": true,
-  "notebooks_valid_and_output_clean": true,
-  "notebook_predictions_match_comparison": true,
-  "referenced_local_assets_exist": true,
-  "no_original_artwork": true,
-  "single_test_set": true
-}

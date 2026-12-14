@@ -1,0 +1,87 @@
+{
+  "task_id": "PENG20-01",
+  "short_name": "palmer_penguins",
+  "version": "v2",
+  "purpose": [
+    "commercial_course",
+    "historical_practice"
+  ],
+  "distribution": "public_github_user_authorized",
+  "new_work_open_source_license": "not_assigned",
+  "train_rows": 308,
+  "val_rows": 17,
+  "test_rows": 17,
+  "split_proportions_requested": {
+    "train": 0.9,
+    "val": 0.05,
+    "test": 0.05
+  },
+  "split_integer_allocation": "largest remainder; train=308, A=17, B=17",
+  "independent_boards": true,
+  "features": [
+    "bill_length_mm",
+    "bill_depth_mm",
+    "flipper_length_mm",
+    "body_mass_g"
+  ],
+  "target": "species",
+  "classes": [
+    "Adelie",
+    "Chinstrap",
+    "Gentoo"
+  ],
+  "split_seed": 20261214,
+  "cv": {
+    "folds": 5,
+    "stratified": true,
+    "shuffle": true,
+    "seed": 20261214,
+    "scope": "train_only"
+  },
+  "submission_notebook": "submission.ipynb",
+  "output": "submission.zip",
+  "zip_members": [
+    "submission_val.csv",
+    "submission_test.csv"
+  ],
+  "columns": [
+    "sample_id",
+    "species"
+  ],
+  "test_path_env": "DATA_PATH",
+  "test_path_fallback": "./test",
+  "metric": "MacroF1",
+  "metric_range": [
+    0,
+    1
+  ],
+  "direction": "higher_is_better",
+  "score_command": "python metrics.py",
+  "score_output": "score.json",
+  "score_fields": {
+    "public_a": "A / val: MacroF1 on 17 independent records",
+    "private_b": "B / test: MacroF1 on 17 other independent records"
+  },
+  "label_files": [
+    "val_labels.csv",
+    "test_labels.csv"
+  ],
+  "test_input_files": [
+    "val.csv",
+    "test.csv"
+  ],
+  "board_aggregation": "separate; no averaging, weighting, or mirroring",
+  "max_archive_bytes": 131072,
+  "max_member_bytes": 65536,
+  "invalid_submission": "status=false, numeric score fields zero, exit code 1",
+  "gpu_required": false,
+  "provisional_limits": {
+    "cpu_cores": 2,
+    "ram_gib": 2,
+    "notebook_seconds": 180,
+    "scoring_seconds": 30
+  },
+  "online_validation": "not_run",
+  "organization": "pending",
+  "platform": "pending"
+}

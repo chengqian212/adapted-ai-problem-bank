@@ -1,0 +1,753 @@
+{
+  "oracle_macro_f1": [
+    0.3571095571095571,
+    0.41111111111111115,
+    0.21367521367521367
+  ],
+  "hand_example": 0.16666666666666666,
+  "cases": [
+    {
+      "case": "perfect",
+      "expected_success": true,
+      "passed": true,
+      "result": {
+        "status": true,
+        "score": {
+          "public_a": 1.0,
+          "public_detail": {
+            "MacroF1": 1.0
+          },
+          "private_b": 1.0,
+          "private_detail": {
+            "MacroF1": 1.0
+          }
+        },
+        "msg": "Success! Independent A and B boards."
+      }
+    },
+    {
+      "case": "shuffled",
+      "expected_success": true,
+      "passed": true,
+      "result": {
+        "status": true,
+        "score": {
+          "public_a": 1.0,
+          "public_detail": {
+            "MacroF1": 1.0
+          },
+          "private_b": 1.0,
+          "private_detail": {
+            "MacroF1": 1.0
+          }
+        },
+        "msg": "Success! Independent A and B boards."
+      }
+    },
+    {
+      "case": "missing_row",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Prediction IDs must exactly cover the official IDs for that board."
+      }
+    },
+    {
+      "case": "duplicate_id",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Duplicate sample ID."
+      }
+    },
+    {
+      "case": "unknown_id",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Prediction IDs must exactly cover the official IDs for that board."
+      }
+    },
+    {
+      "case": "wrong_header",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "CSV header must be sample_id,species in that order."
+      }
+    },
+    {
+      "case": "extra_column",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "CSV header must be sample_id,species in that order."
+      }
+    },
+    {
+      "case": "ragged_extra_field",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Every CSV row must contain exactly two fields."
+      }
+    },
+    {
+      "case": "ragged_missing_field",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Every CSV row must contain exactly two fields."
+      }
+    },
+    {
+      "case": "empty_id",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Sample IDs must be non-empty and have no outer whitespace."
+      }
+    },
+    {
+      "case": "id_whitespace",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Sample IDs must be non-empty and have no outer whitespace."
+      }
+    },
+    {
+      "case": "invalid_class",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Species must be Adelie, Chinstrap, or Gentoo."
+      }
+    },
+    {
+      "case": "empty_prediction",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Species must be Adelie, Chinstrap, or Gentoo."
+      }
+    },
+    {
+      "case": "nan_prediction",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Species must be Adelie, Chinstrap, or Gentoo."
+      }
+    },
+    {
+      "case": "inf_prediction",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Species must be Adelie, Chinstrap, or Gentoo."
+      }
+    },
+    {
+      "case": "bad_encoding",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "CSV must be valid UTF-8 and well-formed."
+      }
+    },
+    {
+      "case": "empty_csv",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "CSV header must be sample_id,species in that order."
+      }
+    },
+    {
+      "case": "extra_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "nested_path",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "path_traversal",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "duplicate_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "symlink",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP members must be regular files."
+      }
+    },
+    {
+      "case": "directory_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP members must be regular files."
+      }
+    },
+    {
+      "case": "oversize_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Each CSV must not exceed 64 KiB."
+      }
+    },
+    {
+      "case": "no_members",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "corrupt_archive",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Invalid or unsupported ZIP archive."
+      }
+    },
+    {
+      "case": "missing_archive",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "submission.zip is missing."
+      }
+    },
+    {
+      "case": "oversize_archive",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Archive exceeds 128 KiB."
+      }
+    },
+    {
+      "case": "encrypted_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Encrypted ZIP members are not accepted."
+      }
+    },
+    {
+      "case": "missing_official_labels",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Official scoring data is unavailable or invalid; contact organizer."
+      }
+    },
+    {
+      "case": "missing_B_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "missing_A_member",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "legacy_single_csv",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "ZIP root must contain exactly submission_val.csv and submission_test.csv."
+      }
+    },
+    {
+      "case": "swapped_boards",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Prediction IDs must exactly cover the official IDs for that board."
+      }
+    },
+    {
+      "case": "A_ids_used_for_B",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Prediction IDs must exactly cover the official IDs for that board."
+      }
+    },
+    {
+      "case": "B_invalid_class",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Species must be Adelie, Chinstrap, or Gentoo."
+      }
+    },
+    {
+      "case": "official_boards_overlap",
+      "expected_success": false,
+      "passed": true,
+      "result": {
+        "status": false,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Official scoring data is unavailable or invalid; contact organizer."
+      }
+    },
+    {
+      "case": "A_changed_B_unchanged",
+      "expected_success": true,
+      "passed": true,
+      "result": {
+        "status": true,
+        "score": {
+          "public_a": 0.0,
+          "public_detail": {
+            "MacroF1": 0.0
+          },
+          "private_b": 1.0,
+          "private_detail": {
+            "MacroF1": 1.0
+          }
+        },
+        "msg": "Success! Independent A and B boards."
+      }
+    },
+    {
+      "case": "B_changed_A_unchanged",
+      "expected_success": true,
+      "passed": true,
+      "result": {
+        "status": true,
+        "score": {
+          "public_a": 1.0,
+          "public_detail": {
+            "MacroF1": 1.0
+          },
+          "private_b": 0.0,
+          "private_detail": {
+            "MacroF1": 0.0
+          }
+        },
+        "msg": "Success! Independent A and B boards."
+      }
+    }
+  ],
+  "passed": 39,
+  "total": 39
+}
