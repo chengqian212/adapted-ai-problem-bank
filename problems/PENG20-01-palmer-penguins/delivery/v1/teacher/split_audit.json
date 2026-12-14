@@ -1,0 +1,25 @@
+{
+  "seed": 20261214,
+  "source_rows": 344,
+  "complete_rows": 342,
+  "excluded_source_data_rows": [
+    4,
+    272
+  ],
+  "counts": {
+    "train": {
+      "Gentoo": 98,
+      "Chinstrap": 54,
+      "Adelie": 121
+    },
+    "test": {
+      "Adelie": 30,
+      "Chinstrap": 14,
+      "Gentoo": 25
+    }
+  },
+  "source_rows_disjoint": true,
+  "four_feature_keys_unique": true,
+  "holdout_is_public_historical_data": true,
+  "independent_b_set": false
+}

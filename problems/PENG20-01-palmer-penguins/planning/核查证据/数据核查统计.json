@@ -1,0 +1,49 @@
+{
+  "rows": 344,
+  "columns": [
+    "species",
+    "island",
+    "bill_length_mm",
+    "bill_depth_mm",
+    "flipper_length_mm",
+    "body_mass_g",
+    "sex",
+    "year"
+  ],
+  "species": {
+    "Adelie": 152,
+    "Gentoo": 124,
+    "Chinstrap": 68
+  },
+  "missing": {
+    "species": 0,
+    "island": 0,
+    "bill_length_mm": 2,
+    "bill_depth_mm": 2,
+    "flipper_length_mm": 2,
+    "body_mass_g": 2,
+    "sex": 11,
+    "year": 0
+  },
+  "complete_four_measurements": 342,
+  "complete_species": {
+    "Adelie": 151,
+    "Gentoo": 123,
+    "Chinstrap": 68
+  },
+  "island_species": {
+    "Biscoe": {
+      "Adelie": 44,
+      "Gentoo": 124
+    },
+    "Dream": {
+      "Adelie": 56,
+      "Chinstrap": 68
+    },
+    "Torgersen": {
+      "Adelie": 52
+    }
+  },
+  "four_feature_keys": 342,
+  "conflicting_four_feature_keys": 0
+}

@@ -1,0 +1,139 @@
+{
+  "checked_date": "2026-12-14",
+  "base_file": "自有赛题库.base",
+  "base_sha256": "848bb973f84e0c4964630b91513699836a50e5d2ffb52b62fdc3d42272247c9e",
+  "table": "系列赛",
+  "view": "候选池",
+  "filter": {
+    "conjunction": "and",
+    "conditions": [
+      {
+        "conditionId": "conEoZCr0Z",
+        "fieldId": "fldltCwhNY",
+        "fieldType": 3,
+        "operator": "contains",
+        "value": [
+          "optgXESoGx"
+        ]
+      }
+    ]
+  },
+  "filtered_count": 47,
+  "filtered_position": 29,
+  "raw_position": 49,
+  "record_id": "reczz28eZPWrp0O9",
+  "series": {
+    "子题数": 1,
+    "系列名": [
+      "Palmer Penguins 教学数据（基准改编）"
+    ],
+    "赛事类型": "打榜赛",
+    "来源": "GitHub 开源",
+    "原题链接": [
+      "https://allisonhorst.github.io/palmerpenguins/"
+    ],
+    "公开属性": "可公开",
+    "ProblemHub 系列 ID": null,
+    "赛题": [
+      "reczz28eZPwWNlaR"
+    ],
+    "数据托管位置": [
+      "GitHub"
+    ],
+    "备注": [
+      "11-27 委托 177 新增；许可类别：可商用改编；推荐：建议纳入。作者为替代 iris 教学发布的数据包；不作为正式高区分度竞赛。"
+    ],
+    "届次": [
+      "2020 发布"
+    ],
+    "版权或许可": [
+      "作者数据包 CC0。引用原始观测项目；不使用另有署名条件的插画。"
+    ],
+    "状态": "候选",
+    "ProblemHub 链接": null,
+    "综合赛真题": null
+  },
+  "linked_record_id": "reczz28eZPwWNlaR",
+  "problem": {
+    "开源仓库": [
+      "https://github.com/allisonhorst/palmerpenguins"
+    ],
+    "ProblemHub 子题 ID": null,
+    "简介": [
+      "给出喙长、喙深、鳍长和体重，输出三种企鹅的预测类别。屏蔽岛屿和物种字段。"
+    ],
+    "难度": null,
+    "检查日期": 1795708800000,
+    "评测指标": [
+      "自拟：三类宏平均 F1。"
+    ],
+    "算力": "CPU",
+    "有评分脚本或答案": "有",
+    "许可类别": "可商用改编",
+    "是否副本": null,
+    "版权或许可": [
+      "作者数据包 CC0。引用原始观测项目；不使用另有署名条件的插画。"
+    ],
+    "证据链接": [
+      "https://allisonhorst.github.io/palmerpenguins/ | https://github.com/allisonhorst/palmerpenguins/tree/main/inst/extdata | https://github.com/allisonhorst/palmerpenguins"
+    ],
+    "备用链接": null,
+    "有 baseline": "无",
+    "方向标签": [
+      "表格数据"
+    ],
+    "推荐": "建议纳入",
+    "题名": [
+      "【基准改编】用体形测量区分三种企鹅"
+    ],
+    "状态": "候选",
+    "数据集完整": "完整",
+    "上线可行性": "需改编",
+    "备注": [
+      "原始标签全公开；题面、划分与指标均是改编建议。"
+    ],
+    "题目编号": [
+      "PENG20-01"
+    ],
+    "数据托管位置": [
+      "GitHub"
+    ],
+    "提交方式": [
+      "拟：提交 Notebook，离线生成逐样本预测表。"
+    ],
+    "数据链接": [
+      "https://github.com/allisonhorst/palmerpenguins/tree/main/inst/extdata"
+    ],
+    "推荐理由": [
+      "344条记录便于初中生画图理解分类；宜做练习榜，不宜做选拔。"
+    ],
+    "适合学段": [
+      "初中"
+    ],
+    "核查说明": null,
+    "数据可下载": "是",
+    "数据大小": [
+      "344条记录"
+    ],
+    "是否可售卖": "改编可售",
+    "售卖说明": [
+      "许可允许商用，按许可署名；需按推荐理由改编（如自行生成测例）后再售。"
+    ],
+    "所属系列": [
+      "reczz28eZPWrp0O9"
+    ],
+    "用户筛选": null,
+    "原题链接": [
+      "https://allisonhorst.github.io/palmerpenguins/"
+    ],
+    "公开属性": "可公开",
+    "任务类型": [
+      "物种分类"
+    ],
+    "其他编号": null,
+    "学科": [
+      "生物"
+    ],
+    "ProblemHub 链接": null
+  }
+}

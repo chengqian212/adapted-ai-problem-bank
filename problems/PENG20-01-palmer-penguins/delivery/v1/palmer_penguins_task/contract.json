@@ -1,0 +1,71 @@
+{
+  "task_id": "PENG20-01",
+  "short_name": "palmer_penguins",
+  "version": "v1",
+  "purpose": [
+    "commercial_course",
+    "historical_practice"
+  ],
+  "distribution": "internal",
+  "new_work_open_source_license": "not_assigned",
+  "train_rows": 273,
+  "test_rows": 69,
+  "features": [
+    "bill_length_mm",
+    "bill_depth_mm",
+    "flipper_length_mm",
+    "body_mass_g"
+  ],
+  "target": "species",
+  "classes": [
+    "Adelie",
+    "Chinstrap",
+    "Gentoo"
+  ],
+  "split_seed": 20261214,
+  "cv": {
+    "folds": 5,
+    "stratified": true,
+    "shuffle": true,
+    "seed": 20261214,
+    "scope": "train_only"
+  },
+  "submission_notebook": "submission.ipynb",
+  "output": "submission.zip",
+  "zip_members": [
+    "submission.csv"
+  ],
+  "columns": [
+    "sample_id",
+    "species"
+  ],
+  "test_path_env": "DATA_PATH",
+  "test_path_fallback": "./test",
+  "metric": "MacroF1",
+  "metric_range": [
+    0,
+    1
+  ],
+  "direction": "higher_is_better",
+  "score_command": "python metrics.py",
+  "score_output": "score.json",
+  "score_fields": {
+    "public_a": "single 69-row holdout MacroF1",
+    "private_b": "compatibility mirror of public_a; NOT an independent B score"
+  },
+  "score_format_exception": "Single evaluation set explicitly approved by user; no A/B partition.",
+  "platform_single_board_configuration": "pending verification; disable independent B display",
+  "max_archive_bytes": 131072,
+  "max_member_bytes": 65536,
+  "invalid_submission": "status=false, numeric score fields zero, exit code 1",
+  "gpu_required": false,
+  "provisional_limits": {
+    "cpu_cores": 2,
+    "ram_gib": 2,
+    "notebook_seconds": 180,
+    "scoring_seconds": 30
+  },
+  "online_validation": "not_run",
+  "organization": "pending",
+  "platform": "pending"
+}

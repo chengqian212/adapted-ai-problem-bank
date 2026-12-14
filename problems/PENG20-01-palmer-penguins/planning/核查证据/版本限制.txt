@@ -1,0 +1,2 @@
+GitHub commit API unavailable: HTTP Error 403: rate limit exceeded
+Downloaded from main; file SHA256 identifies the inspected bytes. Commit remains unverified.

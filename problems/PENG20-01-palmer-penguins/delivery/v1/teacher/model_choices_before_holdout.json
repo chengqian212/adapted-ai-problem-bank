@@ -1,0 +1,128 @@
+[
+  {
+    "method": "majority_baseline",
+    "features": [
+      "bill_length_mm",
+      "bill_depth_mm",
+      "flipper_length_mm",
+      "body_mass_g"
+    ],
+    "best_params": {},
+    "selection_cv_mean": 0.2047306069457968,
+    "selection_cv_std": 0.0021432063979278096,
+    "selection_cv_folds": [
+      0.20253164556962025,
+      0.20253164556962025,
+      0.20833333333333334,
+      0.20512820512820515,
+      0.20512820512820515
+    ],
+    "cv_search_and_refit_seconds": 0.010053400001197588
+  },
+  {
+    "method": "shallow_tree",
+    "features": [
+      "bill_length_mm",
+      "bill_depth_mm",
+      "flipper_length_mm",
+      "body_mass_g"
+    ],
+    "best_params": {
+      "max_depth": 3
+    },
+    "selection_cv_mean": 0.92534228516505,
+    "selection_cv_std": 0.01144146987034756,
+    "selection_cv_folds": [
+      0.9066666666666667,
+      0.9352451433857539,
+      0.9277605779153767,
+      0.9189892233370495,
+      0.9380498145204029
+    ],
+    "cv_search_and_refit_seconds": 0.04930230000172742
+  },
+  {
+    "method": "random_forest",
+    "features": [
+      "bill_length_mm",
+      "bill_depth_mm",
+      "flipper_length_mm",
+      "body_mass_g"
+    ],
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "selection_cv_mean": 0.9736870748299319,
+    "selection_cv_std": 0.02490671237946233,
+    "selection_cv_folds": [
+      0.9773242630385487,
+      1.0,
+      0.9533333333333333,
+      0.9377777777777778,
+      1.0
+    ],
+    "cv_search_and_refit_seconds": 2.9434646000008797
+  },
+  {
+    "method": "body_mass_only",
+    "features": [
+      "body_mass_g"
+    ],
+    "best_params": {
+      "logisticregression__C": 0.1
+    },
+    "selection_cv_mean": 0.5512080337239185,
+    "selection_cv_std": 0.03394082308530253,
+    "selection_cv_folds": [
+      0.5052602436323367,
+      0.5895710681244744,
+      0.5412704974507373,
+      0.5289473684210526,
+      0.5909909909909911
+    ],
+    "cv_search_and_refit_seconds": 0.0916536000004271
+  },
+  {
+    "method": "bill_pair",
+    "features": [
+      "bill_length_mm",
+      "bill_depth_mm"
+    ],
+    "best_params": {
+      "logisticregression__C": 100.0
+    },
+    "selection_cv_mean": 0.9335739188710749,
+    "selection_cv_std": 0.03799208412033002,
+    "selection_cv_folds": [
+      0.9246926840911803,
+      1.0,
+      0.8816605616605617,
+      0.9334819769602379,
+      0.9280343716433941
+    ],
+    "cv_search_and_refit_seconds": 0.11279619999913848
+  },
+  {
+    "method": "reference_logistic",
+    "features": [
+      "bill_length_mm",
+      "bill_depth_mm",
+      "flipper_length_mm",
+      "body_mass_g"
+    ],
+    "best_params": {
+      "logisticregression__C": 10.0
+    },
+    "selection_cv_mean": 0.99114786216676,
+    "selection_cv_std": 0.010847096268889833,
+    "selection_cv_folds": [
+      0.9773242630385487,
+      1.0,
+      1.0,
+      0.9784150477952513,
+      1.0
+    ],
+    "cv_search_and_refit_seconds": 0.09388240000043879
+  }
+]

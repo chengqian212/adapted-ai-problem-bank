@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\Python310\\python.exe",
+    "metrics.py"
+  ],
+  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\reference\\mounted\\judge",
+  "returncode": 0,
+  "wall_seconds": 0.17964299999948707,
+  "sampled_peak_tree_rss_mib": 14.26953125,
+  "sampled_tree_cpu_seconds": 0.078125,
+  "sample_interval_seconds": 0.05
+}

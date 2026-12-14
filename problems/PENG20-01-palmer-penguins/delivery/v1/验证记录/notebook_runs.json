@@ -1,0 +1,206 @@
+[
+  {
+    "solution": "baseline",
+    "mode": "local",
+    "notebook_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "-m",
+        "nbconvert",
+        "--to",
+        "notebook",
+        "--execute",
+        "submission.ipynb",
+        "--ExecutePreprocessor.kernel_name=python3",
+        "--ExecutePreprocessor.timeout=180",
+        "--output",
+        "executed.ipynb"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\baseline\\local\\player",
+      "returncode": 0,
+      "wall_seconds": 24.297618499997043,
+      "sampled_peak_tree_rss_mib": 240.8203125,
+      "sampled_tree_cpu_seconds": 4.875,
+      "sample_interval_seconds": 0.05
+    },
+    "scorer_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "metrics.py"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\baseline\\local\\judge",
+      "returncode": 0,
+      "wall_seconds": 0.18492219999825465,
+      "sampled_peak_tree_rss_mib": 15.64453125,
+      "sampled_tree_cpu_seconds": 0.078125,
+      "sample_interval_seconds": 0.05
+    },
+    "score": {
+      "status": true,
+      "score": {
+        "public_a": 0.20202020202020202,
+        "public_detail": {
+          "MacroF1": 0.20202020202020202
+        },
+        "private_b": 0.20202020202020202,
+        "private_detail": {
+          "MacroF1": 0.20202020202020202
+        }
+      },
+      "msg": "Success! Single holdout; private_b mirrors public_a."
+    }
+  },
+  {
+    "solution": "baseline",
+    "mode": "mounted",
+    "notebook_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "-m",
+        "nbconvert",
+        "--to",
+        "notebook",
+        "--execute",
+        "submission.ipynb",
+        "--ExecutePreprocessor.kernel_name=python3",
+        "--ExecutePreprocessor.timeout=180",
+        "--output",
+        "executed.ipynb"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\baseline\\mounted\\player",
+      "returncode": 0,
+      "wall_seconds": 21.372305799999594,
+      "sampled_peak_tree_rss_mib": 241.4296875,
+      "sampled_tree_cpu_seconds": 5.453125,
+      "sample_interval_seconds": 0.05
+    },
+    "scorer_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "metrics.py"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\baseline\\mounted\\judge",
+      "returncode": 0,
+      "wall_seconds": 0.16712880000341102,
+      "sampled_peak_tree_rss_mib": 15.54296875,
+      "sampled_tree_cpu_seconds": 0.09375,
+      "sample_interval_seconds": 0.05
+    },
+    "score": {
+      "status": true,
+      "score": {
+        "public_a": 0.20202020202020202,
+        "public_detail": {
+          "MacroF1": 0.20202020202020202
+        },
+        "private_b": 0.20202020202020202,
+        "private_detail": {
+          "MacroF1": 0.20202020202020202
+        }
+      },
+      "msg": "Success! Single holdout; private_b mirrors public_a."
+    }
+  },
+  {
+    "solution": "reference",
+    "mode": "local",
+    "notebook_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "-m",
+        "nbconvert",
+        "--to",
+        "notebook",
+        "--execute",
+        "submission.ipynb",
+        "--ExecutePreprocessor.kernel_name=python3",
+        "--ExecutePreprocessor.timeout=180",
+        "--output",
+        "executed.ipynb"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\reference\\local\\player",
+      "returncode": 0,
+      "wall_seconds": 21.038029400002415,
+      "sampled_peak_tree_rss_mib": 244.53125,
+      "sampled_tree_cpu_seconds": 5.15625,
+      "sample_interval_seconds": 0.05
+    },
+    "scorer_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "metrics.py"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\reference\\local\\judge",
+      "returncode": 0,
+      "wall_seconds": 0.11732080000001588,
+      "sampled_peak_tree_rss_mib": 14.3203125,
+      "sampled_tree_cpu_seconds": 0.0625,
+      "sample_interval_seconds": 0.05
+    },
+    "score": {
+      "status": true,
+      "score": {
+        "public_a": 1.0,
+        "public_detail": {
+          "MacroF1": 1.0
+        },
+        "private_b": 1.0,
+        "private_detail": {
+          "MacroF1": 1.0
+        }
+      },
+      "msg": "Success! Single holdout; private_b mirrors public_a."
+    }
+  },
+  {
+    "solution": "reference",
+    "mode": "mounted",
+    "notebook_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "-m",
+        "nbconvert",
+        "--to",
+        "notebook",
+        "--execute",
+        "submission.ipynb",
+        "--ExecutePreprocessor.kernel_name=python3",
+        "--ExecutePreprocessor.timeout=180",
+        "--output",
+        "executed.ipynb"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\reference\\mounted\\player",
+      "returncode": 0,
+      "wall_seconds": 21.133235599998443,
+      "sampled_peak_tree_rss_mib": 244.44140625,
+      "sampled_tree_cpu_seconds": 5.5,
+      "sample_interval_seconds": 0.05
+    },
+    "scorer_resource": {
+      "command": [
+        "D:\\Python310\\python.exe",
+        "metrics.py"
+      ],
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\PalmerPenguins_本地交付_v1\\验证记录\\reference\\mounted\\judge",
+      "returncode": 0,
+      "wall_seconds": 0.17964299999948707,
+      "sampled_peak_tree_rss_mib": 14.26953125,
+      "sampled_tree_cpu_seconds": 0.078125,
+      "sample_interval_seconds": 0.05
+    },
+    "score": {
+      "status": true,
+      "score": {
+        "public_a": 1.0,
+        "public_detail": {
+          "MacroF1": 1.0
+        },
+        "private_b": 1.0,
+        "private_detail": {
+          "MacroF1": 1.0
+        }
+      },
+      "msg": "Success! Single holdout; private_b mirrors public_a."
+    }
+  }
+]

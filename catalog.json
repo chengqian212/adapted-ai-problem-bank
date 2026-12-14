@@ -1,0 +1,19 @@
+{
+  "repository_name": "adapted-ai-problem-bank",
+  "visibility": "public",
+  "new_work_license": "not_assigned",
+  "problems": [
+    {
+      "id": "PENG20-01",
+      "slug": "palmer-penguins",
+      "path": "problems/PENG20-01-palmer-penguins",
+      "status": "local_tested_platform_pending",
+      "train_rows": 273,
+      "test_rows": 69,
+      "primary_metric": "MacroF1",
+      "baseline": 0.20202020202020202,
+      "reference": 1.0
+    }
+  ],
+  "publication_note": "User explicitly requested a public GitHub repository; historical internal-delivery reports preserved."
+}

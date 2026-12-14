@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "source_hashes": "4/4 match stored manifest",
+  "rows": 344,
+  "complete_rows": 342,
+  "unique_measurement_keys": 342,
+  "label_conflicts": 0,
+  "templates": [
+    {
+      "file": "出题Skill工作流.md",
+      "byte_identical_to_zip_member": true
+    },
+    {
+      "file": "方案报告模板.md",
+      "byte_identical_to_zip_member": true
+    },
+    {
+      "file": "落地报告模板.md",
+      "byte_identical_to_zip_member": true
+    },
+    {
+      "file": "题包交接表.md",
+      "byte_identical_to_zip_member": true
+    }
+  ],
+  "new_training_or_evaluation_files_created": false
+}
