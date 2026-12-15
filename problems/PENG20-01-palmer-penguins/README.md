@@ -15,7 +15,7 @@
 
 - [方案确认记录](delivery/v2/方案确认记录.md)
 - [落地报告v2](delivery/v2/落地报告_v2.md)
-- [上线预填表](delivery/v2/上线预填表.md)：待确认项均加粗；上传平台之前与东奕汐对齐。
+- [上线预填表](delivery/v2/上线预填表_Palmer%20Penguins企鹅体形分类.md)：待确认项均加粗；上传平台之前与东奕汐对齐。
 - [本地交接表预填稿](delivery/v2/题包交接表_本地预填.md)
 - [中文题面](delivery/v2/palmer_penguins_task/problem.md)／[英文题面](delivery/v2/palmer_penguins_task/problem_en.md)
 - [选手包](delivery/v2/palmer_penguins_player_v2.zip)

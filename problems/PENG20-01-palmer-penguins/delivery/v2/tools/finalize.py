@@ -289,7 +289,7 @@ def main():
     for old,new in vals.items():prefill=prefill.replace(old,new)
     assert '@@' not in prefill
     prefill=re.sub(r'(?:\*\*)?待确认(?:\*\*)?','**待确认**',prefill)
-    write(ROOT/'上线预填表.md',prefill)
+    write(ROOT/'上线预填表_Palmer Penguins企鹅体形分类.md',prefill)
     write(ROOT/'方案确认记录.md',f'''# PENG20-01 已确认方案（题包v2）
 
 日期：2026-12-14。本记录是当前实施依据，旧版仅在Git历史中保留，不额外保存重复本地题包。
@@ -367,6 +367,7 @@ tools/finalize.py从实际结果生成报告和包。测试证据在验证记录
 | “待确认都加粗” | 上线预填表所有待确认词 | 已落实 |
 | 建公有GitHub仓库上传本题；不保留重复本地归档 | 当前只维护仓库delivery/v2；旧版由Git历史追溯 | 已落实本地；本轮结果完成后推送 |
 | “这道题是新建的，确认一下先。” | 已确认新建赛事，删除续填分支；草稿ID创建后回填；本轮仅更新资料 | 已落实 |
+| 预填表文件名加上项目名称，便于转发识别 | 上线预填表_Palmer Penguins企鹅体形分类.md；正文标题、导航和交付包同步更新 | 已落实 |
 | 用户新要求记入清单，事实／设定／待确认分开 | 本附表、方案确认与上线预填表 | 已落实 |
 | 固定当前划分及参数，补做去标准化和逐特征消融，并将结果分析补进落地报告、同步GitHub | 第7.2节及analysis/固定参数消融的脚本、结果、逐折与逐条证据 | 已完成实验和报告补充；不改正式模型及切分 |
 '''
@@ -394,7 +395,7 @@ v2/
 ├── teacher/method_comparison.json / *_val_predictions.csv / *_test_predictions.csv
 ├── tools/build.py / compare.py / verify.py / finalize.py
 ├── 验证记录/                                   4次执行、评分、资源、异常案例
-├── 方案确认记录.md / 上线预填表.md / 题包交接表_本地预填.md
+├── 方案确认记录.md / 上线预填表_Palmer Penguins企鹅体形分类.md / 题包交接表_本地预填.md
 ├── SHA256SUMS.json / archives_sha256.json
 └── palmer_penguins_*_v2.zip                    player、train、test、metrics、internal
 ```
@@ -587,7 +588,7 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
     write(ROOT/'README.md','''# Palmer Penguins 本地交付 v2
 
 当前唯一维护版本：308训练、A17、B17（90%/5%/5%最大余数取整）；三组互不重叠，A/B独立MacroF1，无镜像字段。
-先读方案确认记录.md、落地报告_v2.md和上线预填表.md。教师标准题包含评分答案，不整体挂给选手；player ZIP排除教师材料。
+先读方案确认记录.md、落地报告_v2.md和上线预填表_Palmer Penguins企鹅体形分类.md。教师标准题包含评分答案，不整体挂给选手；player ZIP排除教师材料。
 用户授权公有GitHub，数据／答案公开，按历史练习使用；不添加成品开源许可证，不用原插画。
 旧版不保留额外本地副本，由Git历史追溯。平台与组织待确认，尚未线上上传或验分。
 ''')
