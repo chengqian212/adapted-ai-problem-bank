@@ -28,7 +28,10 @@
         0.05
       ],
       "scorer_tests_passed": 39,
-      "delivery_path": "problems/PENG20-01-palmer-penguins/delivery/v2"
+      "delivery_path": "problems/PENG20-01-palmer-penguins",
+      "task_path": "problems/PENG20-01-palmer-penguins/题包",
+      "archives_path": "problems/PENG20-01-palmer-penguins/上传包",
+      "reports_path": "problems/PENG20-01-palmer-penguins/报告"
     }
   ],
   "publication_note": "User explicitly requested a public GitHub repository; historical internal-delivery reports preserved."

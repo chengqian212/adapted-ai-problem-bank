@@ -1,48 +1,47 @@
-# PENG20-01 · Palmer Penguins 教学基准改编
+# PENG20-01 · Palmer Penguins 教学基准
 
-用途：商业课程兼历史练习，面向初中入门；公开历史数据，不能作为秘密答案的新盲榜。
+商业课程兼历史练习，面向初中入门。308条训练、A榜17条、B榜17条，三组独立；A/B分别以三类宏平均F1评分。
 
-- 任务：用喙长、喙深、鳍肢长和体重预测三种企鹅。
-- **当前v2切分：训练308条、A榜17条、B榜17条，三者互不重叠。**
-- 比例：90%/5%/5%，342条按最大余数取整；实际90.0585%/4.9708%/4.9708%。
-- 指标：A/B各自三类宏平均F1；参数选择只用训练内部5折分层交叉验证。
-- Baseline A/B：**0.1944444444 / 0.2133333333**。
-- Ref A/B：**1.0000000000 / 1.0000000000**。
-- 验证：两份Notebook×local／DATA_PATH挂载四次完整执行；**39/39**评分案例通过，含A/B独立性测试。
-- 权利：上游数据包CC0，保留原始观测引用；未用原插画；按用户要求GitHub公有，成品未指定开源许可证。
+## 从这里找文件
 
-## 原创赛事封面
+| 目录 | 内容与用途 |
+|---|---|
+| [题包](题包/) | 最终标准题包：中英文题面、Baseline、训练和双榜输入、评分器、答案及封面。含评分答案，不能整体发给选手。 |
+| [上传包](上传包/) | 平台用train／test／metrics三个ZIP、选手练习ZIP和完整交接ZIP。 |
+| [报告](报告/) | 上线预填表、交接表、落地报告、SOP复核与原题诊断。 |
+| [教师材料](教师材料/) | 参考解、划分映射、原始快照、方法对照与消融分析。 |
+| [验证记录](验证记录/) | Notebook执行记录、实际预测、评分结果、环境与异常提交案例。 |
+| [工具](工具/) | 制数、比较、验证、报告和打包脚本。 |
 
-[中文版封面](delivery/v2/palmer_penguins_task/fig/cover_zh_1920x1080.png)／[英文版封面](delivery/v2/palmer_penguins_task/fig/cover_en_1920x1080.png)，均1920×1080、16:9 PNG且≤5 MB；不使用原作者插画。
+## 常用入口
 
-## 当前资料
+- [上线预填表](报告/上线预填表_Palmer%20Penguins企鹅体形分类.md)：上传前与东奕汐对齐，未确定的值加粗标注。
+- [题包交接表](报告/题包交接表_本地预填.md)／[落地报告](报告/落地报告_v2.md)。
+- [SOP逐项复核](报告/SOP逐项复核报告_Palmer%20Penguins企鹅体形分类.md)／[中英文上线文案](报告/上线基础配置文案_Palmer%20Penguins企鹅体形分类.md)。
+- [中文题面](题包/problem.md)／[英文题面](题包/problem_en.md)。
+- [选手练习包](上传包/palmer_penguins_player_v2.zip)：不含评分答案和参考解。
+- [完整交接包](上传包/palmer_penguins_internal_v2.zip)：含教师材料及验证记录，不发给选手。
+- [中文封面](题包/fig/cover_zh_1920x1080.png)／[英文封面](题包/fig/cover_en_1920x1080.png)：原创1920×1080、16:9 PNG，各小于5 MB。
+- [目录整理说明](报告/目录整理说明.md)。
 
-- [方案确认记录](delivery/v2/方案确认记录.md)
-- [落地报告v2](delivery/v2/落地报告_v2.md)
-- [上线预填表](delivery/v2/上线预填表_Palmer%20Penguins企鹅体形分类.md)：待确认项均加粗；上传平台之前与东奕汐对齐。
-- [本地交接表预填稿](delivery/v2/题包交接表_本地预填.md)
-- [中文题面](delivery/v2/palmer_penguins_task/problem.md)／[英文题面](delivery/v2/palmer_penguins_task/problem_en.md)
-- [选手包](delivery/v2/palmer_penguins_player_v2.zip)
-- [教师完整交付包](delivery/v2/palmer_penguins_internal_v2.zip)：含答案、Ref和测试证据，按用户要求公开。
-- [来源和原始观测项目引用](delivery/v2/palmer_penguins_task/provenance/SOURCES.md)
-- [原始诊断与历史方案](planning/)：供追溯，当前以v2确认记录为准。
+## 上传哪些文件
 
-## A/B契约
+平台资源分别使用`上传包/palmer_penguins_train_v2.zip`、`palmer_penguins_test_v2.zip`、`palmer_penguins_metrics_v2.zip`。
+选手代码提交为`submission.ipynb`，运行后生成`submission.zip`，内部是`submission_val.csv`和`submission_test.csv`。
+项目文件版本仍为v2，目录版本由Git管理，不保留delivery/v2或额外归档副本。
 
-A为`test/val.csv`，B为`test/test.csv`，各17条不同记录。`submission.zip`根目录包含
-`submission_val.csv`和`submission_test.csv`，每份各17行`sample_id,species`。
-评分字段`public_a`只算A，`private_b`只算B，**不再使用镜像分数**。
-两榜恰好同分也不表示样本相同，数据独立性由源行、ID和四测量组合无交集以及评分测试验证。
+## 复跑
 
-每榜只有17条，小分差波动明显，仅用于教学练习。A/B标签仍可从公开源表恢复，不宣称互联网保密。
+从本题目录执行：
 
-## 复现与版本
+```sh
+python -m pip install -r 题包/requirements.txt -r 工具/requirements-test.txt
+python 工具/sop_audit.py
+```
 
-依赖和命令见[教师README](delivery/v2/palmer_penguins_task/README_delivery.md)。
-`tools/build.py`使用随附源快照固定种子重建；`tools/verify.py --output-dir 新空目录`复跑两份解及评分测试。
-`tools/finalize.py`依据本次实际结果更新文档、交付ZIP及哈希。
+`工具/build.py`从固定快照重建；`工具/verify.py --output-dir 新空目录`运行两份解与评分案例；`工具/finalize.py`更新报告、ZIP及哈希。
+详见[运行说明](题包/README_delivery.md)。
 
-本地只维护delivery/v2。旧273/69及镜像方案已撤销，旧题包由Git历史追溯，不额外复制归档。
-平台、组织、资源／扣费项目、镜像、真实挂载、权限、赛程与试交仍待确认，未进行比赛平台上线。
-
-本轮SOP复核及遗漏补齐结果见[逐项复核报告](delivery/v2/SOP逐项复核报告_Palmer%20Penguins企鹅体形分类.md)，平台可粘贴素材见[中英文基础配置文案](delivery/v2/上线基础配置文案_Palmer%20Penguins企鹅体形分类.md)。
+Baseline A/B为0.1944444444／0.2133333333，Ref为1／1；固定种子20261214，调参仅用训练内部五折。
+原始数据CC0，保留[观测项目与来源引用](题包/provenance/SOURCES.md)；不用原作者插画，成品未指定开源许可证。
+本仓库按用户要求公开，历史标签可获取，不作为秘密答案的新盲榜。平台、组织、项目、权限、费用及真实试交尚未确认，未进行平台上线。

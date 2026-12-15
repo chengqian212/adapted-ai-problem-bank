@@ -8,1548 +8,1548 @@
     "bytes": 134
   },
   "catalog.json": {
-    "sha256": "bb6025d6db87a52f2573e6d040ab3509cbc14f542c862da5f1165cad3218ccfb",
-    "bytes": 1012
+    "sha256": "5ffaa00dcd66d81ae72a0bf83bbbb3c5be27a2acb607c6ab5fb9ebd447d23523",
+    "bytes": 1205
   },
-  "problems/PENG20-01-palmer-penguins/analysis/固定参数消融/input_compatibility.json": {
-    "sha256": "7c766d15ec34f831b20090ecd12f3736439d09ac3667775a3c54afb7f791d0fc",
-    "bytes": 522
+  "problems/PENG20-01-palmer-penguins/README.md": {
+    "sha256": "91273ad99bfb3a3239b7368d921fc4a58b6411fcd4a1d229141c71454d834600",
+    "bytes": 3121
   },
-  "problems/PENG20-01-palmer-penguins/analysis/固定参数消融/results.json": {
-    "sha256": "67ac5692c5e02c76c2095b1ffb2bba2cf70a65c881260f073a47e66a5e70797a",
-    "bytes": 87967
+  "problems/PENG20-01-palmer-penguins/SHA256SUMS.json": {
+    "sha256": "d7d3dd0098180cf096b3e75455c63270dab327db1485bb9af5b44d7bf9761dd0",
+    "bytes": 46994
   },
-  "problems/PENG20-01-palmer-penguins/analysis/固定参数消融/run_ablation.py": {
-    "sha256": "ae608f46bc9874258fb73e35a7a9fc75ab3bb861612604047ae67e4007f03d51",
-    "bytes": 8022
-  },
-  "problems/PENG20-01-palmer-penguins/analysis/固定参数消融/summary.csv": {
-    "sha256": "1be6020e20c862576dcadef03ed36b3b0d7509b447b830d8eb07a7b21844d04f",
-    "bytes": 907
-  },
-  "problems/PENG20-01-palmer-penguins/analysis/固定参数消融/实验报告.md": {
-    "sha256": "bbac42dcd08349736f97bf2e518a20bc788ff9004dc8e9e8e4ab9b7b58d5b928",
-    "bytes": 3755
-  },
-  "problems/PENG20-01-palmer-penguins/analysis/测试集规模诊断.md": {
-    "sha256": "e9ae7c0990797b3ea4120ca8ed498cbb0655b84c8931a4d22a170871b4d354c3",
-    "bytes": 3166
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/archives_sha256.json": {
-    "sha256": "dec6c9a67a43c19b86f7ec35c6667436f5c41e7a21feb057e8959436222bcb48",
+  "problems/PENG20-01-palmer-penguins/上传包/archives_sha256.json": {
+    "sha256": "234a14067d6e00a1b7f930b60a492b845e3cb8a6669cb222801a74ef53523d80",
     "bytes": 741
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_internal_v2.zip": {
-    "sha256": "1d03ab259ca9b7a16d4e376ee25a48a3740df261ae80b6463b625ec5b0bdd31e",
-    "bytes": 9283126
+  "problems/PENG20-01-palmer-penguins/上传包/palmer_penguins_internal_v2.zip": {
+    "sha256": "b4bcaecea995a5279d00c586a3da2e9a5de82d6ac8db127e77453dccffda98f7",
+    "bytes": 9379198
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_metrics_v2.zip": {
+  "problems/PENG20-01-palmer-penguins/上传包/palmer_penguins_metrics_v2.zip": {
     "sha256": "524ba2e717e0554e6fb44524264a2cc01d04177518049fa022aa290f8dbf61bf",
     "bytes": 2491
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_player_v2.zip": {
-    "sha256": "9a225a543dbffe89209522ad3078e0e719824d795edebed36c82443dfc25e8c7",
-    "bytes": 8872230
+  "problems/PENG20-01-palmer-penguins/上传包/palmer_penguins_player_v2.zip": {
+    "sha256": "0d5b061cc2a97cff705459e6e7e5b5a4eafe02bf24cd18b5c69206b981b6b061",
+    "bytes": 8872212
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/baseline.ipynb": {
-    "sha256": "0a0d6ca8e72bf1aa36cee84839848cf492c0ad555480628e8d2f3ff233090abd",
-    "bytes": 4425
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/contract.json": {
-    "sha256": "b5c73b3e93fcd239e2a51e0bb58e8f2d344a108c1f95f08926492eeb3a10880c",
-    "bytes": 2110
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/fig/cover_en_1920x1080.png": {
-    "sha256": "a9b7da12d3cfa4bf1190933d7ebcd898c538e28b00191cbe1ccdcd3e1387f40e",
-    "bytes": 4368295
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/fig/cover_generation.json": {
-    "sha256": "a0b8c6468d542650b6698b2e8420b3943478894381889f239ff6a87ffbeaffbc",
-    "bytes": 5344
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/fig/cover_validation.json": {
-    "sha256": "3375a4f42583e2023b9bf69dfc28b1dc158505afde20a895814fac8e7df0e35d",
-    "bytes": 905
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/fig/cover_zh_1920x1080.png": {
-    "sha256": "025916126554e35c0187669eb656dfae4476aa0d83327b99e1ac0fa156d7fc93",
-    "bytes": 4483846
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/fig/README.md": {
-    "sha256": "a24f1f5de33c25d41096341091ed6e75916970d4961a02fe11ff06e828567f2b",
-    "bytes": 1212
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/metrics/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/metrics/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/metrics/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/problem.md": {
-    "sha256": "a85c3a0e2b40671d927e9e297350284a66f53ebdd5cd755d6601ef059def2027",
-    "bytes": 4350
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/problem_en.md": {
-    "sha256": "16cfde85735ce7479c70a8fef9d7c425a2b55702cfebb7da700b8eaf9665a515",
-    "bytes": 4779
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/provenance/DATA_CC0_1.0.txt": {
-    "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
-    "bytes": 6966
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/provenance/source_manifest.json": {
-    "sha256": "14bf3374cea8f79f8d9027b9601626225ab98558849eb8ca6ea49d31e1d6e8fb",
-    "bytes": 1106
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/provenance/SOURCES.md": {
-    "sha256": "4a475b471ad74fe0abcf65f9b7ccd4dbab5c22395609fa651aecdb158abdc7c6",
-    "bytes": 1753
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/provenance/UPSTREAM_DESCRIPTION.txt": {
-    "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31",
-    "bytes": 1454
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/README_delivery.md": {
-    "sha256": "8651979a80a7be578d2fecabb285768056922718296f8d267172069906aca3e5",
-    "bytes": 3902
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/requirements.txt": {
-    "sha256": "c1becd24181d38ae792fff5d3605e0e1853c3f7e5b3e29121fdda8f4ba05a1cc",
-    "bytes": 102
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/test/sample_submission_test.csv": {
-    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
-    "bytes": 307
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/test/sample_submission_val.csv": {
-    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
-    "bytes": 290
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/test/test.csv": {
-    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
-    "bytes": 630
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/test/val.csv": {
-    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
-    "bytes": 613
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_task/train/train.csv": {
-    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
-    "bytes": 12888
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_test_v2.zip": {
+  "problems/PENG20-01-palmer-penguins/上传包/palmer_penguins_test_v2.zip": {
     "sha256": "33fd46f9609773ac9706dc8ecacf81da608e9e8818bb8a24f0d255e3ad044e02",
     "bytes": 1148
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_train_v2.zip": {
-    "sha256": "a8f3c4ea6fb6ca8e2d7b6802d289bd8afb1c129b2469778ba0183d1054c7c4da",
-    "bytes": 8500
+  "problems/PENG20-01-palmer-penguins/上传包/palmer_penguins_train_v2.zip": {
+    "sha256": "56862a55845acf46450e9c235556e73f9793c6266992f070c26ee8bf295733bb",
+    "bytes": 8489
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/README.md": {
-    "sha256": "154af2f91784fed5a748b9bd4812feada3be82884eb7472345c33e6939d616c4",
-    "bytes": 2152
+  "problems/PENG20-01-palmer-penguins/工具/build.py": {
+    "sha256": "669760e8be5b8132b98dd40cfb440f95247633db08b06d9885e4da446b085e02",
+    "bytes": 14843
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/SHA256SUMS.json": {
-    "sha256": "eaf54ae662982067a4e8833e3a6939fa8dd76dad0bee8764c00a549e20e5bc84",
-    "bytes": 43912
+  "problems/PENG20-01-palmer-penguins/工具/compare.py": {
+    "sha256": "659ba834e8efb94a72f5fed4e37d96da9205a8a64b85791c3e61af5c4e3ac145",
+    "bytes": 4465
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/SOP逐项复核报告_Palmer Penguins企鹅体形分类.md": {
-    "sha256": "c4a4abe29bd4d3abe4900d5d1e7337ad7c2da6068a4f73de0f494ca59791f50e",
-    "bytes": 8501
+  "problems/PENG20-01-palmer-penguins/工具/export_covers.ps1": {
+    "sha256": "e4532b9011dbfa2e559a3f1eb468bf00c063bbac3df8ea68a3e433a2b1bdcf25",
+    "bytes": 3111
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/bill_pair_test_predictions.csv": {
-    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
-    "bytes": 334
+  "problems/PENG20-01-palmer-penguins/工具/finalize.py": {
+    "sha256": "eb0d375b5a5ccf0a1dee5d255fb1c5612360e8e24046a807072e7b4d65eb9cb5",
+    "bytes": 46935
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/bill_pair_val_predictions.csv": {
-    "sha256": "ffbd1f50dc227842b6d1d559d195c018bb7c0f87ec29f7d19d8cfb81944da0f6",
-    "bytes": 320
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/body_mass_only_test_predictions.csv": {
-    "sha256": "21d9c71e649265b1cfd82497930f6c45377704197f87b1d2d21471a694b3d7b3",
-    "bytes": 325
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/body_mass_only_val_predictions.csv": {
-    "sha256": "97ba0b282600cee24ea33102f4ef525e28b37677570dbe4ee6360ca42eeb94cf",
-    "bytes": 308
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_license_inventory.json": {
-    "sha256": "e2cda57936563889f2677c8111df1ce4620dd33ca11274f31552745066e124a9",
-    "bytes": 100613
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/joblib/LICENSE.txt": {
-    "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a",
-    "bytes": 1527
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/numpy/LICENSE.txt": {
-    "sha256": "c214a65ee2a7dccd095c9fbb4d219e617dd42f9dbac359b1ac49e67020b03036",
-    "bytes": 47582
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/pandas/LICENSE": {
-    "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26",
-    "bytes": 1634
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/python-dateutil/LICENSE": {
-    "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
-    "bytes": 2889
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/pytz/LICENSE.txt": {
-    "sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8",
-    "bytes": 1088
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/scikit-learn/COPYING": {
-    "sha256": "1b74e02d0cb8e6502091124787fc91695b9dd92c9cb146d9d34830f9a300ab3c",
-    "bytes": 2628
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/scipy/LICENSE.txt": {
-    "sha256": "52590289e7b452fbfd949dacf50e2813e3612abb7c116e5c7a0c27a496b9c5ef",
-    "bytes": 47742
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/six/LICENSE": {
-    "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
-    "bytes": 1066
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/threadpoolctl/LICENSE": {
-    "sha256": "81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b",
-    "bytes": 1507
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/tzdata/LICENSE": {
-    "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
-    "bytes": 625
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/dependency_notices/tzdata/LICENSE_APACHE": {
-    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "bytes": 11357
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/majority_baseline_test_predictions.csv": {
-    "sha256": "8cdb0ee540b7eefc93eba20a4174c42206eb4299114387f4304e5bace4b734dc",
-    "bytes": 325
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/majority_baseline_val_predictions.csv": {
-    "sha256": "e47c235b3d290afea2c69e11b6425909005ed5873928837c400a1bb4d70aae0d",
-    "bytes": 308
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/method_comparison.json": {
-    "sha256": "57729ff554e60353d7e9cfe2bd4767121447bae53fb5b8a9ccc546f2575a4892",
-    "bytes": 22705
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/model_choices_before_holdout.json": {
-    "sha256": "e9067a399dc3f96de7e30b6b59a9988dfa1c8c8d15dda510837b349c975c734d",
-    "bytes": 3110
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/random_forest_test_predictions.csv": {
-    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
-    "bytes": 334
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/random_forest_val_predictions.csv": {
-    "sha256": "d1cb4536ed413ee1129f0c5f9081c74ddff32412da6fa270be51072d57062aa1",
-    "bytes": 323
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/reference_logistic_test_predictions.csv": {
-    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
-    "bytes": 334
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/reference_logistic_val_predictions.csv": {
-    "sha256": "ffbd1f50dc227842b6d1d559d195c018bb7c0f87ec29f7d19d8cfb81944da0f6",
-    "bytes": 320
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/refresult.ipynb": {
-    "sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
-    "bytes": 5312
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/shallow_tree_test_predictions.csv": {
-    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
-    "bytes": 334
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/shallow_tree_val_predictions.csv": {
-    "sha256": "d1cb4536ed413ee1129f0c5f9081c74ddff32412da6fa270be51072d57062aa1",
-    "bytes": 323
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/DESCRIPTION.txt": {
-    "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31",
-    "bytes": 1454
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/LICENSE.md": {
-    "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
-    "bytes": 6966
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/penguins.csv": {
-    "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
-    "bytes": 15241
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/penguins_raw.csv": {
-    "sha256": "144f623143c9360fd77322a4f86acb06dc198814dbd2669724c63e6457b907bd",
-    "bytes": 53098
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/候选池第29项_关联子题.json": {
-    "sha256": "947d64c9324faf83c5fd06901ce8d2473a3ea8a23c6fc36a63e0cfdad5fca51b",
-    "bytes": 4006
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/本轮复核记录.json": {
-    "sha256": "6c563290570c2ce4edfe9c6a7c014bc0c5dadae21273608ee936f9e2646a8c18",
-    "bytes": 650
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/来源清单.json": {
-    "sha256": "14bf3374cea8f79f8d9027b9601626225ab98558849eb8ca6ea49d31e1d6e8fb",
-    "bytes": 1106
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/source_snapshot/版本限制.txt": {
-    "sha256": "8823d7116adc6758fe47d1271aa16b070f3d7932210f892a70c3a761b2ec347b",
-    "bytes": 160
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/split_audit.json": {
-    "sha256": "5787d3ad7dc15d965bb0cbc5c33b1177edf816a48f3fde970d5ce8c10781228b",
-    "bytes": 836
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/teacher/split_manifest.csv": {
-    "sha256": "54f30db94ea85ab6d497b18980c9305d42d9816440f1b019cb37803b8c9aaa0f",
-    "bytes": 9620
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/build.py": {
-    "sha256": "d0336b1103b2d473822d843da872f1af423b92132effee8a914e4febd1153956",
-    "bytes": 14872
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/compare.py": {
-    "sha256": "7a0cfe99870d152adf9bbe4a2f9ddbadcb75b93800139a7892c2e7631f8c5d24",
-    "bytes": 4474
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/export_covers.ps1": {
-    "sha256": "53879a0f6fa80133c1c8292f3b39b8f77c384a7206e80c3fa6c3f5b3c5e8a59c",
-    "bytes": 3125
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/finalize.py": {
-    "sha256": "bb8db869abd69bdf7c0b472fb3ac2609f1d870548ddf507fd9b74522d9162f30",
-    "bytes": 48048
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/requirements-test.txt": {
+  "problems/PENG20-01-palmer-penguins/工具/requirements-test.txt": {
     "sha256": "a291d99ec2e26cfc80ab26f9ea5aa17811d1a196a585777da1a8187e03e660a3",
     "bytes": 88
   },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/sop_audit.py": {
-    "sha256": "6b5b92b79884eaa3353a4db3fa5f7d9604a7ab9173ee1309f1aac9f318421822",
-    "bytes": 19698
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/verify.py": {
-    "sha256": "b987932435ead2e9a9af8b79a6b18b55c3461a54f84db9f9bc3f51c5959c7efd",
-    "bytes": 14755
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/tools/上线预填表正文.md": {
-    "sha256": "5d8762bb055d2196558c56c595ef8cefb038795a1b137a3c8d354c20cc27a438",
-    "bytes": 7804
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/上线基础配置文案_Palmer Penguins企鹅体形分类.md": {
-    "sha256": "5a5e1e70d341b73aea84e46518ec2649dbf8f7bbcea6c6361646f56744b00f72",
-    "bytes": 2344
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/上线预填表_Palmer Penguins企鹅体形分类.md": {
-    "sha256": "043ef637ce17c754c0f82365f4b5327338ad44ec0caab76d9011e61e5be3e52e",
-    "bytes": 7803
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/方案确认记录.md": {
-    "sha256": "b19d1bef9e32e2b1cbe0003e5a38b0d1e461cc4e20c2c9569f2a851e6aa580c8",
-    "bytes": 1472
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/落地报告_v2.md": {
-    "sha256": "8b788532965912c077bab7c598606d46c314c639f63909f36070f0e432c66648",
-    "bytes": 19018
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/题包交接表_本地预填.md": {
-    "sha256": "33cfd24847550fc01999dfd661612493687fae32ab24a93cdf335dcd0ed32667",
-    "bytes": 3418
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/resource.json": {
-    "sha256": "84267f3c48f655ee96ba24ac013cfe98e2cad4dff2770e468cc6343e528617b8",
-    "bytes": 397
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/score.json": {
-    "sha256": "25164fd26d2d0fcc4c645ac01ce99eb883c43ff86ba51812b2dd06418f3d9e21",
-    "bytes": 309
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/stderr.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/submission.zip": {
-    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
-    "bytes": 407
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/judge/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/executed.ipynb": {
-    "sha256": "57f12c135b303415601a512d1fe7c91ee69cf777af8c2bbacbfe5eac9353fe60",
-    "bytes": 5790
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/resource.json": {
-    "sha256": "8fa348f9ffdf9fd162e88d36c018ba50dbd48e9b6449e629f7ccf19ff131b043",
-    "bytes": 615
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/stderr.log": {
-    "sha256": "225860c4a7eabd31460cd550d0726d7813a1fbaac0a37bda2fbc8f2d48a67f61",
-    "bytes": 788
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/submission.ipynb": {
-    "sha256": "0a0d6ca8e72bf1aa36cee84839848cf492c0ad555480628e8d2f3ff233090abd",
-    "bytes": 4425
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/submission.zip": {
-    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
-    "bytes": 407
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/test/sample_submission_test.csv": {
-    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
-    "bytes": 307
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/test/sample_submission_val.csv": {
-    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
-    "bytes": 290
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/test/test.csv": {
-    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
-    "bytes": 630
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/test/val.csv": {
-    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
-    "bytes": 613
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/local/player/train/train.csv": {
-    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
-    "bytes": 12888
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/resource.json": {
-    "sha256": "ec2e4cca4e39a028a1dd8ccb29887c6fde5225207c99e71c1995f135f3447bdd",
-    "bytes": 400
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/score.json": {
-    "sha256": "25164fd26d2d0fcc4c645ac01ce99eb883c43ff86ba51812b2dd06418f3d9e21",
-    "bytes": 309
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/stderr.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/submission.zip": {
-    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
-    "bytes": 407
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/judge/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/mounted_test/sample_submission_test.csv": {
-    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
-    "bytes": 307
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/mounted_test/sample_submission_val.csv": {
-    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
-    "bytes": 290
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/mounted_test/test.csv": {
-    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
-    "bytes": 630
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/mounted_test/val.csv": {
-    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
-    "bytes": 613
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/executed.ipynb": {
-    "sha256": "3568e209e397f3f6cee5d59f7e4917f2392feccbc6fd362042a49189b9063a2c",
-    "bytes": 5789
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/resource.json": {
-    "sha256": "fabbac331bd17ae70b80790e1d324cdce64f85e029df8639e08286aaa5e8a53a",
-    "bytes": 617
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/stderr.log": {
-    "sha256": "b1a806f0ed699d89196eeb6ede869c203e3645fcd8f6905318b17fb3fcb6ef53",
-    "bytes": 788
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/submission.ipynb": {
-    "sha256": "0a0d6ca8e72bf1aa36cee84839848cf492c0ad555480628e8d2f3ff233090abd",
-    "bytes": 4425
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/submission.zip": {
-    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
-    "bytes": 407
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/baseline/mounted/player/train/train.csv": {
-    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
-    "bytes": 12888
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/comparison/resource.json": {
-    "sha256": "c1a1996a343a525dee4d060f7bf9bda3f0fb2470fda596af269a485eff60b23c",
-    "bytes": 551
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/comparison/stderr.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/comparison/stdout.log": {
-    "sha256": "cddc796878cbac7d3688579e0537515e422a1f500c9d6abe26df96b4b95ad0d1",
-    "bytes": 549
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/delivery_checks.json": {
-    "sha256": "69106d8ed4235d2f2756966a3aa81edae64db64428cceef00697e3e64ebcc2bb",
-    "bytes": 336
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/environment.json": {
-    "sha256": "4144f13a5f986daa77cb282fb8a63cd62effe9c2dca7f3fd79b8c555a86e9457",
-    "bytes": 1159
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/notebook_runs.json": {
-    "sha256": "34b207c6458649beae43141b3ffd0fd5d80743d4471b29a4b6e4a97703147d6b",
-    "bytes": 6408
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/resource.json": {
-    "sha256": "ab9a1cb037bd82f37f014cd900f457edb0b0deccbc1b910fe301665d4129992e",
-    "bytes": 400
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/score.json": {
-    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/stderr.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/submission.zip": {
-    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/judge/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/executed.ipynb": {
-    "sha256": "0f9fb561d68698715b391dc4c2fc8afe98b0766e3f3a894ecc59f51b99719266",
-    "bytes": 7040
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/resource.json": {
-    "sha256": "46c24b2d239844652a51de52c596fa2b9c4c93fe472abe5a899e80915de63392",
-    "bytes": 616
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/stderr.log": {
-    "sha256": "7a5620025e382b21bf6b1a9e5b629b1ba0ce2a1dc5b26281b575b6bc7af74f1f",
-    "bytes": 788
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/submission.ipynb": {
-    "sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
-    "bytes": 5312
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/submission.zip": {
-    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/test/sample_submission_test.csv": {
-    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
-    "bytes": 307
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/test/sample_submission_val.csv": {
-    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
-    "bytes": 290
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/test/test.csv": {
-    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
-    "bytes": 630
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/test/val.csv": {
-    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
-    "bytes": 613
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/local/player/train/train.csv": {
-    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
-    "bytes": 12888
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/resource.json": {
-    "sha256": "d9fef57254257010dbe44e144688034e2a2e78c13eb50209b9a028ac97dfa716",
-    "bytes": 403
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/score.json": {
-    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/stderr.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/submission.zip": {
-    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/judge/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/mounted_test/sample_submission_test.csv": {
-    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
-    "bytes": 307
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/mounted_test/sample_submission_val.csv": {
-    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
-    "bytes": 290
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/mounted_test/test.csv": {
-    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
-    "bytes": 630
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/mounted_test/val.csv": {
-    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
-    "bytes": 613
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/executed.ipynb": {
-    "sha256": "e53458ec8689eb2602f66830f83e35d74dae4944b6b64df94a37ced82e292e3b",
-    "bytes": 7041
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/resource.json": {
-    "sha256": "6c97bea3119abe04f8c4befd23da6d87bbd0503d6e40dc879db95b7db860cbf2",
-    "bytes": 615
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/stderr.log": {
-    "sha256": "3790b55955c4493963436ce7621c172d6f6a26b2425017333424138d060a16fe",
-    "bytes": 788
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/stdout.log": {
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": 0
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/submission.ipynb": {
-    "sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
-    "bytes": 5312
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/submission.zip": {
-    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/reference/mounted/player/train/train.csv": {
-    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
-    "bytes": 12888
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_changed_B_unchanged/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_changed_B_unchanged/score.json": {
-    "sha256": "b49e689390b98ae945d5138c1106305a8d0556f7e6cffec8ad90d7db79bb632b",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_changed_B_unchanged/submission.zip": {
-    "sha256": "00b015a6700ff71b32818b49d87f896910c749b0f0dfd074604b12478f67e681",
-    "bytes": 455
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_changed_B_unchanged/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_changed_B_unchanged/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_ids_used_for_B/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_ids_used_for_B/score.json": {
-    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
-    "bytes": 276
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_ids_used_for_B/submission.zip": {
-    "sha256": "b9194365daf59a38b48641a0eb8388ff323bf76034f02612142ab3f64c17f564",
-    "bytes": 452
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_ids_used_for_B/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/A_ids_used_for_B/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_changed_A_unchanged/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_changed_A_unchanged/score.json": {
-    "sha256": "d0cc9df9ed09adc7e5d095455c38140556c6a3bbc0fc857adc00e7432d924066",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_changed_A_unchanged/submission.zip": {
-    "sha256": "b260100502cc549fdcd47348faa72ed07664cb6890e9314fed6478f575f5f5f4",
-    "bytes": 454
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_changed_A_unchanged/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_changed_A_unchanged/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_invalid_class/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_invalid_class/score.json": {
-    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
-    "bytes": 255
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_invalid_class/submission.zip": {
-    "sha256": "90b6a55812f557d5005657309400892eb47c41d1169cb552e3876fa25f35663f",
-    "bytes": 458
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_invalid_class/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/B_invalid_class/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/bad_encoding/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/bad_encoding/score.json": {
-    "sha256": "ae9707bd5f2efabd5cdcb9507c0ec8fd2ad4f07f5b92a82af96056ea50271cf6",
-    "bytes": 250
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/bad_encoding/submission.zip": {
-    "sha256": "da55e4de60f0055e35d6386cf6028ea764701a864c7e501d31b3f656bbd60182",
-    "bytes": 355
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/bad_encoding/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/bad_encoding/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/corrupt_archive/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/corrupt_archive/score.json": {
-    "sha256": "f190a793ea0fb7e1e39fefcb23a40d149a6ab7a331ab29315e7bc8f234610ada",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/corrupt_archive/submission.zip": {
-    "sha256": "a3989126344744ef800dbc88bf7e744853f3f2eac75c9ab3301f4e845ef22078",
-    "bytes": 9
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/corrupt_archive/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/corrupt_archive/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/directory_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/directory_member/score.json": {
-    "sha256": "7b146033fb0c7ad8a5885adb13d4d1ed90bcf73e82d63fa655c424fefe392bca",
-    "bytes": 244
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/directory_member/submission.zip": {
-    "sha256": "6e38d6b3b347ae1175d964b89ebbe2e05e772ae2919c2c26360dac9f48c1ad11",
-    "bytes": 353
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/directory_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/directory_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_id/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_id/score.json": {
-    "sha256": "494a30c398bc43117ce5879fd2fde6b85e6e9b314cb145c3005da68538b1c890",
-    "bytes": 230
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_id/submission.zip": {
-    "sha256": "ba8ada188b0d3dc505e0e34ddeb34c00df631bca0fd0e1c1284d6f0cba2709c6",
-    "bytes": 457
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_id/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_id/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_member/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_member/submission.zip": {
-    "sha256": "2f159b3fd6ce4f39638224a0feb6c8441fe9b233e6e2b8f3367e69a4985f2aac",
-    "bytes": 667
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/duplicate_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_csv/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_csv/score.json": {
-    "sha256": "e1f750b1fe294e98be626810f53dbb3b2099f0c1d8ddf67b52bd00dafb187a47",
-    "bytes": 261
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_csv/submission.zip": {
-    "sha256": "00e6e7f24660e21fb4e2380040ad7572ec9b6717ff3f3e62bb5726a5a54896e2",
-    "bytes": 353
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_csv/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_csv/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_id/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_id/score.json": {
-    "sha256": "4c4f512c1fa11757d73fb7af92b490a2a00985e52fd51cebbed90214524a5f8b",
-    "bytes": 268
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_id/submission.zip": {
-    "sha256": "4cd2155c775d4836b099e8dfc49f0cc62fffc8740f65dad06f7a6b4fe5e57702",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_id/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_id/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_prediction/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_prediction/score.json": {
-    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
-    "bytes": 255
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_prediction/submission.zip": {
-    "sha256": "18a36bfbd66e14066c6682f72ef55065c066f86a1fa7caaa20fedfd4f5ac9576",
-    "bytes": 454
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_prediction/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/empty_prediction/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/encrypted_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/encrypted_member/score.json": {
-    "sha256": "5bcd2779cbb03d9f8b78058d87e62e146de762df5922bf35e2f8afeaffe1a71d",
-    "bytes": 249
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/encrypted_member/submission.zip": {
-    "sha256": "1ec0dbe9a51fac3a46e9aa347839b6c6148955873a680db53b058040200d69f8",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/encrypted_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/encrypted_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_column/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_column/score.json": {
-    "sha256": "e1f750b1fe294e98be626810f53dbb3b2099f0c1d8ddf67b52bd00dafb187a47",
-    "bytes": 261
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_column/submission.zip": {
-    "sha256": "89eaf3a063211b1dffaacde3a2dccf86d80a5fc2506020ed50c3eae6cbc04313",
-    "bytes": 461
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_column/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_column/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_member/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_member/submission.zip": {
-    "sha256": "f932aa03b694c12082f85677814e9ad4e1fb96f6423e839066bf38e2048d0956",
-    "bytes": 542
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/extra_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/id_whitespace/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/id_whitespace/score.json": {
-    "sha256": "4c4f512c1fa11757d73fb7af92b490a2a00985e52fd51cebbed90214524a5f8b",
-    "bytes": 268
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/id_whitespace/submission.zip": {
-    "sha256": "4dae11ee739e575b558c3e4a8b9be935cf87e1b5a13286f14112b901f4343ecc",
-    "bytes": 457
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/id_whitespace/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/id_whitespace/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/inf_prediction/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/inf_prediction/score.json": {
-    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
-    "bytes": 255
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/inf_prediction/submission.zip": {
-    "sha256": "200a7881fb201c0366dae50b3c0b113e570234c45b518f3ac9cacb7bb003de0f",
-    "bytes": 458
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/inf_prediction/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/inf_prediction/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/invalid_class/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/invalid_class/score.json": {
-    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
-    "bytes": 255
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/invalid_class/submission.zip": {
-    "sha256": "8c063a5622446fc35c2481634e9e3920d015204bd4bfe5d191ea944d8f013605",
-    "bytes": 460
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/invalid_class/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/invalid_class/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/legacy_single_csv/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/legacy_single_csv/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/legacy_single_csv/submission.zip": {
-    "sha256": "c2811700a9080b5d3d1ee41081654f1885d25cbb7f6a9dce916a8f9c47b2b175",
-    "bytes": 281
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/legacy_single_csv/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/legacy_single_csv/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_A_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_A_member/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_A_member/submission.zip": {
-    "sha256": "d27b57bd092b4fc5abfe6eb44f8ebca0de6084bf1283678b87ef4d97115f361e",
-    "bytes": 239
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_A_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_A_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_archive/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_archive/score.json": {
-    "sha256": "50bffc2e9d41793f2f38c12d4c138c4cb73ab5220467ad13f524d93c7f91ee79",
-    "bytes": 236
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_archive/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_archive/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_B_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_B_member/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_B_member/submission.zip": {
-    "sha256": "bf7de8319f056c79254b3edf264207184b4483127ef626dffccaa5f5612bf59f",
-    "bytes": 236
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_B_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_B_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_official_labels/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_official_labels/saved_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_official_labels/score.json": {
-    "sha256": "b4b324c2f3f391261e590c835c45a424c74759b233b863d4911d29ff973959ac",
-    "bytes": 277
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_official_labels/submission.zip": {
-    "sha256": "6cc08b120b5ba37b6377e6ef837938f84d0e970a2654e6f654001bb70264fef0",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_official_labels/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_row/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_row/score.json": {
-    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
-    "bytes": 276
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_row/submission.zip": {
-    "sha256": "3b92324bcd15275cffbbfb17006e4051d6db8b55856362884293d07ed112cb04",
-    "bytes": 451
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_row/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/missing_row/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nan_prediction/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nan_prediction/score.json": {
-    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
-    "bytes": 255
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nan_prediction/submission.zip": {
-    "sha256": "77266167d53f98f9c8516e4e46a1f6f18136150664e9133c62bd82efacb53a40",
-    "bytes": 458
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nan_prediction/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nan_prediction/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nested_path/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nested_path/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nested_path/submission.zip": {
-    "sha256": "18350a3580a2b4547052c0724f106dada6ec106997a3df817f9a5fb585b864d7",
-    "bytes": 467
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nested_path/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/nested_path/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/no_members/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/no_members/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/no_members/submission.zip": {
-    "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
-    "bytes": 22
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/no_members/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/no_members/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/official_boards_overlap/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/official_boards_overlap/score.json": {
-    "sha256": "b4b324c2f3f391261e590c835c45a424c74759b233b863d4911d29ff973959ac",
-    "bytes": 277
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/official_boards_overlap/submission.zip": {
-    "sha256": "6cc08b120b5ba37b6377e6ef837938f84d0e970a2654e6f654001bb70264fef0",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/official_boards_overlap/test_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/official_boards_overlap/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_archive/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_archive/score.json": {
-    "sha256": "bafcb0e3f359cf9ba39edd45c9a63919ebbec387a9278f527ace9fa50bec6ce7",
-    "bytes": 234
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_archive/submission.zip": {
-    "sha256": "027834c3408428d92caa105b4da46b5da61005c84c4e49528a396b6afb363503",
-    "bytes": 131073
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_archive/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_archive/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_member/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_member/score.json": {
-    "sha256": "440eb734e6c706fc166357e6150540576506905230f0d89a30d4d1b5e553cbe8",
-    "bytes": 242
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_member/submission.zip": {
-    "sha256": "97b106dcd2aa06285961e3954808226cfc349529467845899d6dfb39f6dd40cf",
-    "bytes": 431
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_member/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/oversize_member/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/path_traversal/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/path_traversal/score.json": {
-    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
-    "bytes": 283
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/path_traversal/submission.zip": {
-    "sha256": "434225baba4985d6e2f24358e2d76e86ffdd59c342a054d01adb70309fe42803",
-    "bytes": 451
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/path_traversal/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/path_traversal/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/perfect/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/perfect/score.json": {
-    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/perfect/submission.zip": {
-    "sha256": "6cc08b120b5ba37b6377e6ef837938f84d0e970a2654e6f654001bb70264fef0",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/perfect/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/perfect/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_extra_field/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_extra_field/score.json": {
-    "sha256": "c72350ba1c8f5ed71fde5918a7489a13bc68cad22e307d7c1274364e8bc28b2b",
-    "bytes": 256
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_extra_field/submission.zip": {
-    "sha256": "d2cba23ad91842de315862cc17aa859c9194aea327cb9fa16f4c525b5344b1ea",
-    "bytes": 457
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_extra_field/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_extra_field/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_missing_field/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_missing_field/score.json": {
-    "sha256": "c72350ba1c8f5ed71fde5918a7489a13bc68cad22e307d7c1274364e8bc28b2b",
-    "bytes": 256
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_missing_field/submission.zip": {
-    "sha256": "c88ec02b24d56e5810e47a6f45570df9e2506198cd2b58d663e58acfa40e695f",
-    "bytes": 421
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_missing_field/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/ragged_missing_field/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/shuffled/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/shuffled/score.json": {
-    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
-    "bytes": 245
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/shuffled/submission.zip": {
-    "sha256": "09589fd859d05e211daee84d417815d72c02694901c13080af48de837e148ae9",
-    "bytes": 452
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/shuffled/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/shuffled/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/swapped_boards/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/swapped_boards/score.json": {
-    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
-    "bytes": 276
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/swapped_boards/submission.zip": {
-    "sha256": "b1f253d75fe3ff5820742ca7ee2b4b7d6cbdfbe8ce329e5eb52c67fbf8239fa6",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/swapped_boards/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/swapped_boards/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/symlink/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/symlink/score.json": {
-    "sha256": "7b146033fb0c7ad8a5885adb13d4d1ed90bcf73e82d63fa655c424fefe392bca",
-    "bytes": 244
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/symlink/submission.zip": {
-    "sha256": "533c2a6a015da2425467c9f7cd94603b461a86889d4d5cae8e2a0bae9e5eaea5",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/symlink/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/symlink/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/unknown_id/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/unknown_id/score.json": {
-    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
-    "bytes": 276
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/unknown_id/submission.zip": {
-    "sha256": "123acb7f757a35b4b225c8663d866d76c65232eb8691e4aa3e2a5e4ccec272d6",
-    "bytes": 461
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/unknown_id/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/unknown_id/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/wrong_header/metrics.py": {
-    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
-    "bytes": 5481
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/wrong_header/score.json": {
-    "sha256": "e1f750b1fe294e98be626810f53dbb3b2099f0c1d8ddf67b52bd00dafb187a47",
-    "bytes": 261
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/wrong_header/submission.zip": {
-    "sha256": "0a5105e728c67cdbefe8ea29fe658d9acf79ada454f38883a49ea9bf83268ce3",
-    "bytes": 453
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/wrong_header/test_labels.csv": {
-    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
-    "bytes": 316
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_cases/wrong_header/val_labels.csv": {
-    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
-    "bytes": 302
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/scorer_tests.json": {
-    "sha256": "e89495126672256ebc7f86d5ef9e090d55a17545cf0f58205a2d94d7c46b8a32",
-    "bytes": 18226
-  },
-  "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/SOP复核结果.json": {
-    "sha256": "e6de0a1670ee2aa484771b346b088837f0badb4b2a6e70f968e3a1506765f0ed",
-    "bytes": 13446
-  },
-  "problems/PENG20-01-palmer-penguins/planning/PalmerPenguins_方案报告_v1.md": {
+  "problems/PENG20-01-palmer-penguins/工具/sop_audit.py": {
+    "sha256": "ec59d9d634130dfd8b08b3e0060aec94b6d576cd4cf594772543b613af4ccfa8",
+    "bytes": 19862
+  },
+  "problems/PENG20-01-palmer-penguins/工具/verify.py": {
+    "sha256": "5ec925ad2f14a6553977db2190166332c0a0a0d502538efb6e90eadb20414344",
+    "bytes": 14754
+  },
+  "problems/PENG20-01-palmer-penguins/工具/上线预填表正文.md": {
+    "sha256": "c2e03b2314f3a2db7a52f378f325c746422b2f76686afe46ea5ff4d8389bcb71",
+    "bytes": 7737
+  },
+  "problems/PENG20-01-palmer-penguins/报告/SOP逐项复核报告_Palmer Penguins企鹅体形分类.md": {
+    "sha256": "015f3e9e3130427b77c6f5a8cf0ca2c765dd2f56ed9878182a781bf0571bc210",
+    "bytes": 8514
+  },
+  "problems/PENG20-01-palmer-penguins/报告/上线基础配置文案_Palmer Penguins企鹅体形分类.md": {
+    "sha256": "2ff6c3e620dd193aa6e0e436715772a59b5e6fb6ce7f6852fc27e3c63731f568",
+    "bytes": 2300
+  },
+  "problems/PENG20-01-palmer-penguins/报告/上线预填表_Palmer Penguins企鹅体形分类.md": {
+    "sha256": "ad626f3034504bde5d7afbfeea961ec7d07edaabb2960fca0c103303a879c191",
+    "bytes": 7781
+  },
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/PalmerPenguins_方案报告_v1.md": {
     "sha256": "a76df1447b9ad9f9f75bc637a6df3291483937dd281bb2775a5d75e663edb5ac",
     "bytes": 28519
   },
-  "problems/PENG20-01-palmer-penguins/planning/PalmerPenguins_方案报告_v2.md": {
-    "sha256": "2e0a0951993fc7182ab2326a2c1aabc3118b401f9ae8e006099a677385bc27ba",
-    "bytes": 32421
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/PalmerPenguins_方案报告_v2.md": {
+    "sha256": "c96095a67f619b8fd8ccf0db3af0c3afc0aac8482185c2ecc8399008917ad48a",
+    "bytes": 32166
   },
-  "problems/PENG20-01-palmer-penguins/planning/PalmerPenguins_方案报告_v3.md": {
-    "sha256": "52fb6ff9224ab67497aa139e89b07c447203ca9324d9f39ab374b15aaa7f721c",
-    "bytes": 34304
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/PalmerPenguins_方案报告_v3.md": {
+    "sha256": "0bcabe9b63969cf198221260b44d15963b345ee7ffe884443dde0c16f808b495",
+    "bytes": 34039
   },
-  "problems/PENG20-01-palmer-penguins/planning/PalmerPenguins_方案报告_v4.md": {
-    "sha256": "a9fee3ca555835e7d862acca5ee795f8a697515945176745a41eff0f5fac3e0e",
-    "bytes": 35745
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/PalmerPenguins_方案报告_v4.md": {
+    "sha256": "67236a0e152402a6b2fa8961535a58aa1c2b51cc114866ecaa54dd67093c5c8e",
+    "bytes": 35470
   },
-  "problems/PENG20-01-palmer-penguins/planning/工作流与模板/出题Skill工作流.md": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/工作流与模板/出题Skill工作流.md": {
     "sha256": "788c4a72bccee6e90108d5bbe7ec325a2bdfe914e2660c25f2e8b52d13a5d421",
     "bytes": 7689
   },
-  "problems/PENG20-01-palmer-penguins/planning/工作流与模板/方案报告模板.md": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/工作流与模板/方案报告模板.md": {
     "sha256": "02962fa83368f399c8d0b2c0bb78ffd7e8406a647bdf88d46a543f56a42d52ce",
     "bytes": 6445
   },
-  "problems/PENG20-01-palmer-penguins/planning/工作流与模板/落地报告模板.md": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/工作流与模板/落地报告模板.md": {
     "sha256": "9657b96a6134127520f393c42c9af7909adf350b5606039a199833c65d297950",
     "bytes": 8206
   },
-  "problems/PENG20-01-palmer-penguins/planning/工作流与模板/题包交接表.md": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/工作流与模板/题包交接表.md": {
     "sha256": "3cbe6ff6bb31e342432f84012e7e91f3c144b5a104f155c65c41bc4be300aace",
     "bytes": 2804
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查数据.py": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查数据.py": {
     "sha256": "90789987b759d0c8ff1fad0f24d7d9836868c6bbadb109a658a431cfd40e5202",
     "bytes": 2451
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/DESCRIPTION.txt": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/DESCRIPTION.txt": {
     "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31",
     "bytes": 1454
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/LICENSE.md": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/LICENSE.md": {
     "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
     "bytes": 6966
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/penguins.csv": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/penguins.csv": {
     "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
     "bytes": 15241
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/penguins_raw.csv": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/penguins_raw.csv": {
     "sha256": "144f623143c9360fd77322a4f86acb06dc198814dbd2669724c63e6457b907bd",
     "bytes": 53098
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/候选池第29项_关联子题.json": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/候选池第29项_关联子题.json": {
     "sha256": "947d64c9324faf83c5fd06901ce8d2473a3ea8a23c6fc36a63e0cfdad5fca51b",
     "bytes": 4006
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/数据核查统计.json": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/数据核查统计.json": {
     "sha256": "dfa5dd1276ad92b3eb63e317dd63739abf7a943172510c60391a4a14f56ae2c2",
     "bytes": 872
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/本轮复核记录.json": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/本轮复核记录.json": {
     "sha256": "6c563290570c2ce4edfe9c6a7c014bc0c5dadae21273608ee936f9e2646a8c18",
     "bytes": 650
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/来源清单.json": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/来源清单.json": {
     "sha256": "14bf3374cea8f79f8d9027b9601626225ab98558849eb8ca6ea49d31e1d6e8fb",
     "bytes": 1106
   },
-  "problems/PENG20-01-palmer-penguins/planning/核查证据/版本限制.txt": {
+  "problems/PENG20-01-palmer-penguins/报告/原题诊断/核查证据/版本限制.txt": {
     "sha256": "8823d7116adc6758fe47d1271aa16b070f3d7932210f892a70c3a761b2ec347b",
     "bytes": 160
   },
-  "problems/PENG20-01-palmer-penguins/README.md": {
-    "sha256": "f036afcb6eda50a0247980ce9ea5199fcbaa9d19db668c62fccfb866630abf23",
-    "bytes": 3383
+  "problems/PENG20-01-palmer-penguins/报告/方案确认记录.md": {
+    "sha256": "b19d1bef9e32e2b1cbe0003e5a38b0d1e461cc4e20c2c9569f2a851e6aa580c8",
+    "bytes": 1472
+  },
+  "problems/PENG20-01-palmer-penguins/报告/目录整理说明.md": {
+    "sha256": "186c363c1aec88acedfcfae0d7c00484bcbb585b24e041567f93d817a9d417ac",
+    "bytes": 1794
+  },
+  "problems/PENG20-01-palmer-penguins/报告/落地报告_v2.md": {
+    "sha256": "62c0f40be4a432d240d92cd1f7017208dfd0ce5b6e4b101e94b963f8d105e219",
+    "bytes": 19279
+  },
+  "problems/PENG20-01-palmer-penguins/报告/题包交接表_本地预填.md": {
+    "sha256": "bf0c9f8321bcac2cd0f43cac84c414e32a8ff71ebb2bfbaa1c69c0a3dfbb19a5",
+    "bytes": 3408
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/bill_pair_test_predictions.csv": {
+    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
+    "bytes": 334
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/bill_pair_val_predictions.csv": {
+    "sha256": "ffbd1f50dc227842b6d1d559d195c018bb7c0f87ec29f7d19d8cfb81944da0f6",
+    "bytes": 320
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/body_mass_only_test_predictions.csv": {
+    "sha256": "21d9c71e649265b1cfd82497930f6c45377704197f87b1d2d21471a694b3d7b3",
+    "bytes": 325
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/body_mass_only_val_predictions.csv": {
+    "sha256": "97ba0b282600cee24ea33102f4ef525e28b37677570dbe4ee6360ca42eeb94cf",
+    "bytes": 308
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_license_inventory.json": {
+    "sha256": "e2cda57936563889f2677c8111df1ce4620dd33ca11274f31552745066e124a9",
+    "bytes": 100613
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/joblib/LICENSE.txt": {
+    "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a",
+    "bytes": 1527
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/numpy/LICENSE.txt": {
+    "sha256": "c214a65ee2a7dccd095c9fbb4d219e617dd42f9dbac359b1ac49e67020b03036",
+    "bytes": 47582
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/pandas/LICENSE": {
+    "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26",
+    "bytes": 1634
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/python-dateutil/LICENSE": {
+    "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+    "bytes": 2889
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/pytz/LICENSE.txt": {
+    "sha256": "be8b1a37ebe26c592a90f6c0eb33103a7f383ce2f4d7498c0af9a526990a07b8",
+    "bytes": 1088
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/scikit-learn/COPYING": {
+    "sha256": "1b74e02d0cb8e6502091124787fc91695b9dd92c9cb146d9d34830f9a300ab3c",
+    "bytes": 2628
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/scipy/LICENSE.txt": {
+    "sha256": "52590289e7b452fbfd949dacf50e2813e3612abb7c116e5c7a0c27a496b9c5ef",
+    "bytes": 47742
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/six/LICENSE": {
+    "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+    "bytes": 1066
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/threadpoolctl/LICENSE": {
+    "sha256": "81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b",
+    "bytes": 1507
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/tzdata/LICENSE": {
+    "sha256": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+    "bytes": 625
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/dependency_notices/tzdata/LICENSE_APACHE": {
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "bytes": 11357
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/majority_baseline_test_predictions.csv": {
+    "sha256": "8cdb0ee540b7eefc93eba20a4174c42206eb4299114387f4304e5bace4b734dc",
+    "bytes": 325
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/majority_baseline_val_predictions.csv": {
+    "sha256": "e47c235b3d290afea2c69e11b6425909005ed5873928837c400a1bb4d70aae0d",
+    "bytes": 308
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/method_comparison.json": {
+    "sha256": "57729ff554e60353d7e9cfe2bd4767121447bae53fb5b8a9ccc546f2575a4892",
+    "bytes": 22705
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/model_choices_before_holdout.json": {
+    "sha256": "e9067a399dc3f96de7e30b6b59a9988dfa1c8c8d15dda510837b349c975c734d",
+    "bytes": 3110
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/random_forest_test_predictions.csv": {
+    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
+    "bytes": 334
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/random_forest_val_predictions.csv": {
+    "sha256": "d1cb4536ed413ee1129f0c5f9081c74ddff32412da6fa270be51072d57062aa1",
+    "bytes": 323
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/reference_logistic_test_predictions.csv": {
+    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
+    "bytes": 334
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/reference_logistic_val_predictions.csv": {
+    "sha256": "ffbd1f50dc227842b6d1d559d195c018bb7c0f87ec29f7d19d8cfb81944da0f6",
+    "bytes": 320
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/refresult.ipynb": {
+    "sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
+    "bytes": 5312
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/shallow_tree_test_predictions.csv": {
+    "sha256": "49ba46183e06bf4bff1b312417e799f824b3dda7d2c2e70fa39cac9b8e8d643c",
+    "bytes": 334
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/shallow_tree_val_predictions.csv": {
+    "sha256": "d1cb4536ed413ee1129f0c5f9081c74ddff32412da6fa270be51072d57062aa1",
+    "bytes": 323
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/DESCRIPTION.txt": {
+    "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31",
+    "bytes": 1454
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/LICENSE.md": {
+    "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
+    "bytes": 6966
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/penguins.csv": {
+    "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+    "bytes": 15241
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/penguins_raw.csv": {
+    "sha256": "144f623143c9360fd77322a4f86acb06dc198814dbd2669724c63e6457b907bd",
+    "bytes": 53098
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/候选池第29项_关联子题.json": {
+    "sha256": "947d64c9324faf83c5fd06901ce8d2473a3ea8a23c6fc36a63e0cfdad5fca51b",
+    "bytes": 4006
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/本轮复核记录.json": {
+    "sha256": "6c563290570c2ce4edfe9c6a7c014bc0c5dadae21273608ee936f9e2646a8c18",
+    "bytes": 650
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/来源清单.json": {
+    "sha256": "14bf3374cea8f79f8d9027b9601626225ab98558849eb8ca6ea49d31e1d6e8fb",
+    "bytes": 1106
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/source_snapshot/版本限制.txt": {
+    "sha256": "8823d7116adc6758fe47d1271aa16b070f3d7932210f892a70c3a761b2ec347b",
+    "bytes": 160
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/split_audit.json": {
+    "sha256": "5787d3ad7dc15d965bb0cbc5c33b1177edf816a48f3fde970d5ce8c10781228b",
+    "bytes": 836
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/split_manifest.csv": {
+    "sha256": "54f30db94ea85ab6d497b18980c9305d42d9816440f1b019cb37803b8c9aaa0f",
+    "bytes": 9620
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/分析/固定参数消融/input_compatibility.json": {
+    "sha256": "7c766d15ec34f831b20090ecd12f3736439d09ac3667775a3c54afb7f791d0fc",
+    "bytes": 522
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/分析/固定参数消融/results.json": {
+    "sha256": "67ac5692c5e02c76c2095b1ffb2bba2cf70a65c881260f073a47e66a5e70797a",
+    "bytes": 87967
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/分析/固定参数消融/run_ablation.py": {
+    "sha256": "0c6428999dd20f556b8d1cb754bd4407f495334e67c8f8c01e57e45a58790cc1",
+    "bytes": 8017
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/分析/固定参数消融/summary.csv": {
+    "sha256": "1be6020e20c862576dcadef03ed36b3b0d7509b447b830d8eb07a7b21844d04f",
+    "bytes": 907
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/分析/固定参数消融/实验报告.md": {
+    "sha256": "959b16bddd3db0049aa0ffb186c3fad6e67b0076bcb8cd4c88c8680e22fff960",
+    "bytes": 3711
+  },
+  "problems/PENG20-01-palmer-penguins/教师材料/分析/测试集规模诊断.md": {
+    "sha256": "e9ae7c0990797b3ea4120ca8ed498cbb0655b84c8931a4d22a170871b4d354c3",
+    "bytes": 3166
+  },
+  "problems/PENG20-01-palmer-penguins/题包/baseline.ipynb": {
+    "sha256": "0a0d6ca8e72bf1aa36cee84839848cf492c0ad555480628e8d2f3ff233090abd",
+    "bytes": 4425
+  },
+  "problems/PENG20-01-palmer-penguins/题包/contract.json": {
+    "sha256": "b5c73b3e93fcd239e2a51e0bb58e8f2d344a108c1f95f08926492eeb3a10880c",
+    "bytes": 2110
+  },
+  "problems/PENG20-01-palmer-penguins/题包/fig/cover_en_1920x1080.png": {
+    "sha256": "a9b7da12d3cfa4bf1190933d7ebcd898c538e28b00191cbe1ccdcd3e1387f40e",
+    "bytes": 4368295
+  },
+  "problems/PENG20-01-palmer-penguins/题包/fig/cover_generation.json": {
+    "sha256": "a0b8c6468d542650b6698b2e8420b3943478894381889f239ff6a87ffbeaffbc",
+    "bytes": 5344
+  },
+  "problems/PENG20-01-palmer-penguins/题包/fig/cover_validation.json": {
+    "sha256": "3375a4f42583e2023b9bf69dfc28b1dc158505afde20a895814fac8e7df0e35d",
+    "bytes": 905
+  },
+  "problems/PENG20-01-palmer-penguins/题包/fig/cover_zh_1920x1080.png": {
+    "sha256": "025916126554e35c0187669eb656dfae4476aa0d83327b99e1ac0fa156d7fc93",
+    "bytes": 4483846
+  },
+  "problems/PENG20-01-palmer-penguins/题包/fig/README.md": {
+    "sha256": "8f28aa94820f609b7a17987720d1b71b9ed690baf3529457d1432d55d09486ee",
+    "bytes": 1199
+  },
+  "problems/PENG20-01-palmer-penguins/题包/metrics/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/题包/metrics/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/题包/metrics/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/题包/problem.md": {
+    "sha256": "a85c3a0e2b40671d927e9e297350284a66f53ebdd5cd755d6601ef059def2027",
+    "bytes": 4350
+  },
+  "problems/PENG20-01-palmer-penguins/题包/problem_en.md": {
+    "sha256": "16cfde85735ce7479c70a8fef9d7c425a2b55702cfebb7da700b8eaf9665a515",
+    "bytes": 4779
+  },
+  "problems/PENG20-01-palmer-penguins/题包/provenance/DATA_CC0_1.0.txt": {
+    "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
+    "bytes": 6966
+  },
+  "problems/PENG20-01-palmer-penguins/题包/provenance/source_manifest.json": {
+    "sha256": "14bf3374cea8f79f8d9027b9601626225ab98558849eb8ca6ea49d31e1d6e8fb",
+    "bytes": 1106
+  },
+  "problems/PENG20-01-palmer-penguins/题包/provenance/SOURCES.md": {
+    "sha256": "4f34688710bf7870f3fccd14c4be7a96f66bd53d07e917f53e25c82aebba5375",
+    "bytes": 1729
+  },
+  "problems/PENG20-01-palmer-penguins/题包/provenance/UPSTREAM_DESCRIPTION.txt": {
+    "sha256": "71ffb68cb47285e2ea534da56b2e9af4532148542a063868c38646bd8c990a31",
+    "bytes": 1454
+  },
+  "problems/PENG20-01-palmer-penguins/题包/README_delivery.md": {
+    "sha256": "abc319ce7332611b45cd6988061cb9f54e6efd31f7eb4c1d4935f2d67c3b0463",
+    "bytes": 3891
+  },
+  "problems/PENG20-01-palmer-penguins/题包/requirements.txt": {
+    "sha256": "c1becd24181d38ae792fff5d3605e0e1853c3f7e5b3e29121fdda8f4ba05a1cc",
+    "bytes": 102
+  },
+  "problems/PENG20-01-palmer-penguins/题包/test/sample_submission_test.csv": {
+    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
+    "bytes": 307
+  },
+  "problems/PENG20-01-palmer-penguins/题包/test/sample_submission_val.csv": {
+    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
+    "bytes": 290
+  },
+  "problems/PENG20-01-palmer-penguins/题包/test/test.csv": {
+    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
+    "bytes": 630
+  },
+  "problems/PENG20-01-palmer-penguins/题包/test/val.csv": {
+    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
+    "bytes": 613
+  },
+  "problems/PENG20-01-palmer-penguins/题包/train/train.csv": {
+    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
+    "bytes": 12888
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/resource.json": {
+    "sha256": "84267f3c48f655ee96ba24ac013cfe98e2cad4dff2770e468cc6343e528617b8",
+    "bytes": 397
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/score.json": {
+    "sha256": "25164fd26d2d0fcc4c645ac01ce99eb883c43ff86ba51812b2dd06418f3d9e21",
+    "bytes": 309
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/stderr.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/submission.zip": {
+    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
+    "bytes": 407
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/judge/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/executed.ipynb": {
+    "sha256": "57f12c135b303415601a512d1fe7c91ee69cf777af8c2bbacbfe5eac9353fe60",
+    "bytes": 5790
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/resource.json": {
+    "sha256": "8fa348f9ffdf9fd162e88d36c018ba50dbd48e9b6449e629f7ccf19ff131b043",
+    "bytes": 615
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/stderr.log": {
+    "sha256": "225860c4a7eabd31460cd550d0726d7813a1fbaac0a37bda2fbc8f2d48a67f61",
+    "bytes": 788
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/submission.ipynb": {
+    "sha256": "0a0d6ca8e72bf1aa36cee84839848cf492c0ad555480628e8d2f3ff233090abd",
+    "bytes": 4425
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/submission.zip": {
+    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
+    "bytes": 407
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/test/sample_submission_test.csv": {
+    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
+    "bytes": 307
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/test/sample_submission_val.csv": {
+    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
+    "bytes": 290
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/test/test.csv": {
+    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
+    "bytes": 630
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/test/val.csv": {
+    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
+    "bytes": 613
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/local/player/train/train.csv": {
+    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
+    "bytes": 12888
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/resource.json": {
+    "sha256": "ec2e4cca4e39a028a1dd8ccb29887c6fde5225207c99e71c1995f135f3447bdd",
+    "bytes": 400
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/score.json": {
+    "sha256": "25164fd26d2d0fcc4c645ac01ce99eb883c43ff86ba51812b2dd06418f3d9e21",
+    "bytes": 309
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/stderr.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/submission.zip": {
+    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
+    "bytes": 407
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/judge/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/mounted_test/sample_submission_test.csv": {
+    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
+    "bytes": 307
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/mounted_test/sample_submission_val.csv": {
+    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
+    "bytes": 290
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/mounted_test/test.csv": {
+    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
+    "bytes": 630
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/mounted_test/val.csv": {
+    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
+    "bytes": 613
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/executed.ipynb": {
+    "sha256": "3568e209e397f3f6cee5d59f7e4917f2392feccbc6fd362042a49189b9063a2c",
+    "bytes": 5789
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/resource.json": {
+    "sha256": "fabbac331bd17ae70b80790e1d324cdce64f85e029df8639e08286aaa5e8a53a",
+    "bytes": 617
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/stderr.log": {
+    "sha256": "b1a806f0ed699d89196eeb6ede869c203e3645fcd8f6905318b17fb3fcb6ef53",
+    "bytes": 788
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/submission.ipynb": {
+    "sha256": "0a0d6ca8e72bf1aa36cee84839848cf492c0ad555480628e8d2f3ff233090abd",
+    "bytes": 4425
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/submission.zip": {
+    "sha256": "ba9a4791ff0e21e06d598cd562387b64ea7d311a0846f16725b2ff4e85842db1",
+    "bytes": 407
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/baseline/mounted/player/train/train.csv": {
+    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
+    "bytes": 12888
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/comparison/resource.json": {
+    "sha256": "c1a1996a343a525dee4d060f7bf9bda3f0fb2470fda596af269a485eff60b23c",
+    "bytes": 551
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/comparison/stderr.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/comparison/stdout.log": {
+    "sha256": "cddc796878cbac7d3688579e0537515e422a1f500c9d6abe26df96b4b95ad0d1",
+    "bytes": 549
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/delivery_checks.json": {
+    "sha256": "69106d8ed4235d2f2756966a3aa81edae64db64428cceef00697e3e64ebcc2bb",
+    "bytes": 336
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/environment.json": {
+    "sha256": "4144f13a5f986daa77cb282fb8a63cd62effe9c2dca7f3fd79b8c555a86e9457",
+    "bytes": 1159
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/notebook_runs.json": {
+    "sha256": "34b207c6458649beae43141b3ffd0fd5d80743d4471b29a4b6e4a97703147d6b",
+    "bytes": 6408
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/resource.json": {
+    "sha256": "ab9a1cb037bd82f37f014cd900f457edb0b0deccbc1b910fe301665d4129992e",
+    "bytes": 400
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/score.json": {
+    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/stderr.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/submission.zip": {
+    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/judge/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/executed.ipynb": {
+    "sha256": "0f9fb561d68698715b391dc4c2fc8afe98b0766e3f3a894ecc59f51b99719266",
+    "bytes": 7040
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/resource.json": {
+    "sha256": "46c24b2d239844652a51de52c596fa2b9c4c93fe472abe5a899e80915de63392",
+    "bytes": 616
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/stderr.log": {
+    "sha256": "7a5620025e382b21bf6b1a9e5b629b1ba0ce2a1dc5b26281b575b6bc7af74f1f",
+    "bytes": 788
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/submission.ipynb": {
+    "sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
+    "bytes": 5312
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/submission.zip": {
+    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/test/sample_submission_test.csv": {
+    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
+    "bytes": 307
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/test/sample_submission_val.csv": {
+    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
+    "bytes": 290
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/test/test.csv": {
+    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
+    "bytes": 630
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/test/val.csv": {
+    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
+    "bytes": 613
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/local/player/train/train.csv": {
+    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
+    "bytes": 12888
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/resource.json": {
+    "sha256": "d9fef57254257010dbe44e144688034e2a2e78c13eb50209b9a028ac97dfa716",
+    "bytes": 403
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/score.json": {
+    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/stderr.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/submission.zip": {
+    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/judge/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/mounted_test/sample_submission_test.csv": {
+    "sha256": "0321bbc1e4679db11968c383a5bc79737fe5ab33d2a4bddeb9d859009eb7368d",
+    "bytes": 307
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/mounted_test/sample_submission_val.csv": {
+    "sha256": "5df4c0d9850cfa7d8018d06b797f4e9ba2162eae0f3799f2a1f74692b55ba2bc",
+    "bytes": 290
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/mounted_test/test.csv": {
+    "sha256": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
+    "bytes": 630
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/mounted_test/val.csv": {
+    "sha256": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
+    "bytes": 613
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/executed.ipynb": {
+    "sha256": "e53458ec8689eb2602f66830f83e35d74dae4944b6b64df94a37ced82e292e3b",
+    "bytes": 7041
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/resource.json": {
+    "sha256": "6c97bea3119abe04f8c4befd23da6d87bbd0503d6e40dc879db95b7db860cbf2",
+    "bytes": 615
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/stderr.log": {
+    "sha256": "3790b55955c4493963436ce7621c172d6f6a26b2425017333424138d060a16fe",
+    "bytes": 788
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/stdout.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/submission.ipynb": {
+    "sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
+    "bytes": 5312
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/submission.zip": {
+    "sha256": "13095fcb247f4ec04c3e88bf79945cbbbdaa353ba186dff23b4dd116efdb590b",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/reference/mounted/player/train/train.csv": {
+    "sha256": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
+    "bytes": 12888
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_changed_B_unchanged/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_changed_B_unchanged/score.json": {
+    "sha256": "b49e689390b98ae945d5138c1106305a8d0556f7e6cffec8ad90d7db79bb632b",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_changed_B_unchanged/submission.zip": {
+    "sha256": "00b015a6700ff71b32818b49d87f896910c749b0f0dfd074604b12478f67e681",
+    "bytes": 455
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_changed_B_unchanged/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_changed_B_unchanged/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_ids_used_for_B/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_ids_used_for_B/score.json": {
+    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
+    "bytes": 276
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_ids_used_for_B/submission.zip": {
+    "sha256": "b9194365daf59a38b48641a0eb8388ff323bf76034f02612142ab3f64c17f564",
+    "bytes": 452
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_ids_used_for_B/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/A_ids_used_for_B/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_changed_A_unchanged/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_changed_A_unchanged/score.json": {
+    "sha256": "d0cc9df9ed09adc7e5d095455c38140556c6a3bbc0fc857adc00e7432d924066",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_changed_A_unchanged/submission.zip": {
+    "sha256": "b260100502cc549fdcd47348faa72ed07664cb6890e9314fed6478f575f5f5f4",
+    "bytes": 454
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_changed_A_unchanged/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_changed_A_unchanged/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_invalid_class/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_invalid_class/score.json": {
+    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
+    "bytes": 255
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_invalid_class/submission.zip": {
+    "sha256": "90b6a55812f557d5005657309400892eb47c41d1169cb552e3876fa25f35663f",
+    "bytes": 458
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_invalid_class/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/B_invalid_class/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/bad_encoding/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/bad_encoding/score.json": {
+    "sha256": "ae9707bd5f2efabd5cdcb9507c0ec8fd2ad4f07f5b92a82af96056ea50271cf6",
+    "bytes": 250
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/bad_encoding/submission.zip": {
+    "sha256": "da55e4de60f0055e35d6386cf6028ea764701a864c7e501d31b3f656bbd60182",
+    "bytes": 355
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/bad_encoding/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/bad_encoding/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/corrupt_archive/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/corrupt_archive/score.json": {
+    "sha256": "f190a793ea0fb7e1e39fefcb23a40d149a6ab7a331ab29315e7bc8f234610ada",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/corrupt_archive/submission.zip": {
+    "sha256": "a3989126344744ef800dbc88bf7e744853f3f2eac75c9ab3301f4e845ef22078",
+    "bytes": 9
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/corrupt_archive/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/corrupt_archive/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/directory_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/directory_member/score.json": {
+    "sha256": "7b146033fb0c7ad8a5885adb13d4d1ed90bcf73e82d63fa655c424fefe392bca",
+    "bytes": 244
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/directory_member/submission.zip": {
+    "sha256": "6e38d6b3b347ae1175d964b89ebbe2e05e772ae2919c2c26360dac9f48c1ad11",
+    "bytes": 353
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/directory_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/directory_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_id/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_id/score.json": {
+    "sha256": "494a30c398bc43117ce5879fd2fde6b85e6e9b314cb145c3005da68538b1c890",
+    "bytes": 230
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_id/submission.zip": {
+    "sha256": "ba8ada188b0d3dc505e0e34ddeb34c00df631bca0fd0e1c1284d6f0cba2709c6",
+    "bytes": 457
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_id/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_id/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_member/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_member/submission.zip": {
+    "sha256": "2f159b3fd6ce4f39638224a0feb6c8441fe9b233e6e2b8f3367e69a4985f2aac",
+    "bytes": 667
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/duplicate_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_csv/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_csv/score.json": {
+    "sha256": "e1f750b1fe294e98be626810f53dbb3b2099f0c1d8ddf67b52bd00dafb187a47",
+    "bytes": 261
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_csv/submission.zip": {
+    "sha256": "00e6e7f24660e21fb4e2380040ad7572ec9b6717ff3f3e62bb5726a5a54896e2",
+    "bytes": 353
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_csv/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_csv/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_id/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_id/score.json": {
+    "sha256": "4c4f512c1fa11757d73fb7af92b490a2a00985e52fd51cebbed90214524a5f8b",
+    "bytes": 268
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_id/submission.zip": {
+    "sha256": "4cd2155c775d4836b099e8dfc49f0cc62fffc8740f65dad06f7a6b4fe5e57702",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_id/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_id/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_prediction/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_prediction/score.json": {
+    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
+    "bytes": 255
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_prediction/submission.zip": {
+    "sha256": "18a36bfbd66e14066c6682f72ef55065c066f86a1fa7caaa20fedfd4f5ac9576",
+    "bytes": 454
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_prediction/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/empty_prediction/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/encrypted_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/encrypted_member/score.json": {
+    "sha256": "5bcd2779cbb03d9f8b78058d87e62e146de762df5922bf35e2f8afeaffe1a71d",
+    "bytes": 249
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/encrypted_member/submission.zip": {
+    "sha256": "1ec0dbe9a51fac3a46e9aa347839b6c6148955873a680db53b058040200d69f8",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/encrypted_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/encrypted_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_column/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_column/score.json": {
+    "sha256": "e1f750b1fe294e98be626810f53dbb3b2099f0c1d8ddf67b52bd00dafb187a47",
+    "bytes": 261
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_column/submission.zip": {
+    "sha256": "89eaf3a063211b1dffaacde3a2dccf86d80a5fc2506020ed50c3eae6cbc04313",
+    "bytes": 461
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_column/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_column/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_member/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_member/submission.zip": {
+    "sha256": "f932aa03b694c12082f85677814e9ad4e1fb96f6423e839066bf38e2048d0956",
+    "bytes": 542
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/extra_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/id_whitespace/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/id_whitespace/score.json": {
+    "sha256": "4c4f512c1fa11757d73fb7af92b490a2a00985e52fd51cebbed90214524a5f8b",
+    "bytes": 268
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/id_whitespace/submission.zip": {
+    "sha256": "4dae11ee739e575b558c3e4a8b9be935cf87e1b5a13286f14112b901f4343ecc",
+    "bytes": 457
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/id_whitespace/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/id_whitespace/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/inf_prediction/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/inf_prediction/score.json": {
+    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
+    "bytes": 255
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/inf_prediction/submission.zip": {
+    "sha256": "200a7881fb201c0366dae50b3c0b113e570234c45b518f3ac9cacb7bb003de0f",
+    "bytes": 458
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/inf_prediction/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/inf_prediction/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/invalid_class/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/invalid_class/score.json": {
+    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
+    "bytes": 255
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/invalid_class/submission.zip": {
+    "sha256": "8c063a5622446fc35c2481634e9e3920d015204bd4bfe5d191ea944d8f013605",
+    "bytes": 460
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/invalid_class/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/invalid_class/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/legacy_single_csv/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/legacy_single_csv/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/legacy_single_csv/submission.zip": {
+    "sha256": "c2811700a9080b5d3d1ee41081654f1885d25cbb7f6a9dce916a8f9c47b2b175",
+    "bytes": 281
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/legacy_single_csv/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/legacy_single_csv/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_A_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_A_member/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_A_member/submission.zip": {
+    "sha256": "d27b57bd092b4fc5abfe6eb44f8ebca0de6084bf1283678b87ef4d97115f361e",
+    "bytes": 239
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_A_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_A_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_archive/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_archive/score.json": {
+    "sha256": "50bffc2e9d41793f2f38c12d4c138c4cb73ab5220467ad13f524d93c7f91ee79",
+    "bytes": 236
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_archive/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_archive/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_B_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_B_member/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_B_member/submission.zip": {
+    "sha256": "bf7de8319f056c79254b3edf264207184b4483127ef626dffccaa5f5612bf59f",
+    "bytes": 236
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_B_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_B_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_official_labels/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_official_labels/saved_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_official_labels/score.json": {
+    "sha256": "b4b324c2f3f391261e590c835c45a424c74759b233b863d4911d29ff973959ac",
+    "bytes": 277
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_official_labels/submission.zip": {
+    "sha256": "6cc08b120b5ba37b6377e6ef837938f84d0e970a2654e6f654001bb70264fef0",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_official_labels/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_row/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_row/score.json": {
+    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
+    "bytes": 276
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_row/submission.zip": {
+    "sha256": "3b92324bcd15275cffbbfb17006e4051d6db8b55856362884293d07ed112cb04",
+    "bytes": 451
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_row/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/missing_row/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nan_prediction/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nan_prediction/score.json": {
+    "sha256": "908255ca07d700ddbc0d96cacbf605e739d25ab29c37a9c35dc8690a665f24c4",
+    "bytes": 255
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nan_prediction/submission.zip": {
+    "sha256": "77266167d53f98f9c8516e4e46a1f6f18136150664e9133c62bd82efacb53a40",
+    "bytes": 458
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nan_prediction/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nan_prediction/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nested_path/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nested_path/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nested_path/submission.zip": {
+    "sha256": "18350a3580a2b4547052c0724f106dada6ec106997a3df817f9a5fb585b864d7",
+    "bytes": 467
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nested_path/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/nested_path/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/no_members/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/no_members/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/no_members/submission.zip": {
+    "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "bytes": 22
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/no_members/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/no_members/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/official_boards_overlap/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/official_boards_overlap/score.json": {
+    "sha256": "b4b324c2f3f391261e590c835c45a424c74759b233b863d4911d29ff973959ac",
+    "bytes": 277
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/official_boards_overlap/submission.zip": {
+    "sha256": "6cc08b120b5ba37b6377e6ef837938f84d0e970a2654e6f654001bb70264fef0",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/official_boards_overlap/test_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/official_boards_overlap/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_archive/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_archive/score.json": {
+    "sha256": "bafcb0e3f359cf9ba39edd45c9a63919ebbec387a9278f527ace9fa50bec6ce7",
+    "bytes": 234
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_archive/submission.zip": {
+    "sha256": "027834c3408428d92caa105b4da46b5da61005c84c4e49528a396b6afb363503",
+    "bytes": 131073
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_archive/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_archive/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_member/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_member/score.json": {
+    "sha256": "440eb734e6c706fc166357e6150540576506905230f0d89a30d4d1b5e553cbe8",
+    "bytes": 242
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_member/submission.zip": {
+    "sha256": "97b106dcd2aa06285961e3954808226cfc349529467845899d6dfb39f6dd40cf",
+    "bytes": 431
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_member/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/oversize_member/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/path_traversal/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/path_traversal/score.json": {
+    "sha256": "a0d77439eb235193f21c5c77ddca4ef4f14c9eff5f078ceee8e5a9aea0d5acd8",
+    "bytes": 283
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/path_traversal/submission.zip": {
+    "sha256": "434225baba4985d6e2f24358e2d76e86ffdd59c342a054d01adb70309fe42803",
+    "bytes": 451
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/path_traversal/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/path_traversal/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/perfect/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/perfect/score.json": {
+    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/perfect/submission.zip": {
+    "sha256": "6cc08b120b5ba37b6377e6ef837938f84d0e970a2654e6f654001bb70264fef0",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/perfect/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/perfect/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_extra_field/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_extra_field/score.json": {
+    "sha256": "c72350ba1c8f5ed71fde5918a7489a13bc68cad22e307d7c1274364e8bc28b2b",
+    "bytes": 256
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_extra_field/submission.zip": {
+    "sha256": "d2cba23ad91842de315862cc17aa859c9194aea327cb9fa16f4c525b5344b1ea",
+    "bytes": 457
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_extra_field/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_extra_field/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_missing_field/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_missing_field/score.json": {
+    "sha256": "c72350ba1c8f5ed71fde5918a7489a13bc68cad22e307d7c1274364e8bc28b2b",
+    "bytes": 256
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_missing_field/submission.zip": {
+    "sha256": "c88ec02b24d56e5810e47a6f45570df9e2506198cd2b58d663e58acfa40e695f",
+    "bytes": 421
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_missing_field/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/ragged_missing_field/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/shuffled/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/shuffled/score.json": {
+    "sha256": "cca386428ee5ff4401a9f8a5cd0bc9e65057975628b7107cba401fbe996b68e3",
+    "bytes": 245
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/shuffled/submission.zip": {
+    "sha256": "09589fd859d05e211daee84d417815d72c02694901c13080af48de837e148ae9",
+    "bytes": 452
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/shuffled/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/shuffled/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/swapped_boards/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/swapped_boards/score.json": {
+    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
+    "bytes": 276
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/swapped_boards/submission.zip": {
+    "sha256": "b1f253d75fe3ff5820742ca7ee2b4b7d6cbdfbe8ce329e5eb52c67fbf8239fa6",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/swapped_boards/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/swapped_boards/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/symlink/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/symlink/score.json": {
+    "sha256": "7b146033fb0c7ad8a5885adb13d4d1ed90bcf73e82d63fa655c424fefe392bca",
+    "bytes": 244
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/symlink/submission.zip": {
+    "sha256": "533c2a6a015da2425467c9f7cd94603b461a86889d4d5cae8e2a0bae9e5eaea5",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/symlink/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/symlink/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/unknown_id/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/unknown_id/score.json": {
+    "sha256": "73432ed9f8c5c2e2b18bb4603d0b28e3925a46e6cae76b3bc709c3b2b02be7aa",
+    "bytes": 276
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/unknown_id/submission.zip": {
+    "sha256": "123acb7f757a35b4b225c8663d866d76c65232eb8691e4aa3e2a5e4ccec272d6",
+    "bytes": 461
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/unknown_id/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/unknown_id/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/wrong_header/metrics.py": {
+    "sha256": "09401efe8d930e0f1b8f18be7d450adce7e1ef09692621287e614aefc7109e23",
+    "bytes": 5481
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/wrong_header/score.json": {
+    "sha256": "e1f750b1fe294e98be626810f53dbb3b2099f0c1d8ddf67b52bd00dafb187a47",
+    "bytes": 261
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/wrong_header/submission.zip": {
+    "sha256": "0a5105e728c67cdbefe8ea29fe658d9acf79ada454f38883a49ea9bf83268ce3",
+    "bytes": 453
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/wrong_header/test_labels.csv": {
+    "sha256": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "bytes": 316
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_cases/wrong_header/val_labels.csv": {
+    "sha256": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "bytes": 302
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/scorer_tests.json": {
+    "sha256": "e89495126672256ebc7f86d5ef9e090d55a17545cf0f58205a2d94d7c46b8a32",
+    "bytes": 18226
+  },
+  "problems/PENG20-01-palmer-penguins/验证记录/SOP复核结果.json": {
+    "sha256": "2e6252f2b094f6474c98abd13b26dcf8c5688860ee442322a0a0d934552ae0bc",
+    "bytes": 13370
   },
   "PUBLICATION.md": {
     "sha256": "a5220d180e163e1c1ac858af7455db68c6246ca30f961dd31dc797fc41449a0d",
