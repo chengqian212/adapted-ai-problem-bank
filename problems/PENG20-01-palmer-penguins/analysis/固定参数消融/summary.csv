@@ -1,0 +1,7 @@
+condition,features,standardize,cv_macro_f1,cv_std,A_macro_f1,B_macro_f1,A_errors,B_errors,convergence_warnings
+full,bill_length_mm|bill_depth_mm|flipper_length_mm|body_mass_g,True,0.9920073303302008,0.00979161449698814,1.0,1.0,0,0,0
+no_scaling,bill_length_mm|bill_depth_mm|flipper_length_mm|body_mass_g,False,0.9813924474260096,0.016452783612618874,1.0,1.0,0,0,0
+drop_bill_length_mm,bill_depth_mm|flipper_length_mm|body_mass_g,True,0.7481435751658221,0.032047909979706524,0.8472222222222222,0.6944444444444443,2,4,0
+drop_bill_depth_mm,bill_length_mm|flipper_length_mm|body_mass_g,True,0.9671220692937947,0.013530938283109877,0.9373219373219372,1.0,1,0,0
+drop_flipper_length_mm,bill_length_mm|bill_depth_mm|body_mass_g,True,0.9879071672740629,0.016077643626069338,1.0,1.0,0,0,0
+drop_body_mass_g,bill_length_mm|bill_depth_mm|flipper_length_mm,True,0.9810955936173327,0.022683010017226918,1.0,1.0,0,0,0

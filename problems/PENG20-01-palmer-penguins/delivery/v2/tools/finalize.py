@@ -30,6 +30,59 @@ def dump(path,value): write(path,json.dumps(value,ensure_ascii=False,indent=2,al
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def fixed_ablation_section():
+    """Render completed fixed-parameter diagnostics, rejecting stale input evidence."""
+    problem=ROOT.parents[1]
+    evidence=problem/'analysis/固定参数消融/results.json'
+    bundled=False
+    if not evidence.is_file():
+        evidence=ROOT/'analysis/固定参数消融/results.json'
+        bundled=True
+    if not evidence.is_file():
+        return ''
+    data=load(evidence)
+    assert data['split']=={'train':308,'A':17,'B':17}
+    params=data['fixed_classifier_parameters']
+    assert params['C']==100 and params['max_iter']==2000 and params['random_state']==20261214
+    for name,expected in data['input_sha256'].items():
+        input_path=(ROOT/Path(name).relative_to('delivery/v2')) if bundled else (problem/name)
+        assert sha(input_path)==expected, f'Stale ablation input: {name}'
+    entries=data['results']
+    expected=['full','no_scaling']+['drop_'+feature for feature in FEATURES]
+    assert [entry['name'] for entry in entries]==expected
+    rows='\n'.join(
+        f"| {entry['label']} | {entry['cv_mean']:.6f} ± {entry['cv_std']:.6f} | "
+        f"{entry['boards']['val']['macro_f1']:.6f} | {entry['boards']['test']['macro_f1']:.6f} | "
+        f"{entry['boards']['val']['errors']}／{entry['boards']['test']['errors']} |"
+        for entry in entries)
+    fits=[entry['final_fit'] for entry in entries]+[fold['fit'] for entry in entries for fold in entry['cv_folds']]
+    assert len(fits)==36 and not any(fit['convergence_warnings'] for fit in fits)
+    return f'''### 7.2 固定划分与参数的消融实验（2026-12-15补充）
+
+与7.1各方法分别调参的对照不同，本组严格固定当前308训练／A17／B17和参考解参数：
+`C=100`、`max_iter=2000`、`random_state=20261214`、`solver=lbfgs`、`penalty=l2`、`tol=0.0001`，其余默认值一致。
+完整Ref为对照；另做去掉标准化及分别去掉喙长、喙深、鳍肢长、体重，共六组。
+去掉特征的四组仍标准化剩余特征。所有条件重用相同训练内部五折，标准化逐折拟合，不重新搜索参数，不使用A/B标签调参。
+
+| 条件 | 训练CV平均MacroF1 ± 标准差 | A MacroF1 | B MacroF1 | A／B错误条数 |
+|---|---:|---:|---:|---|
+{rows}
+
+六组各五次CV拟合加一次308条最终拟合，共36次，均无收敛警告；完整对照复现正式Ref的CV均值和两榜分数。
+
+- **去掉喙长下降最明显**：CV由0.9920降至0.7481；A错2条、B错4条，F1分别为0.8472、0.6944。当前模型配置下，喙长包含其他三项不能完全替代的信息。
+- **去掉喙深也有下降**：CV降至0.9671，A错1条、F1降至0.9373；B仍满分，不能据此断言喙深无用。
+- **去掉标准化、鳍肢长或体重，A/B仍满分，CV均值则分别降至0.9814、0.9879、0.9811**。各17条的小榜没有体现所有差异，满分并列不等于相应因素没有作用。
+- 这是固定模型与划分下的条件性对照，不是通用特征重要性排名或因果结论。去掉标准化会同时改变固定C对应的原始单位尺度下正则行为，不能将结果泛化到重新调参后的最佳模型。
+- C沿用此前训练CV选出的值，因此本次CV用于比较配置，不是新的独立无偏泛化估计；折间标准差不是置信区间。不根据这些结果换种子、改正式Ref或挑选测试样本。
+
+实验脚本、逐折ID、逐条预测、混淆矩阵、输入哈希及收敛记录见
+[完整实验报告](../../analysis/固定参数消融/实验报告.md)、
+[results.json](../../analysis/固定参数消融/results.json)、
+[复现脚本](../../analysis/固定参数消融/run_ablation.py)。教师完整ZIP的`analysis/固定参数消融/`也附有同一份证据，脚本以完整仓库布局复现。正式划分、Notebook、评分器和原有A/B成绩均未改变。
+'''
+
+
 def archive(path,entries):
     with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
         for name,p in sorted(entries): z.write(p,arcname=name)
@@ -294,6 +347,7 @@ tools/finalize.py从实际结果生成报告和包。测试证据在验证记录
     rows='\n'.join(f"| {m['method']} | {m['selection_cv_mean']:.6f} ± {m['selection_cv_std']:.6f} | {m['boards']['val']['macro_f1']:.6f} | {m['boards']['test']['macro_f1']:.6f} | {m['cv_search_and_refit_seconds']:.4f} |" for m in comparison['methods'])
     resources='\n'.join(f"| {r['solution']} | {r['mode']} | {r['notebook_resource']['wall_seconds']:.3f} | {r['notebook_resource']['sampled_peak_tree_rss_mib']:.2f} | {r['scorer_resource']['wall_seconds']:.3f} |" for r in runs)
     ref=methods['reference_logistic'];audit_data=load(TEACHER/'split_audit.json')
+    ablation_section=fixed_ablation_section()
     requirements='''| 用户要求或库内约束 | 落实位置 | 状态 |
 |---|---|---|
 | 查询系列赛候选池第29项Palmer Penguins | planning核查证据及teacher/source_snapshot，关联PENG20-01 | 已落实 |
@@ -312,10 +366,11 @@ tools/finalize.py从实际结果生成报告和包。测试证据在验证记录
 | “待确认都加粗” | 上线预填表所有待确认词 | 已落实 |
 | 建公有GitHub仓库上传本题；不保留重复本地归档 | 当前只维护仓库delivery/v2；旧版由Git历史追溯 | 已落实本地；本轮结果完成后推送 |
 | 用户新要求记入清单，事实／设定／待确认分开 | 本附表、方案确认与上线预填表 | 已落实 |
+| 固定当前划分及参数，补做去标准化和逐特征消融，并将结果分析补进落地报告、同步GitHub | 第7.2节及analysis/固定参数消融的脚本、结果、逐折与逐条证据 | 已完成实验和报告补充；不改正式模型及切分 |
 '''
     report=f'''# Palmer Penguins 落地报告 v2（独立A/B，各约5%）
 
-日期：2026-12-14。用途为商业课程兼历史练习；本地执行事实来自本版数据与实际运行。平台／组织及线上配置待确认。本版撤销273/69单测试集及分数字段镜像。
+原本地验收日期：2026-12-14；2026-12-15补充固定参数消融结果。用途为商业课程兼历史练习；本地执行事实来自本版数据与实际运行。平台／组织及线上配置待确认。本版撤销273/69单测试集及分数字段镜像。
 
 ## 0. 文件结构与路径
 
@@ -419,6 +474,8 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 
 ## 7. 成绩对照
 
+### 7.1 既有方法对照（各方法分别在训练内部调参）
+
 同源数据版本、同一固定切分。CV是参与参数选择的均值±标准差，不是嵌套CV无偏估计或置信区间。
 
 | 方法 | 训练CV MacroF1 | A MacroF1 | B MacroF1 | CV搜索＋重拟合秒 |
@@ -427,6 +484,10 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 
 保留实际结果，不为制造Ref优势再选切分或改模型。合理简单方法可接近或并列高分，按教学基准验收。
 每榜17条，一条预测使该榜辅助准确率变化约5.88个百分点，MacroF1变化取决于类别。B中最小类仅3条，不把小分差解释成稳定能力差距。
+
+{ablation_section}
+
+### 7.3 Notebook与评分资源
 
 | 解法 | 入口 | Notebook总秒（含启动） | 进程树采样峰值RSS MiB | 评分秒 |
 |---|---|---:|---:|---:|
@@ -543,7 +604,15 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
         files += [p for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix not in {'.pyc','.pyo'}]
     files += list(ROOT.glob('*.md'))
     dump(ROOT/'SHA256SUMS.json',{p.relative_to(ROOT).as_posix():sha(p) for p in sorted(files)})
-    archive(ROOT/'palmer_penguins_internal_v2.zip',[(p.relative_to(ROOT).as_posix(),p) for p in files+[ROOT/'SHA256SUMS.json']])
+    internal_entries=[(p.relative_to(ROOT).as_posix(),p) for p in files+[ROOT/'SHA256SUMS.json']]
+    evidence_dir=ROOT.parents[1]/'analysis/固定参数消融'
+    if not evidence_dir.is_dir():
+        evidence_dir=ROOT/'analysis/固定参数消融'
+    for name in ['run_ablation.py','results.json','summary.csv','实验报告.md']:
+        evidence_file=evidence_dir/name
+        if evidence_file.is_file():
+            internal_entries.append(('analysis/固定参数消融/'+name,evidence_file))
+    archive(ROOT/'palmer_penguins_internal_v2.zip',internal_entries)
     packages=sorted(ROOT.glob('palmer_penguins_*_v2.zip'))
     dump(ROOT/'archives_sha256.json',{p.name:{'sha256':sha(p),'bytes':p.stat().st_size} for p in packages})
     print(json.dumps({'version':'v2','split':[308,17,17],'A_B_independent':True,

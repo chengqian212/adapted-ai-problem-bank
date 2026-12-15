@@ -1,0 +1,3516 @@
+{
+  "date": "2026-12-15",
+  "scope": "diagnostic ablation only; official task unchanged",
+  "input_sha256": {
+    "delivery\\v2\\palmer_penguins_task\\train\\train.csv": "ed27c8d7d136c748e9a44879f17ef446026f0458ca0f800a690c52485ed1d2a2",
+    "delivery\\v2\\palmer_penguins_task\\test\\val.csv": "aa7e01987bb98acff0f3b9807452c71e825408de31b18fb68f5efcb1ff477694",
+    "delivery\\v2\\palmer_penguins_task\\test\\test.csv": "4f227b0193a486bc72f12588663ec6de58c077be3bc67ca3aa6e2af4a3979b5f",
+    "delivery\\v2\\palmer_penguins_task\\metrics\\val_labels.csv": "de21ef51a6dcad20386e5d99a85943e628753640b4d2b977af21be0ecb7c1ef1",
+    "delivery\\v2\\palmer_penguins_task\\metrics\\test_labels.csv": "5b15370dbc98ce61557f529caf7400fa2b35fa475125e064f2fd6006857a3e17",
+    "delivery\\v2\\palmer_penguins_task\\contract.json": "b5c73b3e93fcd239e2a51e0bb58e8f2d344a108c1f95f08926492eeb3a10880c",
+    "delivery\\v2\\teacher\\refresult.ipynb": "bd25acd52a52be3bd33c9c7ce19fc80646aedb63f177f905be8613200e718f99",
+    "delivery\\v2\\teacher\\split_manifest.csv": "54f30db94ea85ab6d497b18980c9305d42d9816440f1b019cb37803b8c9aaa0f",
+    "delivery\\v2\\teacher\\method_comparison.json": "57729ff554e60353d7e9cfe2bd4767121447bae53fb5b8a9ccc546f2575a4892"
+  },
+  "split": {
+    "train": 308,
+    "A": 17,
+    "B": 17
+  },
+  "sklearn": "1.7.2",
+  "fixed_classifier_parameters": {
+    "C": 100.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 2000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 20261214,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "parameter_selection": "none; C=100 and all other parameters held fixed across all conditions",
+  "cv": "same five stratified training-only folds, shuffle=True, random_state=20261214",
+  "fold_ids": [
+    {
+      "fold": 1,
+      "train_ids": [
+        "train_0002",
+        "train_0003",
+        "train_0005",
+        "train_0006",
+        "train_0007",
+        "train_0008",
+        "train_0009",
+        "train_0010",
+        "train_0011",
+        "train_0012",
+        "train_0013",
+        "train_0015",
+        "train_0016",
+        "train_0017",
+        "train_0018",
+        "train_0019",
+        "train_0020",
+        "train_0021",
+        "train_0022",
+        "train_0023",
+        "train_0024",
+        "train_0025",
+        "train_0026",
+        "train_0027",
+        "train_0028",
+        "train_0030",
+        "train_0031",
+        "train_0033",
+        "train_0034",
+        "train_0036",
+        "train_0037",
+        "train_0038",
+        "train_0039",
+        "train_0041",
+        "train_0042",
+        "train_0043",
+        "train_0044",
+        "train_0045",
+        "train_0046",
+        "train_0047",
+        "train_0049",
+        "train_0050",
+        "train_0052",
+        "train_0053",
+        "train_0054",
+        "train_0056",
+        "train_0057",
+        "train_0060",
+        "train_0062",
+        "train_0063",
+        "train_0064",
+        "train_0065",
+        "train_0066",
+        "train_0067",
+        "train_0068",
+        "train_0070",
+        "train_0072",
+        "train_0073",
+        "train_0075",
+        "train_0076",
+        "train_0077",
+        "train_0078",
+        "train_0080",
+        "train_0081",
+        "train_0082",
+        "train_0084",
+        "train_0085",
+        "train_0086",
+        "train_0087",
+        "train_0088",
+        "train_0089",
+        "train_0090",
+        "train_0091",
+        "train_0092",
+        "train_0093",
+        "train_0095",
+        "train_0096",
+        "train_0097",
+        "train_0098",
+        "train_0099",
+        "train_0101",
+        "train_0102",
+        "train_0103",
+        "train_0104",
+        "train_0105",
+        "train_0106",
+        "train_0107",
+        "train_0109",
+        "train_0110",
+        "train_0112",
+        "train_0113",
+        "train_0114",
+        "train_0115",
+        "train_0116",
+        "train_0117",
+        "train_0119",
+        "train_0120",
+        "train_0121",
+        "train_0122",
+        "train_0123",
+        "train_0126",
+        "train_0129",
+        "train_0130",
+        "train_0131",
+        "train_0132",
+        "train_0133",
+        "train_0134",
+        "train_0137",
+        "train_0138",
+        "train_0139",
+        "train_0140",
+        "train_0142",
+        "train_0144",
+        "train_0145",
+        "train_0146",
+        "train_0147",
+        "train_0148",
+        "train_0150",
+        "train_0151",
+        "train_0153",
+        "train_0156",
+        "train_0157",
+        "train_0158",
+        "train_0159",
+        "train_0161",
+        "train_0162",
+        "train_0163",
+        "train_0164",
+        "train_0165",
+        "train_0166",
+        "train_0169",
+        "train_0170",
+        "train_0171",
+        "train_0172",
+        "train_0173",
+        "train_0175",
+        "train_0176",
+        "train_0178",
+        "train_0180",
+        "train_0182",
+        "train_0183",
+        "train_0184",
+        "train_0185",
+        "train_0186",
+        "train_0188",
+        "train_0189",
+        "train_0190",
+        "train_0192",
+        "train_0193",
+        "train_0194",
+        "train_0195",
+        "train_0196",
+        "train_0197",
+        "train_0198",
+        "train_0199",
+        "train_0200",
+        "train_0201",
+        "train_0202",
+        "train_0203",
+        "train_0204",
+        "train_0205",
+        "train_0207",
+        "train_0208",
+        "train_0209",
+        "train_0211",
+        "train_0212",
+        "train_0213",
+        "train_0214",
+        "train_0215",
+        "train_0216",
+        "train_0219",
+        "train_0220",
+        "train_0221",
+        "train_0222",
+        "train_0223",
+        "train_0224",
+        "train_0225",
+        "train_0226",
+        "train_0227",
+        "train_0228",
+        "train_0230",
+        "train_0231",
+        "train_0232",
+        "train_0234",
+        "train_0235",
+        "train_0237",
+        "train_0238",
+        "train_0240",
+        "train_0241",
+        "train_0242",
+        "train_0244",
+        "train_0245",
+        "train_0246",
+        "train_0247",
+        "train_0248",
+        "train_0249",
+        "train_0250",
+        "train_0251",
+        "train_0252",
+        "train_0254",
+        "train_0255",
+        "train_0256",
+        "train_0257",
+        "train_0258",
+        "train_0259",
+        "train_0260",
+        "train_0261",
+        "train_0262",
+        "train_0264",
+        "train_0265",
+        "train_0266",
+        "train_0267",
+        "train_0268",
+        "train_0269",
+        "train_0270",
+        "train_0271",
+        "train_0272",
+        "train_0273",
+        "train_0274",
+        "train_0275",
+        "train_0276",
+        "train_0277",
+        "train_0278",
+        "train_0279",
+        "train_0280",
+        "train_0281",
+        "train_0282",
+        "train_0283",
+        "train_0284",
+        "train_0285",
+        "train_0286",
+        "train_0287",
+        "train_0288",
+        "train_0289",
+        "train_0290",
+        "train_0292",
+        "train_0293",
+        "train_0294",
+        "train_0295",
+        "train_0296",
+        "train_0298",
+        "train_0299",
+        "train_0301",
+        "train_0304",
+        "train_0305",
+        "train_0306"
+      ],
+      "validation_ids": [
+        "train_0001",
+        "train_0004",
+        "train_0014",
+        "train_0029",
+        "train_0032",
+        "train_0035",
+        "train_0040",
+        "train_0048",
+        "train_0051",
+        "train_0055",
+        "train_0058",
+        "train_0059",
+        "train_0061",
+        "train_0069",
+        "train_0071",
+        "train_0074",
+        "train_0079",
+        "train_0083",
+        "train_0094",
+        "train_0100",
+        "train_0108",
+        "train_0111",
+        "train_0118",
+        "train_0124",
+        "train_0125",
+        "train_0127",
+        "train_0128",
+        "train_0135",
+        "train_0136",
+        "train_0141",
+        "train_0143",
+        "train_0149",
+        "train_0152",
+        "train_0154",
+        "train_0155",
+        "train_0160",
+        "train_0167",
+        "train_0168",
+        "train_0174",
+        "train_0177",
+        "train_0179",
+        "train_0181",
+        "train_0187",
+        "train_0191",
+        "train_0206",
+        "train_0210",
+        "train_0217",
+        "train_0218",
+        "train_0229",
+        "train_0233",
+        "train_0236",
+        "train_0239",
+        "train_0243",
+        "train_0253",
+        "train_0263",
+        "train_0291",
+        "train_0297",
+        "train_0300",
+        "train_0302",
+        "train_0303",
+        "train_0307",
+        "train_0308"
+      ]
+    },
+    {
+      "fold": 2,
+      "train_ids": [
+        "train_0001",
+        "train_0002",
+        "train_0003",
+        "train_0004",
+        "train_0005",
+        "train_0006",
+        "train_0007",
+        "train_0008",
+        "train_0009",
+        "train_0010",
+        "train_0011",
+        "train_0012",
+        "train_0014",
+        "train_0015",
+        "train_0016",
+        "train_0018",
+        "train_0019",
+        "train_0020",
+        "train_0021",
+        "train_0022",
+        "train_0023",
+        "train_0024",
+        "train_0026",
+        "train_0027",
+        "train_0028",
+        "train_0029",
+        "train_0030",
+        "train_0031",
+        "train_0032",
+        "train_0033",
+        "train_0035",
+        "train_0036",
+        "train_0037",
+        "train_0038",
+        "train_0039",
+        "train_0040",
+        "train_0041",
+        "train_0042",
+        "train_0043",
+        "train_0045",
+        "train_0046",
+        "train_0048",
+        "train_0049",
+        "train_0051",
+        "train_0052",
+        "train_0054",
+        "train_0055",
+        "train_0056",
+        "train_0057",
+        "train_0058",
+        "train_0059",
+        "train_0060",
+        "train_0061",
+        "train_0062",
+        "train_0063",
+        "train_0065",
+        "train_0066",
+        "train_0067",
+        "train_0068",
+        "train_0069",
+        "train_0070",
+        "train_0071",
+        "train_0072",
+        "train_0073",
+        "train_0074",
+        "train_0075",
+        "train_0076",
+        "train_0077",
+        "train_0078",
+        "train_0079",
+        "train_0081",
+        "train_0082",
+        "train_0083",
+        "train_0084",
+        "train_0085",
+        "train_0087",
+        "train_0088",
+        "train_0089",
+        "train_0093",
+        "train_0094",
+        "train_0096",
+        "train_0097",
+        "train_0098",
+        "train_0100",
+        "train_0101",
+        "train_0102",
+        "train_0103",
+        "train_0106",
+        "train_0107",
+        "train_0108",
+        "train_0109",
+        "train_0110",
+        "train_0111",
+        "train_0113",
+        "train_0114",
+        "train_0115",
+        "train_0116",
+        "train_0117",
+        "train_0118",
+        "train_0119",
+        "train_0120",
+        "train_0121",
+        "train_0122",
+        "train_0123",
+        "train_0124",
+        "train_0125",
+        "train_0126",
+        "train_0127",
+        "train_0128",
+        "train_0130",
+        "train_0131",
+        "train_0132",
+        "train_0133",
+        "train_0134",
+        "train_0135",
+        "train_0136",
+        "train_0137",
+        "train_0138",
+        "train_0140",
+        "train_0141",
+        "train_0143",
+        "train_0144",
+        "train_0146",
+        "train_0148",
+        "train_0149",
+        "train_0150",
+        "train_0151",
+        "train_0152",
+        "train_0153",
+        "train_0154",
+        "train_0155",
+        "train_0156",
+        "train_0157",
+        "train_0159",
+        "train_0160",
+        "train_0161",
+        "train_0162",
+        "train_0163",
+        "train_0164",
+        "train_0166",
+        "train_0167",
+        "train_0168",
+        "train_0169",
+        "train_0170",
+        "train_0171",
+        "train_0172",
+        "train_0173",
+        "train_0174",
+        "train_0175",
+        "train_0176",
+        "train_0177",
+        "train_0178",
+        "train_0179",
+        "train_0180",
+        "train_0181",
+        "train_0182",
+        "train_0186",
+        "train_0187",
+        "train_0188",
+        "train_0189",
+        "train_0190",
+        "train_0191",
+        "train_0192",
+        "train_0193",
+        "train_0194",
+        "train_0197",
+        "train_0198",
+        "train_0199",
+        "train_0200",
+        "train_0201",
+        "train_0202",
+        "train_0203",
+        "train_0204",
+        "train_0206",
+        "train_0208",
+        "train_0209",
+        "train_0210",
+        "train_0211",
+        "train_0212",
+        "train_0213",
+        "train_0215",
+        "train_0216",
+        "train_0217",
+        "train_0218",
+        "train_0219",
+        "train_0221",
+        "train_0222",
+        "train_0223",
+        "train_0224",
+        "train_0225",
+        "train_0227",
+        "train_0229",
+        "train_0230",
+        "train_0231",
+        "train_0233",
+        "train_0235",
+        "train_0236",
+        "train_0237",
+        "train_0238",
+        "train_0239",
+        "train_0241",
+        "train_0242",
+        "train_0243",
+        "train_0245",
+        "train_0248",
+        "train_0250",
+        "train_0251",
+        "train_0253",
+        "train_0254",
+        "train_0255",
+        "train_0256",
+        "train_0257",
+        "train_0258",
+        "train_0259",
+        "train_0260",
+        "train_0261",
+        "train_0263",
+        "train_0264",
+        "train_0265",
+        "train_0271",
+        "train_0272",
+        "train_0275",
+        "train_0278",
+        "train_0279",
+        "train_0280",
+        "train_0281",
+        "train_0282",
+        "train_0283",
+        "train_0285",
+        "train_0289",
+        "train_0290",
+        "train_0291",
+        "train_0292",
+        "train_0293",
+        "train_0294",
+        "train_0295",
+        "train_0296",
+        "train_0297",
+        "train_0298",
+        "train_0300",
+        "train_0301",
+        "train_0302",
+        "train_0303",
+        "train_0305",
+        "train_0307",
+        "train_0308"
+      ],
+      "validation_ids": [
+        "train_0013",
+        "train_0017",
+        "train_0025",
+        "train_0034",
+        "train_0044",
+        "train_0047",
+        "train_0050",
+        "train_0053",
+        "train_0064",
+        "train_0080",
+        "train_0086",
+        "train_0090",
+        "train_0091",
+        "train_0092",
+        "train_0095",
+        "train_0099",
+        "train_0104",
+        "train_0105",
+        "train_0112",
+        "train_0129",
+        "train_0139",
+        "train_0142",
+        "train_0145",
+        "train_0147",
+        "train_0158",
+        "train_0165",
+        "train_0183",
+        "train_0184",
+        "train_0185",
+        "train_0195",
+        "train_0196",
+        "train_0205",
+        "train_0207",
+        "train_0214",
+        "train_0220",
+        "train_0226",
+        "train_0228",
+        "train_0232",
+        "train_0234",
+        "train_0240",
+        "train_0244",
+        "train_0246",
+        "train_0247",
+        "train_0249",
+        "train_0252",
+        "train_0262",
+        "train_0266",
+        "train_0267",
+        "train_0268",
+        "train_0269",
+        "train_0270",
+        "train_0273",
+        "train_0274",
+        "train_0276",
+        "train_0277",
+        "train_0284",
+        "train_0286",
+        "train_0287",
+        "train_0288",
+        "train_0299",
+        "train_0304",
+        "train_0306"
+      ]
+    },
+    {
+      "fold": 3,
+      "train_ids": [
+        "train_0001",
+        "train_0002",
+        "train_0003",
+        "train_0004",
+        "train_0005",
+        "train_0006",
+        "train_0007",
+        "train_0008",
+        "train_0009",
+        "train_0011",
+        "train_0013",
+        "train_0014",
+        "train_0015",
+        "train_0016",
+        "train_0017",
+        "train_0018",
+        "train_0019",
+        "train_0020",
+        "train_0021",
+        "train_0022",
+        "train_0023",
+        "train_0025",
+        "train_0026",
+        "train_0029",
+        "train_0030",
+        "train_0031",
+        "train_0032",
+        "train_0033",
+        "train_0034",
+        "train_0035",
+        "train_0036",
+        "train_0037",
+        "train_0039",
+        "train_0040",
+        "train_0041",
+        "train_0043",
+        "train_0044",
+        "train_0045",
+        "train_0046",
+        "train_0047",
+        "train_0048",
+        "train_0049",
+        "train_0050",
+        "train_0051",
+        "train_0052",
+        "train_0053",
+        "train_0055",
+        "train_0056",
+        "train_0057",
+        "train_0058",
+        "train_0059",
+        "train_0060",
+        "train_0061",
+        "train_0062",
+        "train_0063",
+        "train_0064",
+        "train_0065",
+        "train_0066",
+        "train_0069",
+        "train_0070",
+        "train_0071",
+        "train_0074",
+        "train_0075",
+        "train_0076",
+        "train_0077",
+        "train_0079",
+        "train_0080",
+        "train_0082",
+        "train_0083",
+        "train_0085",
+        "train_0086",
+        "train_0088",
+        "train_0089",
+        "train_0090",
+        "train_0091",
+        "train_0092",
+        "train_0093",
+        "train_0094",
+        "train_0095",
+        "train_0096",
+        "train_0097",
+        "train_0099",
+        "train_0100",
+        "train_0101",
+        "train_0102",
+        "train_0104",
+        "train_0105",
+        "train_0106",
+        "train_0108",
+        "train_0109",
+        "train_0110",
+        "train_0111",
+        "train_0112",
+        "train_0116",
+        "train_0117",
+        "train_0118",
+        "train_0119",
+        "train_0120",
+        "train_0121",
+        "train_0122",
+        "train_0124",
+        "train_0125",
+        "train_0126",
+        "train_0127",
+        "train_0128",
+        "train_0129",
+        "train_0131",
+        "train_0135",
+        "train_0136",
+        "train_0139",
+        "train_0140",
+        "train_0141",
+        "train_0142",
+        "train_0143",
+        "train_0144",
+        "train_0145",
+        "train_0146",
+        "train_0147",
+        "train_0148",
+        "train_0149",
+        "train_0150",
+        "train_0151",
+        "train_0152",
+        "train_0153",
+        "train_0154",
+        "train_0155",
+        "train_0156",
+        "train_0157",
+        "train_0158",
+        "train_0160",
+        "train_0161",
+        "train_0164",
+        "train_0165",
+        "train_0166",
+        "train_0167",
+        "train_0168",
+        "train_0169",
+        "train_0171",
+        "train_0172",
+        "train_0173",
+        "train_0174",
+        "train_0176",
+        "train_0177",
+        "train_0178",
+        "train_0179",
+        "train_0180",
+        "train_0181",
+        "train_0183",
+        "train_0184",
+        "train_0185",
+        "train_0186",
+        "train_0187",
+        "train_0188",
+        "train_0189",
+        "train_0190",
+        "train_0191",
+        "train_0192",
+        "train_0195",
+        "train_0196",
+        "train_0197",
+        "train_0199",
+        "train_0200",
+        "train_0201",
+        "train_0202",
+        "train_0204",
+        "train_0205",
+        "train_0206",
+        "train_0207",
+        "train_0208",
+        "train_0209",
+        "train_0210",
+        "train_0212",
+        "train_0213",
+        "train_0214",
+        "train_0216",
+        "train_0217",
+        "train_0218",
+        "train_0219",
+        "train_0220",
+        "train_0223",
+        "train_0225",
+        "train_0226",
+        "train_0227",
+        "train_0228",
+        "train_0229",
+        "train_0231",
+        "train_0232",
+        "train_0233",
+        "train_0234",
+        "train_0235",
+        "train_0236",
+        "train_0237",
+        "train_0238",
+        "train_0239",
+        "train_0240",
+        "train_0243",
+        "train_0244",
+        "train_0245",
+        "train_0246",
+        "train_0247",
+        "train_0248",
+        "train_0249",
+        "train_0252",
+        "train_0253",
+        "train_0254",
+        "train_0255",
+        "train_0258",
+        "train_0259",
+        "train_0262",
+        "train_0263",
+        "train_0266",
+        "train_0267",
+        "train_0268",
+        "train_0269",
+        "train_0270",
+        "train_0271",
+        "train_0273",
+        "train_0274",
+        "train_0275",
+        "train_0276",
+        "train_0277",
+        "train_0278",
+        "train_0279",
+        "train_0280",
+        "train_0283",
+        "train_0284",
+        "train_0285",
+        "train_0286",
+        "train_0287",
+        "train_0288",
+        "train_0289",
+        "train_0290",
+        "train_0291",
+        "train_0294",
+        "train_0295",
+        "train_0296",
+        "train_0297",
+        "train_0298",
+        "train_0299",
+        "train_0300",
+        "train_0302",
+        "train_0303",
+        "train_0304",
+        "train_0306",
+        "train_0307",
+        "train_0308"
+      ],
+      "validation_ids": [
+        "train_0010",
+        "train_0012",
+        "train_0024",
+        "train_0027",
+        "train_0028",
+        "train_0038",
+        "train_0042",
+        "train_0054",
+        "train_0067",
+        "train_0068",
+        "train_0072",
+        "train_0073",
+        "train_0078",
+        "train_0081",
+        "train_0084",
+        "train_0087",
+        "train_0098",
+        "train_0103",
+        "train_0107",
+        "train_0113",
+        "train_0114",
+        "train_0115",
+        "train_0123",
+        "train_0130",
+        "train_0132",
+        "train_0133",
+        "train_0134",
+        "train_0137",
+        "train_0138",
+        "train_0159",
+        "train_0162",
+        "train_0163",
+        "train_0170",
+        "train_0175",
+        "train_0182",
+        "train_0193",
+        "train_0194",
+        "train_0198",
+        "train_0203",
+        "train_0211",
+        "train_0215",
+        "train_0221",
+        "train_0222",
+        "train_0224",
+        "train_0230",
+        "train_0241",
+        "train_0242",
+        "train_0250",
+        "train_0251",
+        "train_0256",
+        "train_0257",
+        "train_0260",
+        "train_0261",
+        "train_0264",
+        "train_0265",
+        "train_0272",
+        "train_0281",
+        "train_0282",
+        "train_0292",
+        "train_0293",
+        "train_0301",
+        "train_0305"
+      ]
+    },
+    {
+      "fold": 4,
+      "train_ids": [
+        "train_0001",
+        "train_0002",
+        "train_0004",
+        "train_0005",
+        "train_0008",
+        "train_0009",
+        "train_0010",
+        "train_0011",
+        "train_0012",
+        "train_0013",
+        "train_0014",
+        "train_0015",
+        "train_0016",
+        "train_0017",
+        "train_0024",
+        "train_0025",
+        "train_0026",
+        "train_0027",
+        "train_0028",
+        "train_0029",
+        "train_0032",
+        "train_0034",
+        "train_0035",
+        "train_0038",
+        "train_0039",
+        "train_0040",
+        "train_0041",
+        "train_0042",
+        "train_0044",
+        "train_0045",
+        "train_0047",
+        "train_0048",
+        "train_0049",
+        "train_0050",
+        "train_0051",
+        "train_0052",
+        "train_0053",
+        "train_0054",
+        "train_0055",
+        "train_0056",
+        "train_0057",
+        "train_0058",
+        "train_0059",
+        "train_0060",
+        "train_0061",
+        "train_0062",
+        "train_0063",
+        "train_0064",
+        "train_0066",
+        "train_0067",
+        "train_0068",
+        "train_0069",
+        "train_0071",
+        "train_0072",
+        "train_0073",
+        "train_0074",
+        "train_0075",
+        "train_0077",
+        "train_0078",
+        "train_0079",
+        "train_0080",
+        "train_0081",
+        "train_0083",
+        "train_0084",
+        "train_0085",
+        "train_0086",
+        "train_0087",
+        "train_0089",
+        "train_0090",
+        "train_0091",
+        "train_0092",
+        "train_0094",
+        "train_0095",
+        "train_0098",
+        "train_0099",
+        "train_0100",
+        "train_0103",
+        "train_0104",
+        "train_0105",
+        "train_0106",
+        "train_0107",
+        "train_0108",
+        "train_0109",
+        "train_0111",
+        "train_0112",
+        "train_0113",
+        "train_0114",
+        "train_0115",
+        "train_0116",
+        "train_0117",
+        "train_0118",
+        "train_0119",
+        "train_0121",
+        "train_0123",
+        "train_0124",
+        "train_0125",
+        "train_0127",
+        "train_0128",
+        "train_0129",
+        "train_0130",
+        "train_0131",
+        "train_0132",
+        "train_0133",
+        "train_0134",
+        "train_0135",
+        "train_0136",
+        "train_0137",
+        "train_0138",
+        "train_0139",
+        "train_0140",
+        "train_0141",
+        "train_0142",
+        "train_0143",
+        "train_0144",
+        "train_0145",
+        "train_0146",
+        "train_0147",
+        "train_0148",
+        "train_0149",
+        "train_0151",
+        "train_0152",
+        "train_0153",
+        "train_0154",
+        "train_0155",
+        "train_0156",
+        "train_0158",
+        "train_0159",
+        "train_0160",
+        "train_0161",
+        "train_0162",
+        "train_0163",
+        "train_0165",
+        "train_0167",
+        "train_0168",
+        "train_0169",
+        "train_0170",
+        "train_0171",
+        "train_0172",
+        "train_0173",
+        "train_0174",
+        "train_0175",
+        "train_0177",
+        "train_0179",
+        "train_0181",
+        "train_0182",
+        "train_0183",
+        "train_0184",
+        "train_0185",
+        "train_0187",
+        "train_0188",
+        "train_0189",
+        "train_0190",
+        "train_0191",
+        "train_0192",
+        "train_0193",
+        "train_0194",
+        "train_0195",
+        "train_0196",
+        "train_0198",
+        "train_0199",
+        "train_0203",
+        "train_0204",
+        "train_0205",
+        "train_0206",
+        "train_0207",
+        "train_0208",
+        "train_0210",
+        "train_0211",
+        "train_0213",
+        "train_0214",
+        "train_0215",
+        "train_0217",
+        "train_0218",
+        "train_0219",
+        "train_0220",
+        "train_0221",
+        "train_0222",
+        "train_0223",
+        "train_0224",
+        "train_0225",
+        "train_0226",
+        "train_0227",
+        "train_0228",
+        "train_0229",
+        "train_0230",
+        "train_0232",
+        "train_0233",
+        "train_0234",
+        "train_0236",
+        "train_0239",
+        "train_0240",
+        "train_0241",
+        "train_0242",
+        "train_0243",
+        "train_0244",
+        "train_0246",
+        "train_0247",
+        "train_0248",
+        "train_0249",
+        "train_0250",
+        "train_0251",
+        "train_0252",
+        "train_0253",
+        "train_0255",
+        "train_0256",
+        "train_0257",
+        "train_0259",
+        "train_0260",
+        "train_0261",
+        "train_0262",
+        "train_0263",
+        "train_0264",
+        "train_0265",
+        "train_0266",
+        "train_0267",
+        "train_0268",
+        "train_0269",
+        "train_0270",
+        "train_0272",
+        "train_0273",
+        "train_0274",
+        "train_0276",
+        "train_0277",
+        "train_0279",
+        "train_0280",
+        "train_0281",
+        "train_0282",
+        "train_0284",
+        "train_0286",
+        "train_0287",
+        "train_0288",
+        "train_0290",
+        "train_0291",
+        "train_0292",
+        "train_0293",
+        "train_0295",
+        "train_0297",
+        "train_0299",
+        "train_0300",
+        "train_0301",
+        "train_0302",
+        "train_0303",
+        "train_0304",
+        "train_0305",
+        "train_0306",
+        "train_0307",
+        "train_0308"
+      ],
+      "validation_ids": [
+        "train_0003",
+        "train_0006",
+        "train_0007",
+        "train_0018",
+        "train_0019",
+        "train_0020",
+        "train_0021",
+        "train_0022",
+        "train_0023",
+        "train_0030",
+        "train_0031",
+        "train_0033",
+        "train_0036",
+        "train_0037",
+        "train_0043",
+        "train_0046",
+        "train_0065",
+        "train_0070",
+        "train_0076",
+        "train_0082",
+        "train_0088",
+        "train_0093",
+        "train_0096",
+        "train_0097",
+        "train_0101",
+        "train_0102",
+        "train_0110",
+        "train_0120",
+        "train_0122",
+        "train_0126",
+        "train_0150",
+        "train_0157",
+        "train_0164",
+        "train_0166",
+        "train_0176",
+        "train_0178",
+        "train_0180",
+        "train_0186",
+        "train_0197",
+        "train_0200",
+        "train_0201",
+        "train_0202",
+        "train_0209",
+        "train_0212",
+        "train_0216",
+        "train_0231",
+        "train_0235",
+        "train_0237",
+        "train_0238",
+        "train_0245",
+        "train_0254",
+        "train_0258",
+        "train_0271",
+        "train_0275",
+        "train_0278",
+        "train_0283",
+        "train_0285",
+        "train_0289",
+        "train_0294",
+        "train_0296",
+        "train_0298"
+      ]
+    },
+    {
+      "fold": 5,
+      "train_ids": [
+        "train_0001",
+        "train_0003",
+        "train_0004",
+        "train_0006",
+        "train_0007",
+        "train_0010",
+        "train_0012",
+        "train_0013",
+        "train_0014",
+        "train_0017",
+        "train_0018",
+        "train_0019",
+        "train_0020",
+        "train_0021",
+        "train_0022",
+        "train_0023",
+        "train_0024",
+        "train_0025",
+        "train_0027",
+        "train_0028",
+        "train_0029",
+        "train_0030",
+        "train_0031",
+        "train_0032",
+        "train_0033",
+        "train_0034",
+        "train_0035",
+        "train_0036",
+        "train_0037",
+        "train_0038",
+        "train_0040",
+        "train_0042",
+        "train_0043",
+        "train_0044",
+        "train_0046",
+        "train_0047",
+        "train_0048",
+        "train_0050",
+        "train_0051",
+        "train_0053",
+        "train_0054",
+        "train_0055",
+        "train_0058",
+        "train_0059",
+        "train_0061",
+        "train_0064",
+        "train_0065",
+        "train_0067",
+        "train_0068",
+        "train_0069",
+        "train_0070",
+        "train_0071",
+        "train_0072",
+        "train_0073",
+        "train_0074",
+        "train_0076",
+        "train_0078",
+        "train_0079",
+        "train_0080",
+        "train_0081",
+        "train_0082",
+        "train_0083",
+        "train_0084",
+        "train_0086",
+        "train_0087",
+        "train_0088",
+        "train_0090",
+        "train_0091",
+        "train_0092",
+        "train_0093",
+        "train_0094",
+        "train_0095",
+        "train_0096",
+        "train_0097",
+        "train_0098",
+        "train_0099",
+        "train_0100",
+        "train_0101",
+        "train_0102",
+        "train_0103",
+        "train_0104",
+        "train_0105",
+        "train_0107",
+        "train_0108",
+        "train_0110",
+        "train_0111",
+        "train_0112",
+        "train_0113",
+        "train_0114",
+        "train_0115",
+        "train_0118",
+        "train_0120",
+        "train_0122",
+        "train_0123",
+        "train_0124",
+        "train_0125",
+        "train_0126",
+        "train_0127",
+        "train_0128",
+        "train_0129",
+        "train_0130",
+        "train_0132",
+        "train_0133",
+        "train_0134",
+        "train_0135",
+        "train_0136",
+        "train_0137",
+        "train_0138",
+        "train_0139",
+        "train_0141",
+        "train_0142",
+        "train_0143",
+        "train_0145",
+        "train_0147",
+        "train_0149",
+        "train_0150",
+        "train_0152",
+        "train_0154",
+        "train_0155",
+        "train_0157",
+        "train_0158",
+        "train_0159",
+        "train_0160",
+        "train_0162",
+        "train_0163",
+        "train_0164",
+        "train_0165",
+        "train_0166",
+        "train_0167",
+        "train_0168",
+        "train_0170",
+        "train_0174",
+        "train_0175",
+        "train_0176",
+        "train_0177",
+        "train_0178",
+        "train_0179",
+        "train_0180",
+        "train_0181",
+        "train_0182",
+        "train_0183",
+        "train_0184",
+        "train_0185",
+        "train_0186",
+        "train_0187",
+        "train_0191",
+        "train_0193",
+        "train_0194",
+        "train_0195",
+        "train_0196",
+        "train_0197",
+        "train_0198",
+        "train_0200",
+        "train_0201",
+        "train_0202",
+        "train_0203",
+        "train_0205",
+        "train_0206",
+        "train_0207",
+        "train_0209",
+        "train_0210",
+        "train_0211",
+        "train_0212",
+        "train_0214",
+        "train_0215",
+        "train_0216",
+        "train_0217",
+        "train_0218",
+        "train_0220",
+        "train_0221",
+        "train_0222",
+        "train_0224",
+        "train_0226",
+        "train_0228",
+        "train_0229",
+        "train_0230",
+        "train_0231",
+        "train_0232",
+        "train_0233",
+        "train_0234",
+        "train_0235",
+        "train_0236",
+        "train_0237",
+        "train_0238",
+        "train_0239",
+        "train_0240",
+        "train_0241",
+        "train_0242",
+        "train_0243",
+        "train_0244",
+        "train_0245",
+        "train_0246",
+        "train_0247",
+        "train_0249",
+        "train_0250",
+        "train_0251",
+        "train_0252",
+        "train_0253",
+        "train_0254",
+        "train_0256",
+        "train_0257",
+        "train_0258",
+        "train_0260",
+        "train_0261",
+        "train_0262",
+        "train_0263",
+        "train_0264",
+        "train_0265",
+        "train_0266",
+        "train_0267",
+        "train_0268",
+        "train_0269",
+        "train_0270",
+        "train_0271",
+        "train_0272",
+        "train_0273",
+        "train_0274",
+        "train_0275",
+        "train_0276",
+        "train_0277",
+        "train_0278",
+        "train_0281",
+        "train_0282",
+        "train_0283",
+        "train_0284",
+        "train_0285",
+        "train_0286",
+        "train_0287",
+        "train_0288",
+        "train_0289",
+        "train_0291",
+        "train_0292",
+        "train_0293",
+        "train_0294",
+        "train_0296",
+        "train_0297",
+        "train_0298",
+        "train_0299",
+        "train_0300",
+        "train_0301",
+        "train_0302",
+        "train_0303",
+        "train_0304",
+        "train_0305",
+        "train_0306",
+        "train_0307",
+        "train_0308"
+      ],
+      "validation_ids": [
+        "train_0002",
+        "train_0005",
+        "train_0008",
+        "train_0009",
+        "train_0011",
+        "train_0015",
+        "train_0016",
+        "train_0026",
+        "train_0039",
+        "train_0041",
+        "train_0045",
+        "train_0049",
+        "train_0052",
+        "train_0056",
+        "train_0057",
+        "train_0060",
+        "train_0062",
+        "train_0063",
+        "train_0066",
+        "train_0075",
+        "train_0077",
+        "train_0085",
+        "train_0089",
+        "train_0106",
+        "train_0109",
+        "train_0116",
+        "train_0117",
+        "train_0119",
+        "train_0121",
+        "train_0131",
+        "train_0140",
+        "train_0144",
+        "train_0146",
+        "train_0148",
+        "train_0151",
+        "train_0153",
+        "train_0156",
+        "train_0161",
+        "train_0169",
+        "train_0171",
+        "train_0172",
+        "train_0173",
+        "train_0188",
+        "train_0189",
+        "train_0190",
+        "train_0192",
+        "train_0199",
+        "train_0204",
+        "train_0208",
+        "train_0213",
+        "train_0219",
+        "train_0223",
+        "train_0225",
+        "train_0227",
+        "train_0248",
+        "train_0255",
+        "train_0259",
+        "train_0279",
+        "train_0280",
+        "train_0290",
+        "train_0295"
+      ]
+    }
+  ],
+  "class_order": [
+    "Adelie",
+    "Chinstrap",
+    "Gentoo"
+  ],
+  "results": [
+    {
+      "name": "full",
+      "label": "完整Ref",
+      "features": [
+        "bill_length_mm",
+        "bill_depth_mm",
+        "flipper_length_mm",
+        "body_mass_g"
+      ],
+      "standardize": true,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9796592931604374,
+          "fit": {
+            "seconds": 0.00311329999976806,
+            "iterations": [
+              16
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.002700300000014977,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.0023627999999007443,
+            "iterations": [
+              13
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.0022978000001785404,
+            "iterations": [
+              17
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.980377358490566,
+          "fit": {
+            "seconds": 0.0022400000002562592,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        }
+      ],
+      "boards": {
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "val_0001",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0002",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0003",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0004",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0006",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0009",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0010",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0011",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0013",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0015",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0016",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0017",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            }
+          ]
+        },
+        "test": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "test_0001",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0002",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0003",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0004",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0006",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0009",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0010",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0011",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0013",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0015",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0016",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0017",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            }
+          ]
+        }
+      },
+      "cv_mean": 0.9920073303302008,
+      "cv_std": 0.00979161449698814,
+      "final_fit": {
+        "seconds": 0.0023025000000416185,
+        "iterations": [
+          14
+        ],
+        "convergence_warnings": [],
+        "other_warnings": []
+      },
+      "delta_cv_from_full": 0.0,
+      "delta_A_from_full": 0.0,
+      "delta_B_from_full": 0.0
+    },
+    {
+      "name": "no_scaling",
+      "label": "去掉标准化",
+      "features": [
+        "bill_length_mm",
+        "bill_depth_mm",
+        "flipper_length_mm",
+        "body_mass_g"
+      ],
+      "standardize": false,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9796592931604374,
+          "fit": {
+            "seconds": 0.022353599999860307,
+            "iterations": [
+              344
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9674264007597341,
+          "fit": {
+            "seconds": 0.025063999999929365,
+            "iterations": [
+              420
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.02682009999989532,
+            "iterations": [
+              411
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.023185799999737355,
+            "iterations": [
+              384
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.9598765432098766,
+          "fit": {
+            "seconds": 0.023902100000213977,
+            "iterations": [
+              418
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        }
+      ],
+      "boards": {
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "val_0001",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0002",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0003",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0004",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0006",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0009",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0010",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0011",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0013",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0015",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0016",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0017",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            }
+          ]
+        },
+        "test": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "test_0001",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0002",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0003",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0004",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0006",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0009",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0010",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0011",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0013",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0015",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0016",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0017",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            }
+          ]
+        }
+      },
+      "cv_mean": 0.9813924474260096,
+      "cv_std": 0.016452783612618874,
+      "final_fit": {
+        "seconds": 0.035658000000239554,
+        "iterations": [
+          459
+        ],
+        "convergence_warnings": [],
+        "other_warnings": []
+      },
+      "delta_cv_from_full": -0.010614882904191214,
+      "delta_A_from_full": 0.0,
+      "delta_B_from_full": 0.0
+    },
+    {
+      "name": "drop_bill_length_mm",
+      "label": "去掉喙长",
+      "features": [
+        "bill_depth_mm",
+        "flipper_length_mm",
+        "body_mass_g"
+      ],
+      "standardize": true,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.7511111111111112,
+          "fit": {
+            "seconds": 0.003302200000234734,
+            "iterations": [
+              16
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.7132616487455197,
+          "fit": {
+            "seconds": 0.002675799999906303,
+            "iterations": [
+              16
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.7310344827586207,
+          "fit": {
+            "seconds": 0.002653799999734474,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.8074074074074075,
+          "fit": {
+            "seconds": 0.0027451000000837666,
+            "iterations": [
+              18
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.7379032258064516,
+          "fit": {
+            "seconds": 0.0027178999998795916,
+            "iterations": [
+              17
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        }
+      ],
+      "boards": {
+        "val": {
+          "macro_f1": 0.8472222222222222,
+          "accuracy": 0.8823529411764706,
+          "errors": 2,
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "val_0001",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0002",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0003",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0004",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0006",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0009",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0010",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0011",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0013",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0015",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0016",
+              "truth": "Chinstrap",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0017",
+              "truth": "Chinstrap",
+              "prediction": "Adelie"
+            }
+          ]
+        },
+        "test": {
+          "macro_f1": 0.6944444444444443,
+          "accuracy": 0.7647058823529411,
+          "errors": 4,
+          "confusion_matrix": [
+            [
+              6,
+              2,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "test_0001",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0002",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0003",
+              "truth": "Adelie",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0004",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0006",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0007",
+              "truth": "Chinstrap",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0009",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0010",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0011",
+              "truth": "Chinstrap",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0013",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0015",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0016",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0017",
+              "truth": "Adelie",
+              "prediction": "Chinstrap"
+            }
+          ]
+        }
+      },
+      "cv_mean": 0.7481435751658221,
+      "cv_std": 0.032047909979706524,
+      "final_fit": {
+        "seconds": 0.0026257999998051673,
+        "iterations": [
+          17
+        ],
+        "convergence_warnings": [],
+        "other_warnings": []
+      },
+      "delta_cv_from_full": -0.24386375516437875,
+      "delta_A_from_full": -0.1527777777777778,
+      "delta_B_from_full": -0.3055555555555557
+    },
+    {
+      "name": "drop_bill_depth_mm",
+      "label": "去掉喙深",
+      "features": [
+        "bill_length_mm",
+        "flipper_length_mm",
+        "body_mass_g"
+      ],
+      "standardize": true,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9731615673644658,
+          "fit": {
+            "seconds": 0.0033997000000454136,
+            "iterations": [
+              21
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.944095038434661,
+          "fit": {
+            "seconds": 0.002879799999846,
+            "iterations": [
+              17
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.980377358490566,
+          "fit": {
+            "seconds": 0.0029386999999587715,
+            "iterations": [
+              23
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.9780998389694041,
+          "fit": {
+            "seconds": 0.0028069999998479034,
+            "iterations": [
+              19
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.9598765432098766,
+          "fit": {
+            "seconds": 0.0027645999998640036,
+            "iterations": [
+              20
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        }
+      ],
+      "boards": {
+        "val": {
+          "macro_f1": 0.9373219373219372,
+          "accuracy": 0.9411764705882353,
+          "errors": 1,
+          "confusion_matrix": [
+            [
+              6,
+              1,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "val_0001",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0002",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0003",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0004",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0006",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0009",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0010",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0011",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0012",
+              "truth": "Adelie",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0013",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0015",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0016",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0017",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            }
+          ]
+        },
+        "test": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "test_0001",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0002",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0003",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0004",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0006",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0009",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0010",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0011",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0013",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0015",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0016",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0017",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            }
+          ]
+        }
+      },
+      "cv_mean": 0.9671220692937947,
+      "cv_std": 0.013530938283109877,
+      "final_fit": {
+        "seconds": 0.0028979999997318373,
+        "iterations": [
+          20
+        ],
+        "convergence_warnings": [],
+        "other_warnings": []
+      },
+      "delta_cv_from_full": -0.024885261036406092,
+      "delta_A_from_full": -0.06267806267806275,
+      "delta_B_from_full": 0.0
+    },
+    {
+      "name": "drop_flipper_length_mm",
+      "label": "去掉鳍肢长",
+      "features": [
+        "bill_length_mm",
+        "bill_depth_mm",
+        "body_mass_g"
+      ],
+      "standardize": true,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9796592931604374,
+          "fit": {
+            "seconds": 0.0021955000001980807,
+            "iterations": [
+              14
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.0022551000001840293,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.0025572000004103757,
+            "iterations": [
+              13
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.002645900000061374,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.9598765432098766,
+          "fit": {
+            "seconds": 0.0024460999998154875,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        }
+      ],
+      "boards": {
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "val_0001",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0002",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0003",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0004",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0006",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0009",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0010",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0011",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0013",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0015",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0016",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0017",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            }
+          ]
+        },
+        "test": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "test_0001",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0002",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0003",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0004",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0006",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0009",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0010",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0011",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0013",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0015",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0016",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0017",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            }
+          ]
+        }
+      },
+      "cv_mean": 0.9879071672740629,
+      "cv_std": 0.016077643626069338,
+      "final_fit": {
+        "seconds": 0.0027487000002111017,
+        "iterations": [
+          15
+        ],
+        "convergence_warnings": [],
+        "other_warnings": []
+      },
+      "delta_cv_from_full": -0.004100163056137918,
+      "delta_A_from_full": 0.0,
+      "delta_B_from_full": 0.0
+    },
+    {
+      "name": "drop_body_mass_g",
+      "label": "去掉体重",
+      "features": [
+        "bill_length_mm",
+        "bill_depth_mm",
+        "flipper_length_mm"
+      ],
+      "standardize": true,
+      "cv_folds": [
+        {
+          "fold": 1,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9865319865319866,
+          "fit": {
+            "seconds": 0.0022424000003411493,
+            "iterations": [
+              15
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 0.9806060606060606,
+          "fit": {
+            "seconds": 0.0024140999998962798,
+            "iterations": [
+              17
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 246,
+          "validation_rows": 62,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.0029233999998723448,
+            "iterations": [
+              18
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 1.0,
+          "fit": {
+            "seconds": 0.002859799999896495,
+            "iterations": [
+              19
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 247,
+          "validation_rows": 61,
+          "macro_f1": 0.9383399209486166,
+          "fit": {
+            "seconds": 0.0029208999999355,
+            "iterations": [
+              20
+            ],
+            "convergence_warnings": [],
+            "other_warnings": []
+          }
+        }
+      ],
+      "boards": {
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "val_0001",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0002",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0003",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0004",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0006",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0009",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0010",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0011",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0013",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "val_0015",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "val_0016",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "val_0017",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            }
+          ]
+        },
+        "test": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "errors": 0,
+          "confusion_matrix": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ]
+          ],
+          "predictions": [
+            {
+              "sample_id": "test_0001",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0002",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0003",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0004",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0005",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0006",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0007",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0008",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0009",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0010",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0011",
+              "truth": "Chinstrap",
+              "prediction": "Chinstrap"
+            },
+            {
+              "sample_id": "test_0012",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0013",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0014",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0015",
+              "truth": "Gentoo",
+              "prediction": "Gentoo"
+            },
+            {
+              "sample_id": "test_0016",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            },
+            {
+              "sample_id": "test_0017",
+              "truth": "Adelie",
+              "prediction": "Adelie"
+            }
+          ]
+        }
+      },
+      "cv_mean": 0.9810955936173327,
+      "cv_std": 0.022683010017226918,
+      "final_fit": {
+        "seconds": 0.002783999999792286,
+        "iterations": [
+          15
+        ],
+        "convergence_warnings": [],
+        "other_warnings": []
+      },
+      "delta_cv_from_full": -0.010911736712868159,
+      "delta_A_from_full": 0.0,
+      "delta_B_from_full": 0.0
+    }
+  ]
+}
