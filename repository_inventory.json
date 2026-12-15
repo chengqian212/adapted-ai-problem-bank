@@ -23,6 +23,10 @@
     "sha256": "83c5427aed11148141df3b1500973405e197b612f18a971d40442cfe32191932",
     "bytes": 2825
   },
+  "problems/PENG20-01-palmer-penguins/analysis/测试集规模诊断.md": {
+    "sha256": "e9ae7c0990797b3ea4120ca8ed498cbb0655b84c8931a4d22a170871b4d354c3",
+    "bytes": 3166
+  },
   "problems/PENG20-01-palmer-penguins/delivery/v2/archives_sha256.json": {
     "sha256": "411f412e747c58881cc5899e841b115de1aa31d78e95209385b78cec41db624e",
     "bytes": 738
