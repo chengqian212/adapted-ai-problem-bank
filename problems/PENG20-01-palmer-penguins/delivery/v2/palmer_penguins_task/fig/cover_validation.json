@@ -1,0 +1,24 @@
+[
+  {
+    "language": "zh",
+    "file": "cover_zh_1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "aspect_ratio": "16:9",
+    "bytes": 4483846,
+    "sha256": "025916126554e35c0187669eb656dfae4476aa0d83327b99e1ac0fa156d7fc93",
+    "source_sha256": "9bef42041c2d70be5f9a6ab6358667f4072c6c445eb630c017679a4d7e60137e",
+    "rendering": "Built-in image_gen; localized text; deterministic System.Drawing export normalization only"
+  },
+  {
+    "language": "en",
+    "file": "cover_en_1920x1080.png",
+    "width": 1920,
+    "height": 1080,
+    "aspect_ratio": "16:9",
+    "bytes": 4368295,
+    "sha256": "a9b7da12d3cfa4bf1190933d7ebcd898c538e28b00191cbe1ccdcd3e1387f40e",
+    "source_sha256": "851c2d7346b1f0b4bc600fb3e149d0e27386c685ee61a5278a798e6d170affb4",
+    "rendering": "Built-in image_gen; localized text; deterministic System.Drawing export normalization only"
+  }
+]

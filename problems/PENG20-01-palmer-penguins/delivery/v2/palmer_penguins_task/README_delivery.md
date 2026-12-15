@@ -35,3 +35,7 @@ Notebook总耗时最长25.490秒，进程树采样峰值244.98 MiB；评分最�
 从交付根运行tools/verify.py --output-dir 新空目录可重验；不要覆盖既有记录。
 tools/build.py使用teacher/source_snapshot固定快照离线重建，tools/compare.py只按训练CV调参后分别评A/B。
 tools/finalize.py从实际结果生成报告和包。测试证据在验证记录/，不重复保存工作区副本。
+
+## 原创封面
+
+中英文赛事封面已补齐，均为1920×1080、16:9 PNG且各≤5 MB。文件位于palmer_penguins_task/fig/（从题包目录看为fig/），中文cover_zh_1920x1080.png，英文cover_en_1920x1080.png；提示词及检查记录同目录保存。未使用原作者插画。

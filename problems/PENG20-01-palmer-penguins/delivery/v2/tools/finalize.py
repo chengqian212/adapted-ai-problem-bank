@@ -261,9 +261,15 @@ def audit():
                 pred=pd.read_csv(z.open(f'submission_{board}.csv')).sort_values('sample_id').reset_index(drop=True)
                 expected=pd.read_csv(TEACHER/f'{method}_{board}_predictions.csv').sort_values('sample_id').reset_index(drop=True)
                 pd.testing.assert_frame_equal(pred,expected)
+    for cover_name in ['cover_zh_1920x1080.png','cover_en_1920x1080.png']:
+        cover=TASK/'fig'/cover_name
+        payload=cover.read_bytes()
+        assert payload[:8]==b'\x89PNG\r\n\x1a\n'
+        assert (int.from_bytes(payload[16:20],'big'),int.from_bytes(payload[20:24],'big'))==(1920,1080)
+        assert len(payload)<=5_000_000
     return {'train_A_B_rows':[308,17,17],'IDs_and_measurement_keys_pairwise_disjoint':True,
             'notebooks_valid_and_output_clean':True,'notebooks_do_not_read_labels':True,
-            'notebook_predictions_match_comparison':True,'independent_boards':True}
+            'notebook_predictions_match_comparison':True,'independent_boards':True,'original_covers_1920x1080_16_9_under_5MB':True}
 
 
 def main():
@@ -355,7 +361,7 @@ tools/finalize.py从实际结果生成报告和包。测试证据在验证记录
 | 依出题Skill工作流、方案／落地模板和题包交接表 | 原诊断方案；本报告0—7节及附表；预填交接表 | 已落实本地阶段 |
 | 先诊断方案，确认后再做题包 | planning及确认记录；用户要求改切分后重建、重跑 | 已落实 |
 | 核查任务、数据、原评分、解法及文件缺项／冲突 | planning及本报告2、3、5、6节 | 已落实；上游无官方比赛切分和评分器 |
-| 核查题面、代码、数据、图片、权重许可，无证据待确认 | provenance及dependency_license_inventory；未引入插画或预训练权重 | 已落实指定材料范围 |
+| 核查题面、代码、数据、图片、权重许可，无证据待确认 | provenance及dependency_license_inventory；未引入原作者插画或预训练权重 | 已落实指定材料范围 |
 | 沿用／标准化、缺材料补齐、授权不足替换路线 | 第1步方案；本次原创题面、代码和评分契约 | 已落实 |
 | 公开答案区分历史练习与新盲榜，核查泄漏与区分度 | 题面和风险说明；源表四测量可查回标签 | 已落实，仅历史教学 |
 | 商业课程和历史练习、受众及验收按教学基准 | 四特征三分类，初中入门；允许合理模型并列 | 已落实 |
@@ -368,6 +374,7 @@ tools/finalize.py从实际结果生成报告和包。测试证据在验证记录
 | 建公有GitHub仓库上传本题；不保留重复本地归档 | 当前只维护仓库delivery/v2；旧版由Git历史追溯 | 已落实本地；本轮结果完成后推送 |
 | “这道题是新建的，确认一下先。” | 已确认新建赛事，删除续填分支；草稿ID创建后回填；本轮仅更新资料 | 已落实 |
 | 预填表文件名加上项目名称，便于转发识别 | 上线预填表_Palmer Penguins企鹅体形分类.md；正文标题、导航和交付包同步更新 | 已落实 |
+| 按SOP补原创中英文封面，1920×1080、16:9，不用原作者插画并同步题包／预填表／GitHub | fig两版原创PNG、提示词与尺寸哈希记录；预填表列两版文件，交付包包含 | 已落实，本地封面已视觉检查且各≤5 MB，平台上传后回填地址 |
 | 用户新要求记入清单，事实／设定／待确认分开 | 本附表、方案确认与上线预填表 | 已落实 |
 | 固定当前划分及参数，补做去标准化和逐特征消融，并将结果分析补进落地报告、同步GitHub | 第7.2节及analysis/固定参数消融的脚本、结果、逐折与逐条证据 | 已完成实验和报告补充；不改正式模型及切分 |
 '''
@@ -388,7 +395,7 @@ v2/
 │   ├── test/sample_submission_val.csv / sample_submission_test.csv
 │   ├── metrics/metrics.py / val_labels.csv / test_labels.csv
 │   ├── requirements.txt / contract.json / README_delivery.md
-│   └── provenance/ / fig/README.md             来源、CC0；没有插画
+│   └── provenance/ / fig/                    来源、CC0；原创中英文封面及生成记录
 ├── teacher/refresult.ipynb                     不进选手包
 ├── teacher/split_manifest.csv / split_audit.json
 ├── teacher/source_snapshot/ / dependency_*     固定源材料与依赖许可通知
@@ -519,7 +526,8 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 | 保护评分环境 | 通过本地功能测试 | 脚本及答案哈希不变，不输出答案或内部路径；不是完整安全审计 |
 | 选手包不含教师答案或Ref | 通过 | 白名单打包，参考解和指标资源独立保管；互联网公开标签另明确披露 |
 | 中英文、单位、提交契约一致 | 已核对 | 两榜各17条、两个CSV、MacroF1独立计算 |
-| 无插画／权重及数据许可留存 | 通过指定材料范围 | CC0源文件与原观测引用、依赖清单 |
+| 原创中英文封面 | 通过本地资产检查 | 两版均1920×1080、16:9 PNG，各≤5 MB；文字和构图已检查，未用原作者插画；平台封面URL上传后回填 |
+| 无原作者插画／预训练权重及数据许可留存 | 通过指定材料范围 | CC0源文件与原观测引用、依赖清单；两版封面为本次原创AI生成，不是原作者插画 |
 | 平台挂载／权限／计费／真实试交 | 未运行，待确认 | 当前只完成本地v2；未创建赛事或线上资源 |
 
 后续：按工作流等待第2步反馈及第3步最终交付确认；上线前用预填表与东奕汐对齐组织、资源／扣费、镜像、权限、赛制和各项动作。GitHub公开不代表平台上传、计费、分享或发布授权。
@@ -541,7 +549,7 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 
 | 字段 | 本题值 |
 |---|---|
-| 中英文题面／图片／公开模块 | problem.md／problem_en.md；无插画；无公开模块 |
+| 中英文题面／封面／公开模块 | problem.md／problem_en.md；fig/cover_zh_1920x1080.png、fig/cover_en_1920x1080.png，均1920×1080、16:9、PNG且≤5 MB；无公开模块 |
 | Baseline | palmer_penguins_task/baseline.ipynb |
 | Ref（不进选手包） | teacher/refresult.ipynb |
 | train | train.csv，308条带标签；原数据许可及引用 |
@@ -592,6 +600,9 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 用户授权公有GitHub，数据／答案公开，按历史练习使用；不添加成品开源许可证，不用原插画。
 旧版不保留额外本地副本，由Git历史追溯。平台与组织待确认，尚未线上上传或验分。
 ''')
+    cover_notice='\n## 原创封面\n\n中英文赛事封面已补齐，均为1920×1080、16:9 PNG且各≤5 MB。文件位于palmer_penguins_task/fig/（从题包目录看为fig/），中文cover_zh_1920x1080.png，英文cover_en_1920x1080.png；提示词及检查记录同目录保存。未使用原作者插画。\n'
+    for readme_path in [TASK/'README_delivery.md',ROOT/'README.md']:
+        write(readme_path,readme_path.read_text(encoding='utf8')+cover_notice)
     player=[TASK/n for n in ['problem.md','problem_en.md','baseline.ipynb','requirements.txt']]
     for folder in ['train','test','fig','provenance']:
         player += [p for p in (TASK/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts]

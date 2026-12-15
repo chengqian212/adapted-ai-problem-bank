@@ -1,0 +1,26 @@
+{
+  "task_id": "PENG20-01",
+  "created_date": "2026-12-15",
+  "mode": "built-in image_gen",
+  "references": "No external artwork. English is a text-localized edit of the original Chinese cover generated in this task.",
+  "original_author_illustrations_used": false,
+  "source_raster_dimensions": [
+    1672,
+    941
+  ],
+  "final_raster_dimensions": [
+    1920,
+    1080
+  ],
+  "export": "Uniform scaling and centered aspect-ratio correction via tools/export_covers.ps1; no semantic raster editing outside image_gen.",
+  "prompts": {
+    "chinese": "Create one original finished Chinese-language competition cover as a PNG, EXACTLY 1920 x 1080 pixels, landscape 16:9, full bleed, no frame or mockup. Use-case: scientific-educational course cover for the Palmer Penguins body-measurement classification exercise, PENG20-01.\nArt direction: a sophisticated Antarctic wildlife editorial diorama, deep midnight navy and cold teal sea, broad ivory ice shelf with subtle seafoam reflections, restrained warm orange accents in the penguins' beaks. Soft sculptural realism, crisp feathers, gentle atmospheric depth, tasteful natural grain, modern museum-quality science publishing, visually engaging for young teens. Original visual composition only. Do NOT reproduce or imitate any published Palmer Penguins/Allison Horst cartoons, diagrams, sticker designs, logos, or illustrations. No reference images are supplied.\nComposition: left 43 percent is dark clean negative space carrying a deliberate typographic hierarchy; right 57 percent shows exactly three distinct adult Antarctic penguins on ice at different depths, all entirely within the canvas with breathing room. An Adelie with a black head and clear white eye ring, a chinstrap with a delicate black strap below its chin and a white face, and a gentoo with a white patch above/behind its eye and orange bill. Avoid emperor penguin yellow neck patches. Hint at measuring bill length/depth, flipper length and body mass with a few extremely subtle abstract cyan guide marks, without numerical values, invented data plots, or textbook diagram labels. No extra animals, humans, brands or logos.\nExact visible typography, and no additional text:\nsmall upper-left eyebrow: \"PALMER PENGUINS\"\nlarge main title on two lines: \"企鹅体形\" then \"分类\"\nmedium subtitle below: \"用四项测量，识别三种企鹅\"\nsmall footer tag: \"教学基准 · 历史练习\"\nsmall identifier: \"PENG20-01\"\nAll Chinese characters must be perfectly rendered, high-contrast warm ivory on navy, clean modern sans-serif, no distressed letterforms. Use generous spacing and safe margins at least 80px from all edges. Keep text separate from birds. Excellent readability at thumbnail scale. Do not show training counts, scores, hidden answers or author endorsement. Opaque background. Output the completed cover only, not a two-panel pair.",
+    "english_localization": "Edit the provided cover to produce its matching English-language version. The sole image is the edit target and original artwork created for this task; do not use any other artwork. Preserve the same three penguins, their poses, species markings, ice shelf, ocean, lighting, colors, subtle cyan guide marks, visual composition and safe margins. This is text localization only. Do not add or remove animals, change anatomy, invent data, add branding, or add logos.\nOutput one complete landscape PNG, EXACTLY 1920 x 1080 pixels (16:9), opaque, no frame.\nReplace all Chinese text with the following exact English text, and keep the existing project eyebrow and identifier:\nupper-left eyebrow: \"PALMER PENGUINS\"\nmain display title on two lines: \"PENGUIN\" then \"CLASSIFICATION\"\nsubtitle: \"Four measurements. Three species.\"\nfooter small tag, wrapping to two lines if needed: \"TEACHING BENCHMARK\" and \"HISTORICAL PRACTICE\"\nidentifier: \"PENG20-01\"\nNo Chinese characters should remain. Use clean ivory sans-serif typography. Adjust only text font sizes and line spacing enough for every word to remain inside the left text region, with no overlap of the penguins. Make the title readable at thumbnail scale. Keep all original illustration elements unchanged. No additional text.",
+    "english_spacing_refinement": "Refine only the English text layout of this existing cover. Preserve the entire original penguin illustration, background, light, cyan measuring marks, wording, footer and project identifier unchanged. Reduce the two-line main title (\"PENGUIN\" / \"CLASSIFICATION\") font size by approximately 14%, keeping its current left alignment and overall vertical region. The last letter of CLASSIFICATION must finish well before the cyan bill-measurement arrow, with at least 55 pixels of clear horizontal separation at the current image resolution. Reduce the subtitle slightly as needed so it also stays entirely in the left text region. Make no other visual changes. Exact wording stays PALMER PENGUINS / PENGUIN / CLASSIFICATION / Four measurements. Three species. / TEACHING BENCHMARK / HISTORICAL PRACTICE / PENG20-01. Output one finished opaque landscape PNG, 16:9, ideally 1920x1080 pixels."
+  },
+  "assets": [
+    "cover_zh_1920x1080.png",
+    "cover_en_1920x1080.png"
+  ],
+  "new_work_license": "Not assigned; follow the existing project policy rather than adding a new open-source license."
+}

@@ -8,5 +8,6 @@
   "notebooks_valid_and_output_clean": true,
   "notebooks_do_not_read_labels": true,
   "notebook_predictions_match_comparison": true,
-  "independent_boards": true
+  "independent_boards": true,
+  "original_covers_1920x1080_16_9_under_5MB": true
 }

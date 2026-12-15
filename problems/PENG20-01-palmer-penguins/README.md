@@ -11,6 +11,10 @@
 - 验证：两份Notebook×local／DATA_PATH挂载四次完整执行；**39/39**评分案例通过，含A/B独立性测试。
 - 权利：上游数据包CC0，保留原始观测引用；未用原插画；按用户要求GitHub公有，成品未指定开源许可证。
 
+## 原创赛事封面
+
+[中文版封面](delivery/v2/palmer_penguins_task/fig/cover_zh_1920x1080.png)／[英文版封面](delivery/v2/palmer_penguins_task/fig/cover_en_1920x1080.png)，均1920×1080、16:9 PNG且≤5 MB；不使用原作者插画。
+
 ## 当前资料
 
 - [方案确认记录](delivery/v2/方案确认记录.md)
