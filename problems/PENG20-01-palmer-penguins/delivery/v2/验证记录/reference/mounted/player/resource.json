@@ -12,10 +12,10 @@
     "--output",
     "executed.ipynb"
   ],
-  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\reference\\mounted\\player",
+  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\reference\\mounted\\player",
   "returncode": 0,
-  "wall_seconds": 22.23148729999957,
-  "sampled_peak_tree_rss_mib": 244.85546875,
-  "sampled_tree_cpu_seconds": 6.484375,
+  "wall_seconds": 26.532122299999173,
+  "sampled_peak_tree_rss_mib": 245.21875,
+  "sampled_tree_cpu_seconds": 4.0625,
   "sample_interval_seconds": 0.05
 }

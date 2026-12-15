@@ -1,15 +1,15 @@
 {
   "palmer_penguins_internal_v2.zip": {
-    "sha256": "16443829a7820ba6aab73278a6b3f8ff9c203a14cf5dd8d0834fe7a09a70ab7e",
-    "bytes": 9260520
+    "sha256": "1d03ab259ca9b7a16d4e376ee25a48a3740df261ae80b6463b625ec5b0bdd31e",
+    "bytes": 9283126
   },
   "palmer_penguins_metrics_v2.zip": {
     "sha256": "524ba2e717e0554e6fb44524264a2cc01d04177518049fa022aa290f8dbf61bf",
     "bytes": 2491
   },
   "palmer_penguins_player_v2.zip": {
-    "sha256": "bd60f50e8e3a4cf5b822b8b3278a96ac2857a365a9ba24a4e9225492a93261e7",
-    "bytes": 8871991
+    "sha256": "9a225a543dbffe89209522ad3078e0e719824d795edebed36c82443dfc25e8c7",
+    "bytes": 8872230
   },
   "palmer_penguins_test_v2.zip": {
     "sha256": "33fd46f9609773ac9706dc8ecacf81da608e9e8818bb8a24f0d255e3ad044e02",

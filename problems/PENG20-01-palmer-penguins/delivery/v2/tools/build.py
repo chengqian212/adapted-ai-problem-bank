@@ -42,18 +42,21 @@ FEATURES = ['bill_length_mm', 'bill_depth_mm', 'flipper_length_mm', 'body_mass_g
 CLASSES = ['Adelie', 'Chinstrap', 'Gentoo']
 SEED = 20261214
 train = pd.read_csv(Path('./train/train.csv'))
-test_root = Path(os.environ.get('DATA_PATH') or './test')
-evaluation = {board: pd.read_csv(test_root / f'{board}.csv') for board in ['val', 'test']}
 assert len(train) == 308 and train['sample_id'].is_unique
-assert all(len(frame) == 17 and frame['sample_id'].is_unique for frame in evaluation.values())
-id_sets = [set(train['sample_id'])] + [set(frame['sample_id']) for frame in evaluation.values()]
-assert all(id_sets[i].isdisjoint(id_sets[j]) for i in range(3) for j in range(i+1, 3))
 assert not train[FEATURES].isna().any().any()
-assert all(not frame[FEATURES].isna().any().any() for frame in evaluation.values())
 assert set(train['species']) == set(CLASSES)
 X, y = train[FEATURES], train['species']
 '''
     output = '''
+test_root = Path(os.environ.get('DATA_PATH') or './test')
+if not all((test_root / f'{board}.csv').is_file() for board in ['val', 'test']):
+    raise FileNotFoundError('A/B inference requires val.csv and test.csv. Mount DATA_PATH or provide ./test; training cells can run with train only.')
+evaluation = {board: pd.read_csv(test_root / f'{board}.csv') for board in ['val', 'test']}
+assert all(len(frame) == 17 and frame['sample_id'].is_unique for frame in evaluation.values())
+id_sets = [set(train['sample_id'])] + [set(frame['sample_id']) for frame in evaluation.values()]
+assert all(id_sets[i].isdisjoint(id_sets[j]) for i in range(3) for j in range(i+1, 3))
+assert all(not frame[FEATURES].isna().any().any() for frame in evaluation.values())
+
 # ZIP metadata is fixed so identical predictions produce identical artifacts.
 with zipfile.ZipFile('submission.zip', 'w') as archive:
     for board, frame in evaluation.items():
@@ -71,7 +74,7 @@ print(json.dumps({'rows': {board: len(frame) for board, frame in evaluation.item
                   'output': 'submission.zip'}, ensure_ascii=False))
 '''
     nb = nbformat.v4.new_notebook(cells=[
-        nbformat.v4.new_markdown_cell(title),
+        nbformat.v4.new_markdown_cell(title + '\n\n仅挂载train时可先运行前两个训练代码单元；推理单元需要A/B输入。'),
         nbformat.v4.new_code_cell(textwrap.dedent(setup).strip()),
         nbformat.v4.new_code_cell(textwrap.dedent(model_code).strip()),
         nbformat.v4.new_code_cell(textwrap.dedent(output).strip()),

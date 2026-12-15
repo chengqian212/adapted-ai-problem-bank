@@ -26,5 +26,7 @@
     "OPENBLAS_NUM_THREADS": "1",
     "MKL_NUM_THREADS": "1"
   },
-  "resource_note": "50 ms sampled sum of process-tree RSS; includes launcher and kernel; shared pages may be counted twice. CPU is sampled cumulative process time, excludes very short exited processes."
+  "resource_note": "50 ms sampled sum of process-tree RSS; includes launcher and kernel; shared pages may be counted twice. CPU is sampled cumulative process time, excludes very short exited processes.",
+  "audit_rerun_date": "2026-12-15",
+  "note": "Re-executed current release ZIPs after deferring A/B loading until inference."
 }

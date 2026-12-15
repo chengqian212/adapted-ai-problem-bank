@@ -44,3 +44,5 @@ A为`test/val.csv`，B为`test/test.csv`，各17条不同记录。`submission.zi
 
 本地只维护delivery/v2。旧273/69及镜像方案已撤销，旧题包由Git历史追溯，不额外复制归档。
 平台、组织、资源／扣费项目、镜像、真实挂载、权限、赛程与试交仍待确认，未进行比赛平台上线。
+
+本轮SOP复核及遗漏补齐结果见[逐项复核报告](delivery/v2/SOP逐项复核报告_Palmer%20Penguins企鹅体形分类.md)，平台可粘贴素材见[中英文基础配置文案](delivery/v2/上线基础配置文案_Palmer%20Penguins企鹅体形分类.md)。

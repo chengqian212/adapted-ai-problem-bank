@@ -46,7 +46,13 @@ def fixed_ablation_section():
     assert params['C']==100 and params['max_iter']==2000 and params['random_state']==20261214
     for name,expected in data['input_sha256'].items():
         input_path=(ROOT/Path(name).relative_to('delivery/v2')) if bundled else (problem/name)
-        assert sha(input_path)==expected, f'Stale ablation input: {name}'
+        if sha(input_path)!=expected:
+            compatibility=load(evidence.parent/'input_compatibility.json')
+            assert input_path.name=='refresult.ipynb'
+            assert expected==compatibility['historical_ref_sha256']
+            assert sha(input_path)==compatibility['current_ref_sha256']
+            model=nbformat.read(input_path,as_version=4).cells[2].source
+            assert hashlib.sha256(model.encode()).hexdigest()==compatibility['unchanged_model_cell_sha256']
     entries=data['results']
     expected=['full','no_scaling']+['drop_'+feature for feature in FEATURES]
     assert [entry['name'] for entry in entries]==expected
@@ -79,7 +85,7 @@ def fixed_ablation_section():
 实验脚本、逐折ID、逐条预测、混淆矩阵、输入哈希及收敛记录见
 [完整实验报告](../../analysis/固定参数消融/实验报告.md)、
 [results.json](../../analysis/固定参数消融/results.json)、
-[复现脚本](../../analysis/固定参数消融/run_ablation.py)。教师完整ZIP的`analysis/固定参数消融/`也附有同一份证据，脚本以完整仓库布局复现。正式划分、Notebook、评分器和原有A/B成绩均未改变。
+[复现脚本](../../analysis/固定参数消融/run_ablation.py)。教师完整ZIP的`analysis/固定参数消融/`也附有同一份证据，脚本以完整仓库布局复现。正式划分、模型、评分器和原有A/B成绩均未改变。后续SOP复核仅调整Notebook读取A/B的时机，模型单元一致性见input_compatibility.json，原实验输入哈希继续保留。
 '''
 
 
@@ -375,12 +381,13 @@ tools/finalize.py从实际结果生成报告和包。测试证据在验证记录
 | “这道题是新建的，确认一下先。” | 已确认新建赛事，删除续填分支；草稿ID创建后回填；本轮仅更新资料 | 已落实 |
 | 预填表文件名加上项目名称，便于转发识别 | 上线预填表_Palmer Penguins企鹅体形分类.md；正文标题、导航和交付包同步更新 | 已落实 |
 | 按SOP补原创中英文封面，1920×1080、16:9，不用原作者插画并同步题包／预填表／GitHub | fig两版原创PNG、提示词与尺寸哈希记录；预填表列两版文件，交付包包含 | 已落实，本地封面已视觉检查且各≤5 MB，平台上传后回填地址 |
+| 再按SOP检查一遍，看看还有没有像封面这样漏掉的内容，有的话补齐，并同步本地和GitHub。 | SOP逐项核查记录、最终ZIP复跑、只训练集预览、只读评分验证、基础配置文案与完整复跑命令 | 已落实本地范围；线上步骤按阶段待确认或操作后回填 |
 | 用户新要求记入清单，事实／设定／待确认分开 | 本附表、方案确认与上线预填表 | 已落实 |
 | 固定当前划分及参数，补做去标准化和逐特征消融，并将结果分析补进落地报告、同步GitHub | 第7.2节及analysis/固定参数消融的脚本、结果、逐折与逐条证据 | 已完成实验和报告补充；不改正式模型及切分 |
 '''
     report=f'''# Palmer Penguins 落地报告 v2（独立A/B，各约5%）
 
-原本地验收日期：2026-12-14；2026-12-15补充固定参数消融结果。用途为商业课程兼历史练习；本地执行事实来自本版数据与实际运行。平台／组织及线上配置待确认。本版撤销273/69单测试集及分数字段镜像。
+原本地验收日期：2026-12-14；2026-12-15补充固定参数消融及SOP复核结果。用途为商业课程兼历史练习；本地执行事实来自本版数据与实际运行。平台／组织及线上配置待确认。本版撤销273/69单测试集及分数字段镜像。
 
 ## 0. 文件结构与路径
 
@@ -523,6 +530,8 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 | A/B成绩独立性 | 通过 | 完美B只改A得A0/B1；完美A只改B得A1/B0；不允许镜像 |
 | 异常提交 | {tests['passed']}/{tests['total']}通过 | 双成员缺失／额外／重复、跨榜ID、旧单CSV、乱序、格式、非法类、链接、加密、路径、体积、缺官方答案及官方集合重叠等 |
 | 手算与独立指标实现 | 通过 | 1/6手算及sklearn三类宏F1对照 |
+| 最终ZIP与训练预览 | 通过 | 从发布ZIP完成4次完整执行＋2次仅训练集预览；修正A/B读取时机，预测ZIP字节不变 |
+| 只读脚本与答案 | 2/2通过 | Windows只读属性下两份解评分成功、受保护文件哈希不变；线上隔离仍需实测 |
 | 保护评分环境 | 通过本地功能测试 | 脚本及答案哈希不变，不输出答案或内部路径；不是完整安全审计 |
 | 选手包不含教师答案或Ref | 通过 | 白名单打包，参考解和指标资源独立保管；互联网公开标签另明确披露 |
 | 中英文、单位、提交契约一致 | 已核对 | 两榜各17条、两个CSV、MacroF1独立计算 |
@@ -530,7 +539,9 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 | 无原作者插画／预训练权重及数据许可留存 | 通过指定材料范围 | CC0源文件与原观测引用、依赖清单；两版封面为本次原创AI生成，不是原作者插画 |
 | 平台挂载／权限／计费／真实试交 | 未运行，待确认 | 当前只完成本地v2；未创建赛事或线上资源 |
 
-后续：按工作流等待第2步反馈及第3步最终交付确认；上线前用预填表与东奕汐对齐组织、资源／扣费、镜像、权限、赛制和各项动作。GitHub公开不代表平台上传、计费、分享或发布授权。
+本轮完整逐项证据与待办分阶段记录见[SOP复核报告](SOP逐项复核报告_Palmer%20Penguins企鹅体形分类.md)。
+
+后续：第3步本地复核已完成，等待用户确认交给上传；上线前用预填表与东奕汐对齐组织、资源／扣费、镜像、权限、赛制和各项动作。GitHub公开不代表平台上传、计费、分享或发布授权。
 '''
     write(ROOT/'落地报告_v2.md',report)
     write(ROOT/'题包交接表_本地预填.md',f'''# PENG20-01 题包交接表（v2本地预填）
@@ -542,7 +553,7 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 | 题目名称／简称 | 企鹅体形分类：三种企鹅的测量练习／palmer_penguins |
 | 题号／建议标签 | PENG20-01／PalmerPenguins体形分类（平台查重待确认） |
 | 题包版本／路径 | v2／problems/PENG20-01-palmer-penguins/delivery/v2；SHA256SUMS.json及archives_sha256.json |
-| 落地报告 | 落地报告_v2.md |
+| 落地报告 | 落地报告_v2.md；本轮SOP逐项复核报告与中英上线基础文案见同目录 |
 | 用途及公开状态 | 商业课程兼历史练习；初中入门；用户授权公有GitHub；成品未指定开源许可 |
 
 ## 2. 文件与数据集
@@ -581,7 +592,7 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 | GPU／本地环境 | 无GPU；Windows、Python {env['python'].split()[0]}、sklearn {env['packages']['scikit-learn']}；完整见environment.json |
 | 本地链路 | 4次Notebook→双成员ZIP→独立评分成功；重复评分和两入口一致；{tests['passed']}/{tests['total']}评分案例通过 |
 | 在线验证 | 未运行；平台、组织、镜像、真实挂载及权限待确认 |
-| 当前阶段 | 第2步本地结果；第3步反馈与最终交付确认待进行 |
+| 当前阶段 | 第3步本地复核完成；最终交付与平台动作待确认 |
 
 ## 5. 建议比赛设置
 
@@ -591,7 +602,7 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
 | 赛后提交／总次数／每日次数 | 待确认／待确认／待确认 |
 | 题面数据／Baseline入口 | 赛事详情页数据集／Baseline标签页 |
 | 预测／评分资源候选 | CPU 2核2GiB180秒／CPU 1核256MiB30秒，平台须复测 |
-| 平台／组织／资源项目／扣费／分享范围／镜像／ID／真实提交 | 均待确认；本轮未进行线上操作 |
+| 平台／组织／资源项目／扣费／分享范围／已有镜像选择 | 待确认；新建资源ID及链接创建后回填，真实提交ID与线上成绩试交后回填；本轮未进行线上操作 |
 ''')
     write(ROOT/'README.md','''# Palmer Penguins 本地交付 v2
 
@@ -603,6 +614,10 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
     cover_notice='\n## 原创封面\n\n中英文赛事封面已补齐，均为1920×1080、16:9 PNG且各≤5 MB。文件位于palmer_penguins_task/fig/（从题包目录看为fig/），中文cover_zh_1920x1080.png，英文cover_en_1920x1080.png；提示词及检查记录同目录保存。未使用原作者插画。\n'
     for readme_path in [TASK/'README_delivery.md',ROOT/'README.md']:
         write(readme_path,readme_path.read_text(encoding='utf8')+cover_notice)
+    audit_notice='\n## 本地安装与复跑入口\n\n以下命令从交付根目录`delivery/v2`执行，而不是从`palmer_penguins_task/`子目录执行：\n\n```sh\npython -m pip install -r palmer_penguins_task/requirements.txt -r tools/requirements-test.txt\npython tools/sop_audit.py\n```\n\n安装命令用于准备新的Python环境；现有环境已满足依赖时无需重复安装。模型依赖与Notebook运行工具的两个清单路径均已写全。SOP复核从实际发布ZIP读取输入与代码，自动使用临时目录复跑两份解的两种入口、仅训练集预览及评分测试；完成后删除临时输入副本，输出`验证记录/SOP复核结果.json`，默认不覆盖原始正式验证记录。\n\nBaseline只挂训练集时可先运行读取数据和训练模型单元；最后的推理单元必须有`DATA_PATH`或本地`test/`，缺少A/B输入时会明确报错，不生成伪造提交。\n'
+    for readme_path in [TASK/'README_delivery.md',ROOT/'README.md']:
+        write(readme_path,readme_path.read_text(encoding='utf8')+audit_notice)
+    write(ROOT/'README.md',(ROOT/'README.md').read_text(encoding='utf8')+'\n## SOP逐项复核\n\n补齐项、逐项结果与线上阶段记录见[SOP逐项复核报告](SOP逐项复核报告_Palmer%20Penguins企鹅体形分类.md)；可粘贴的[中英文上线基础配置文案](上线基础配置文案_Palmer%20Penguins企鹅体形分类.md)另存，不扩展SOP六项预填表。\n')
     player=[TASK/n for n in ['problem.md','problem_en.md','baseline.ipynb','requirements.txt']]
     for folder in ['train','test','fig','provenance']:
         player += [p for p in (TASK/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts]
@@ -622,7 +637,7 @@ public_a来自val，private_b来自test，分别返回；不镜像、不合并�
     evidence_dir=ROOT.parents[1]/'analysis/固定参数消融'
     if not evidence_dir.is_dir():
         evidence_dir=ROOT/'analysis/固定参数消融'
-    for name in ['run_ablation.py','results.json','summary.csv','实验报告.md']:
+    for name in ['run_ablation.py','results.json','summary.csv','实验报告.md','input_compatibility.json']:
         evidence_file=evidence_dir/name
         if evidence_file.is_file():
             internal_entries.append(('analysis/固定参数消融/'+name,evidence_file))

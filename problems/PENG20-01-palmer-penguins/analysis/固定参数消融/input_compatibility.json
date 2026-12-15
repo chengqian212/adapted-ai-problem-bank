@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-15",
+  "historical_ref_sha256": "bd25acd52a52be3bd33c9c7ce19fc80646aedb63f177f905be8613200e718f99",
+  "current_ref_sha256": "87f927f1e96511f16d7c79f81c217cefe9dff32286c87cc8d4f023c8d282c65a",
+  "unchanged_model_cell_sha256": "5b26cc2edf2bb2a0136b4870c09d795bd4034ebc9007ad4be94b1beb09107b12",
+  "reason": "Only markdown and deferred A/B loading changed. Training/model selection code unchanged; release ZIP reruns verify identical predictions. Historical ablation results are not rewritten."
+}

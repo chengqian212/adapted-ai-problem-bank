@@ -16,11 +16,11 @@
         "--output",
         "executed.ipynb"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\baseline\\local\\player",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\baseline\\local\\player",
       "returncode": 0,
-      "wall_seconds": 22.72009319999779,
-      "sampled_peak_tree_rss_mib": 240.81640625,
-      "sampled_tree_cpu_seconds": 6.484375,
+      "wall_seconds": 23.60184499999923,
+      "sampled_peak_tree_rss_mib": 241.41015625,
+      "sampled_tree_cpu_seconds": 4.03125,
       "sample_interval_seconds": 0.05
     },
     "scorer_resource": {
@@ -28,11 +28,11 @@
         "D:\\Python310\\python.exe",
         "metrics.py"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\baseline\\local\\judge",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\baseline\\local\\judge",
       "returncode": 0,
-      "wall_seconds": 0.19352999999682652,
-      "sampled_peak_tree_rss_mib": 16.2578125,
-      "sampled_tree_cpu_seconds": 0.09375,
+      "wall_seconds": 0.1245972000015172,
+      "sampled_peak_tree_rss_mib": 14.71875,
+      "sampled_tree_cpu_seconds": 0.046875,
       "sample_interval_seconds": 0.05
     },
     "score": {
@@ -67,11 +67,11 @@
         "--output",
         "executed.ipynb"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\baseline\\mounted\\player",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\baseline\\mounted\\player",
       "returncode": 0,
-      "wall_seconds": 21.83619539999927,
-      "sampled_peak_tree_rss_mib": 241.56640625,
-      "sampled_tree_cpu_seconds": 6.171875,
+      "wall_seconds": 23.47367200000008,
+      "sampled_peak_tree_rss_mib": 241.4296875,
+      "sampled_tree_cpu_seconds": 4.140625,
       "sample_interval_seconds": 0.05
     },
     "scorer_resource": {
@@ -79,10 +79,10 @@
         "D:\\Python310\\python.exe",
         "metrics.py"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\baseline\\mounted\\judge",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\baseline\\mounted\\judge",
       "returncode": 0,
-      "wall_seconds": 0.13158970000222325,
-      "sampled_peak_tree_rss_mib": 14.4375,
+      "wall_seconds": 0.12657229999967967,
+      "sampled_peak_tree_rss_mib": 14.9140625,
       "sampled_tree_cpu_seconds": 0.0625,
       "sample_interval_seconds": 0.05
     },
@@ -118,11 +118,11 @@
         "--output",
         "executed.ipynb"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\reference\\local\\player",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\reference\\local\\player",
       "returncode": 0,
-      "wall_seconds": 25.490125199998147,
-      "sampled_peak_tree_rss_mib": 244.984375,
-      "sampled_tree_cpu_seconds": 6.21875,
+      "wall_seconds": 23.556742900000245,
+      "sampled_peak_tree_rss_mib": 244.26953125,
+      "sampled_tree_cpu_seconds": 4.3125,
       "sample_interval_seconds": 0.05
     },
     "scorer_resource": {
@@ -130,10 +130,10 @@
         "D:\\Python310\\python.exe",
         "metrics.py"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\reference\\local\\judge",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\reference\\local\\judge",
       "returncode": 0,
-      "wall_seconds": 0.1861953000043286,
-      "sampled_peak_tree_rss_mib": 15.6640625,
+      "wall_seconds": 0.12692880000031437,
+      "sampled_peak_tree_rss_mib": 15.11328125,
       "sampled_tree_cpu_seconds": 0.0625,
       "sample_interval_seconds": 0.05
     },
@@ -169,11 +169,11 @@
         "--output",
         "executed.ipynb"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\reference\\mounted\\player",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\reference\\mounted\\player",
       "returncode": 0,
-      "wall_seconds": 22.23148729999957,
-      "sampled_peak_tree_rss_mib": 244.85546875,
-      "sampled_tree_cpu_seconds": 6.484375,
+      "wall_seconds": 26.532122299999173,
+      "sampled_peak_tree_rss_mib": 245.21875,
+      "sampled_tree_cpu_seconds": 4.0625,
       "sample_interval_seconds": 0.05
     },
     "scorer_resource": {
@@ -181,11 +181,11 @@
         "D:\\Python310\\python.exe",
         "metrics.py"
       ],
-      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\reference\\mounted\\judge",
+      "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\reference\\mounted\\judge",
       "returncode": 0,
-      "wall_seconds": 0.19322860000102082,
-      "sampled_peak_tree_rss_mib": 15.26953125,
-      "sampled_tree_cpu_seconds": 0.109375,
+      "wall_seconds": 0.10939049999979034,
+      "sampled_peak_tree_rss_mib": 14.6171875,
+      "sampled_tree_cpu_seconds": 0.046875,
       "sample_interval_seconds": 0.05
     },
     "score": {

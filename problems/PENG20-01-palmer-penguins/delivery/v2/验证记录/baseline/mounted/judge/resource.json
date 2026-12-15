@@ -3,10 +3,10 @@
     "D:\\Python310\\python.exe",
     "metrics.py"
   ],
-  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\adapted-ai-problem-bank\\problems\\PENG20-01-palmer-penguins\\delivery\\v2\\验证记录\\baseline\\mounted\\judge",
+  "cwd": "D:\\Qian_Cheng\\Documents\\DP\\改编IOAI赛题\\工具环境\\测试运行\\penguins-sop-8ozt8d84\\runs\\baseline\\mounted\\judge",
   "returncode": 0,
-  "wall_seconds": 0.13158970000222325,
-  "sampled_peak_tree_rss_mib": 14.4375,
+  "wall_seconds": 0.12657229999967967,
+  "sampled_peak_tree_rss_mib": 14.9140625,
   "sampled_tree_cpu_seconds": 0.0625,
   "sample_interval_seconds": 0.05
 }
