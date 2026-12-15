@@ -28,12 +28,12 @@
     "bytes": 3166
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/archives_sha256.json": {
-    "sha256": "411f412e747c58881cc5899e841b115de1aa31d78e95209385b78cec41db624e",
+    "sha256": "99c19a2500ca10056f7a8ab18a8c2da441350b2c917a8946f731c4869180b884",
     "bytes": 738
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_internal_v2.zip": {
-    "sha256": "266dceacee395072a2aa6df4b1a9c56ffd7fe1f0b7b6115625446a3bb69cf044",
-    "bytes": 396737
+    "sha256": "1e17a48040afacdaeae11eb64a7343301d9d5386786460524e22f933a5bffa1d",
+    "bytes": 385060
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/palmer_penguins_metrics_v2.zip": {
     "sha256": "524ba2e717e0554e6fb44524264a2cc01d04177518049fa022aa290f8dbf61bf",
@@ -56,20 +56,20 @@
     "bytes": 590
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/SHA256SUMS.json": {
-    "sha256": "5dee6589b518baa2887f0fc6595936a1211c1690a0853983a206ba66d74aa2b6",
+    "sha256": "aec9343a91570c4b81744debd351ae0f5439b2a52f581200eab0589ea8c52db4",
     "bytes": 42824
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/上线预填表.md": {
-    "sha256": "02a8ede0d92f0e361361c8a6774129d296c3a41c81cb6da7954cf480fdec44ec",
-    "bytes": 23125
+    "sha256": "c8843d6e6fa13087d0df9e62fb6823f69be0a47d83833ffbede29d43fc796ad9",
+    "bytes": 6840
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/方案确认记录.md": {
     "sha256": "9b025e3340fdcdbdb5182e701b4030266963542253a975806707230bd76ad94d",
     "bytes": 1358
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/落地报告_v2.md": {
-    "sha256": "c2cf57f5d879f55217875fcaea72aaa3ffc34d5f83db032fa35de6ef359a8c82",
-    "bytes": 13678
+    "sha256": "30598bf1f714444706f270d1150fc9c438b3134712dcd439bae4cc54d10f3d35",
+    "bytes": 13945
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/题包交接表_本地预填.md": {
     "sha256": "241eced588770b5b361775ca41f84ed06e701022c6d8674ba9715bd19706f879",
@@ -308,8 +308,8 @@
     "bytes": 4474
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/tools/finalize.py": {
-    "sha256": "a003f00ac6ba525a1c03ced47ae2aa523f1314730909adf36efcbb376dd9ee4d",
-    "bytes": 37949
+    "sha256": "480b430792f0e12a97b7d0a6c432afb36f16fc29b9906bcef2fd8dff2f5edd29",
+    "bytes": 38215
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/tools/requirements-test.txt": {
     "sha256": "a291d99ec2e26cfc80ab26f9ea5aa17811d1a196a585777da1a8187e03e660a3",
@@ -320,8 +320,8 @@
     "bytes": 14755
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/tools/上线预填表正文.md": {
-    "sha256": "5a4131a1be48cc17b6643190afbc236ca5e2ec0e3312cbe331ef178c51663bb2",
-    "bytes": 23143
+    "sha256": "57ad0e3711e8b91753d945763358f0fe1557236950e7071e294eb6238fea7dbe",
+    "bytes": 6841
   },
   "problems/PENG20-01-palmer-penguins/delivery/v2/验证记录/delivery_checks.json": {
     "sha256": "e3169952ebb5501fd292c4dac7182ac5d27cca2cb6f27eda82adaea2afadc0bb",
